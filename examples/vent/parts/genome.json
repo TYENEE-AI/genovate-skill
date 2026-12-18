@@ -1,0 +1,14 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "vent@1",
+  "rays": 11,
+  "length": 1.84,
+  "radius": 0.72,
+  "gill": 0.8,
+  "folds": 4,
+  "bow": 0.29,
+  "sweep": 0.64,
+  "delay": 0.6,
+  "pulse": 0.18,
+  "palette": 0
+}

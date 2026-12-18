@@ -1,0 +1,31 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "foldlight@1",
+  "traits": {
+    "radius": {
+      "clip": "Read",
+      "view": "hero",
+      "track": "edgeTip"
+    },
+    "scallop": {
+      "clip": "Read",
+      "view": "hero",
+      "track": "edgeTip"
+    },
+    "spread": {
+      "clip": "Read",
+      "view": "hero",
+      "track": "edgeTip"
+    },
+    "hold": {
+      "clip": "Read",
+      "view": "hero",
+      "track": "edgeTip"
+    },
+    "ease": {
+      "clip": "Read",
+      "view": "hero",
+      "track": "edgeTip"
+    }
+  }
+}

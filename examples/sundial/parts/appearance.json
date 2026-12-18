@@ -1,0 +1,108 @@
+{
+  "schema": "genovate.appearance/1",
+  "trait": "palette",
+  "roles": {
+    "skin": {
+      "base": "#17645e",
+      "roughness": 0.33,
+      "metalness": 0.48,
+      "pattern": "brush",
+      "frequency": 72,
+      "amount": 0.043
+    },
+    "stripe": {
+      "base": "#efdbad",
+      "metalness": 0.35
+    },
+    "rib": {
+      "base": "#182933",
+      "metalness": 0.68
+    },
+    "hub": {
+      "base": "#ca5942",
+      "metalness": 0.57
+    }
+  },
+  "palettes": [
+    {
+      "roles": {
+        "skin": {
+          "base": "#17645e"
+        },
+        "stripe": {
+          "base": "#efdbad"
+        },
+        "rib": {
+          "base": "#182933"
+        },
+        "hub": {
+          "base": "#ca5942"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#f4c845"
+        },
+        "stripe": {
+          "base": "#202638"
+        },
+        "rib": {
+          "base": "#272631"
+        },
+        "hub": {
+          "base": "#ef6234"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#943657"
+        },
+        "stripe": {
+          "base": "#e7b8aa"
+        },
+        "rib": {
+          "base": "#352036"
+        },
+        "hub": {
+          "base": "#d2cb64"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#dce7eb"
+        },
+        "stripe": {
+          "base": "#223d95"
+        },
+        "rib": {
+          "base": "#333344"
+        },
+        "hub": {
+          "base": "#3c93a0"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#4b482d"
+        },
+        "stripe": {
+          "base": "#c5d156"
+        },
+        "rib": {
+          "base": "#393327"
+        },
+        "hub": {
+          "base": "#b7aea2"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "helios@1",
+  "traits": {
+    "wing": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "beat": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "tail": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    }
+  }
+}

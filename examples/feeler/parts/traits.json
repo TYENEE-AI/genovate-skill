@@ -1,0 +1,75 @@
+{
+  "adapter": "feeler@1",
+  "clip": "Probe",
+  "center": [
+    0,
+    0,
+    0.9
+  ],
+  "span": 4.7,
+  "track": "senseElbowTip",
+  "stage": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "traits": {
+    "upper": {
+      "kind": "number",
+      "min": 0.12,
+      "max": 1.7,
+      "label": "upper"
+    },
+    "lower": {
+      "kind": "number",
+      "min": 0.12,
+      "max": 1.7,
+      "label": "lower"
+    },
+    "trigger": {
+      "kind": "number",
+      "min": 0.12,
+      "max": 1.7,
+      "label": "trigger"
+    },
+    "sweep": {
+      "kind": "number",
+      "min": 0.12,
+      "max": 1.7,
+      "label": "sweep"
+    }
+  },
+  "sceneDesign": {
+    "family": "tactile",
+    "offer": {
+      "type": "hinge",
+      "dof": [
+        "yaw",
+        "curl"
+      ],
+      "normal": [
+        0,
+        0,
+        -1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "size": [
+        0.18,
+        0.29
+      ],
+      "unit": 1,
+      "role": "touch",
+      "goal": "carry",
+      "sense": -1,
+      "part": "senseElbow",
+      "kind": "feeler",
+      "diameter": 0.24
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "scribe@1",
+  "vanes": 11,
+  "length": 1.65,
+  "crown": 1.31,
+  "tilt": 1.26,
+  "delay": 0.19,
+  "policy": 0,
+  "spanR": 1.39
+}

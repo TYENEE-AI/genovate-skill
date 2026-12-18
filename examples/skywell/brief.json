@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "id": "skywell",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 802,
+  "prompt": "一座漂浮在地外云层的倒置天井。没有墙，只有层层青瓷檐片和悬垂的金色雨线。上升气流把塔身撑开，露出里面的暖光。",
+  "preserve": [
+    "上宽下窄",
+    "悬空中庭"
+  ],
+  "avoid": [],
+  "design": {
+    "keep": [
+      "上宽下窄",
+      "悬空中庭"
+    ],
+    "silhouette": "倒置的多层方形檐塔",
+    "connections": "每层铜环绕中轴独立伸缩",
+    "close": [
+      "瓦脊釉色",
+      "滴水线",
+      "垂铃"
+    ]
+  },
+  "behavior": {
+    "verb": "开井",
+    "trigger": "wake",
+    "durationSec": 8,
+    "sampleHz": 24,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

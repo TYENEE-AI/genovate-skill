@@ -1,0 +1,10 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "colony@1",
+  "form": "helix",
+  "world": "iceSea",
+  "count": 11,
+  "rest": 0,
+  "lag": 0.082,
+  "opacity": 0.38
+}

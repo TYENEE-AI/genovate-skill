@@ -1,0 +1,43 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "中空胸腔、成对驱动、通透翼膜、滞后的腹节",
+  "focus": [
+    "wingL"
+  ],
+  "features": [
+    {
+      "id": "mount",
+      "part": "wingL",
+      "test": "anchor",
+      "anchor": "axis"
+    }
+  ],
+  "mustKeep": [
+    "mount"
+  ],
+  "directions": [
+    {
+      "id": "split",
+      "principle": "双叶膜翼",
+      "mass": "前长后短",
+      "motion": "曲柄摇翼",
+      "risk": "后翼可能挡腹节"
+    },
+    {
+      "id": "dart",
+      "principle": "梭状单翼",
+      "mass": "长尾窄翼",
+      "motion": "尖翼上挑",
+      "risk": "薄膜太细"
+    },
+    {
+      "id": "fan",
+      "principle": "阔弦翼",
+      "mass": "短腹阔翼",
+      "motion": "整面压下",
+      "risk": "根部拥挤"
+    }
+  ],
+  "selected": "split",
+  "reason": "俯视可辨前后两片膜翼，半程折起后仍有空隙。梭翼跨度过大，扇翼遮住肩部。"
+}

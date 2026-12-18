@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "id": "shy-cloud",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 62,
+  "prompt": "一朵害羞的折纸云，靠近时会把自己藏进翅膀里，过一会儿再探头。",
+  "preserve": [
+    "折痕",
+    "迟疑地探头"
+  ],
+  "avoid": [
+    "写实天气模拟"
+  ],
+  "design": {
+    "assumptions": [
+      "按钮模拟靠近"
+    ]
+  },
+  "behavior": {
+    "verb": "掩面",
+    "trigger": "approach",
+    "durationSec": 6,
+    "sampleHz": 24
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

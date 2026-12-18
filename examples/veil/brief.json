@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "id": "silkreef",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "深海温跃层里折叠的触光帷幕，靠上下层流差辨向，触碰后光从触点沿分叉逐段传播。",
+  "preserve": [
+    "层流折膜",
+    "发光组织"
+  ],
+  "avoid": [],
+  "seed": 67289,
+  "design": {
+    "language": {
+      "primary": "organic"
+    },
+    "identity": "水下错层膜扇",
+    "negativeSpace": "双层鳃之间的水道",
+    "readAt": [
+      "全景轮廓",
+      "操作中景",
+      "接口特写"
+    ],
+    "worldRule": "垂向流差使薄膜卷合，刺激沿分支延迟",
+    "hero": [
+      "siphon"
+    ],
+    "quiet": [
+      "mantle"
+    ],
+    "materials": "透光薄膜、暗色脉络",
+    "methods": [
+      "薄壁",
+      "累积延迟",
+      "透射色差"
+    ]
+  },
+  "behavior": {
+    "verb": "Tide",
+    "trigger": "run",
+    "durationSec": 7,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

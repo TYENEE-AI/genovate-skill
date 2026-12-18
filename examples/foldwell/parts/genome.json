@@ -1,0 +1,6 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "foldrain@1",
+  "span": 2.28,
+  "depth": 1.5
+}

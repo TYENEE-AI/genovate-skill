@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "foxtrot",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "在移动台架上测试两段折触角，遇到障碍时回收。",
+  "preserve": [],
+  "avoid": [],
+  "seed": 419,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    }
+  },
+  "behavior": {
+    "verb": "Probe",
+    "trigger": "contact",
+    "durationSec": 4,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

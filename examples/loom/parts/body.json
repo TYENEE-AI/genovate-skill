@@ -1,0 +1,73 @@
+{
+  "schema": "genovate.body/1",
+  "root": "chassis",
+  "mode": "climb",
+  "clips": [
+    {
+      "name": "Move",
+      "duration": 6,
+      "loop": true
+    },
+    {
+      "name": "Idle",
+      "duration": 6,
+      "loop": true
+    },
+    {
+      "name": "Sense",
+      "duration": 6,
+      "loop": false,
+      "returnTo": "Idle"
+    }
+  ],
+  "contacts": [
+    [
+      "upper0",
+      "lower0",
+      "foot0"
+    ],
+    [
+      "upper1",
+      "lower1",
+      "foot1"
+    ],
+    [
+      "upper2",
+      "lower2",
+      "foot2"
+    ],
+    [
+      "upper3",
+      "lower3",
+      "foot3"
+    ],
+    [
+      "upper4",
+      "lower4",
+      "foot4"
+    ],
+    [
+      "upper5",
+      "lower5",
+      "foot5"
+    ],
+    [
+      "upper6",
+      "lower6",
+      "foot6"
+    ],
+    [
+      "upper7",
+      "lower7",
+      "foot7"
+    ]
+  ],
+  "events": [
+    {
+      "clip": "Sense",
+      "at": 3,
+      "type": "双足探路",
+      "part": "foot0"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "schema": "genovate.design-space/1",
+  "axes": [
+    {
+      "id": "segments",
+      "domain": "geometry"
+    },
+    {
+      "id": "reach",
+      "domain": "geometry"
+    },
+    {
+      "id": "bend",
+      "domain": "behavior"
+    },
+    {
+      "id": "lag",
+      "domain": "behavior"
+    },
+    {
+      "id": "crest",
+      "domain": "geometry"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    },
+    {
+      "id": "layout",
+      "domain": "layout"
+    }
+  ]
+}

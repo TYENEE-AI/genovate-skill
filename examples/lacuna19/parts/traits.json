@@ -1,0 +1,84 @@
+{
+  "clip": "Pass",
+  "span": 6,
+  "track": "petal0",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1,
+    2,
+    3.5,
+    5,
+    6
+  ],
+  "traits": {
+    "mode": {
+      "kind": "integer",
+      "min": 0,
+      "max": 2,
+      "label": "连接路径"
+    },
+    "scale": {
+      "kind": "number",
+      "min": 0.86,
+      "max": 1.12,
+      "label": "截面"
+    },
+    "lag": {
+      "kind": "number",
+      "min": 0.06,
+      "max": 0.42,
+      "label": "迟滞"
+    }
+  },
+  "sceneDesign": {
+    "family": "silva",
+    "topology": [
+      "mode"
+    ],
+    "near": [
+      "scale"
+    ],
+    "motion": [
+      "lag"
+    ],
+    "actions": [],
+    "transferFamily": "radial-fan",
+    "ports": [
+      [
+        "hull",
+        "root",
+        "pool",
+        [],
+        "核心"
+      ],
+      [
+        "output",
+        "leaf",
+        "petal0",
+        [
+          "mode",
+          "scale"
+        ],
+        "开合叶片",
+        [
+          "*"
+        ]
+      ],
+      [
+        "control",
+        "delay",
+        "petal0",
+        [
+          "lag"
+        ],
+        "跟随时间"
+      ]
+    ]
+  },
+  "adapter": "silva@1"
+}

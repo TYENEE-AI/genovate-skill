@@ -1,0 +1,14 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "vein@1",
+  "forks": 7,
+  "height": 2.6,
+  "span": 2.21,
+  "facets": 6,
+  "taper": 0.22,
+  "buds": 4,
+  "angle": 0.57,
+  "swell": 0.53,
+  "delay": 0.31,
+  "palette": 0
+}

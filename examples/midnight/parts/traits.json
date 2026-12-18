@@ -1,0 +1,47 @@
+{
+  "adapter": "midnight@1",
+  "clip": "Call",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 9,
+  "stage": [
+    0,
+    0.72,
+    1.62,
+    2.64,
+    3.9000000000000004,
+    4.9799999999999995
+  ],
+  "track": "flare0",
+  "traits": {
+    "width": {
+      "kind": "number",
+      "label": "群落宽度",
+      "min": 0.7,
+      "max": 1.33
+    },
+    "pulse": {
+      "kind": "number",
+      "label": "扰动强度",
+      "min": 0.42,
+      "max": 1.57
+    },
+    "veil": {
+      "kind": "number",
+      "label": "光帷长度",
+      "min": 0.55,
+      "max": 1.52
+    }
+  },
+  "defaults": [
+    "width",
+    "pulse",
+    "veil"
+  ],
+  "behaviorTraits": [
+    "pulse"
+  ]
+}

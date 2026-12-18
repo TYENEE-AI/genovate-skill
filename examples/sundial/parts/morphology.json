@@ -1,0 +1,92 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 0.01,
+  "modules": [
+    {
+      "id": "wingL",
+      "rootPart": "wingL",
+      "role": "flight",
+      "builder": "flightSurface",
+      "editable": [
+        "wing",
+        "pitch",
+        "tip",
+        "chord"
+      ],
+      "dependsOn": [
+        "pinL",
+        "rodL"
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "slot": "wingL",
+          "part": "wingL",
+          "anchor": "axis",
+          "type": "axle",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.09,
+            0.13
+          ],
+          "capacity": 1,
+          "dof": [
+            "rotateZ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wingR",
+      "rootPart": "wingR",
+      "role": "flight",
+      "builder": "flightSurface",
+      "editable": [
+        "wing",
+        "pitch",
+        "tip",
+        "chord"
+      ],
+      "dependsOn": [
+        "pinR",
+        "rodR"
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "slot": "wingR",
+          "part": "wingR",
+          "anchor": "axis",
+          "type": "axle",
+          "normal": [
+            0,
+            0,
+            -1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.09,
+            0.13
+          ],
+          "capacity": 1,
+          "dof": [
+            "rotateZ"
+          ]
+        }
+      ]
+    }
+  ]
+}

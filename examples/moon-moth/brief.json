@@ -1,0 +1,24 @@
+{
+  "schemaVersion": "1.0",
+  "id": "moon-moth",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 737,
+  "prompt": "一只把星空藏在翅膀里的月蛾，轻轻敲两下，它会展开一双月亮。",
+  "preserve": [
+    "藏起月纹再展开",
+    "长尾和丝状触角"
+  ],
+  "avoid": [],
+  "design": {},
+  "behavior": {
+    "verb": "展翅露月",
+    "trigger": "knock",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

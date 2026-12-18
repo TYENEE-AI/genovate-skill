@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "id": "nocturne",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 1987,
+  "prompt": "极夜行星上的山谷把日出存在地下。拉起地平线，把光一层层借给山脊，风吹过时它们错时翻面。",
+  "preserve": [
+    "负空间里的长日轮",
+    "悬空岩层与橙色岩脉"
+  ],
+  "avoid": [
+    "机械底盘",
+    "手脚"
+  ],
+  "design": {
+    "concept": "一条反向升起的悬空群山，错动的玄武岩山片从内部透出霞光",
+    "keep": [
+      "日轮",
+      "层叠断面"
+    ],
+    "mutable": [
+      "宽度",
+      "山势",
+      "风的迟滞"
+    ]
+  },
+  "behavior": {
+    "verb": "借出日光",
+    "trigger": "lift",
+    "durationSec": 10,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "heliostat@1",
+  "layout": 0,
+  "pace": 0,
+  "reach": 1.37,
+  "hood": 0.68,
+  "stride": 1.17,
+  "lift": 0.31,
+  "palette": 0,
+  "spokes": 12,
+  "aperture": 1.21,
+  "stations": 5,
+  "lateral": 0,
+  "hoist": 1.12
+}

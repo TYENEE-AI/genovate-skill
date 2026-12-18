@@ -1,0 +1,43 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "至少一条真正导出并回读的蒙皮链，鳍根固定、尾端延迟",
+  "focus": [
+    "finL"
+  ],
+  "features": [
+    {
+      "id": "mount",
+      "part": "finL",
+      "test": "anchor",
+      "anchor": "axis"
+    }
+  ],
+  "mustKeep": [
+    "mount"
+  ],
+  "directions": [
+    {
+      "id": "keel",
+      "principle": "长脊悬鳍",
+      "mass": "鲸首向尾梢收束",
+      "motion": "脊波传至尾扇",
+      "risk": "背甲挤压"
+    },
+    {
+      "id": "sail",
+      "principle": "竖向帆脊",
+      "mass": "高背短鳍",
+      "motion": "帆面随脊摆动",
+      "risk": "重心偏高"
+    },
+    {
+      "id": "glide",
+      "principle": "双阔翼",
+      "mass": "扁身翼宽",
+      "motion": "两翼拍压",
+      "risk": "遮挡肋弓"
+    }
+  ],
+  "selected": "keel",
+  "reason": "背弓向细尾渐收，转身时双鳍之间保留负空间。帆脊显重，阔翼压住中段。"
+}

@@ -1,0 +1,10 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "vault@1",
+  "traits": {
+    "stride": {"clip":"Walk","view":"side","phases":[0,0.14,0.32,0.56,0.76],"track":"toeFL","evidence":["silhouette","trajectory"]},
+    "sway": {"clip":"Sidestep","view":"front","phases":[0,0.25,0.75],"track":"bridge","requires":{"side":1},"evidence":["silhouette","trajectory"]},
+    "track": {"clip":"Walk","view":"front","phases":[0,0.28,0.7]},
+    "arch": {"clip":"Tap","view":"hero","phases":[0,0.24,0.65]}
+  }
+}

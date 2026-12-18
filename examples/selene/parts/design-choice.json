@@ -1,0 +1,14 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "arc",
+  "by": "agent",
+  "reason": "横压梁在工作位遮挡入口上沿，还把支架抬到舱顶以上。双肩弧架在背视仍可看见拱肋、引导缆与翼间空隙。",
+  "images": [
+    "arc-peak.png",
+    "arc-rear.png"
+  ],
+  "source": "0673f2afec7b793783fc09af371c5d5dd3a4be61ad0aa6a8a38a538e174747bc",
+  "alternatives": [
+    "portal"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "clip": "Tide",
+  "span": 7.8,
+  "track": "lamina2",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1.3,
+    2.5,
+    3.4,
+    5,
+    6
+  ],
+  "traits": {
+    "folds": {
+      "min": 4,
+      "max": 7,
+      "label": "鳃帘对数",
+      "kind": "integer"
+    },
+    "sail": {
+      "min": 1.63,
+      "max": 2.5,
+      "label": "感受面跨度",
+      "kind": "number"
+    },
+    "lag": {
+      "min": 0.085,
+      "max": 0.26,
+      "label": "传导时滞",
+      "kind": "number"
+    }
+  },
+  "sceneDesign": {
+    "family": "membrane",
+    "topology": [
+      "folds"
+    ],
+    "near": [
+      "sail"
+    ],
+    "motion": [
+      "lag"
+    ],
+    "actions": []
+  },
+  "adapter": "silkreef@1"
+}

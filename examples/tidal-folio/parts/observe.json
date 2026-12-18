@@ -1,0 +1,50 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "tidal-folio@1",
+  "traits": {
+    "coast": {
+      "clip": "Ebb",
+      "view": "top",
+      "seconds": [
+        0,
+        1.75,
+        2.75,
+        4.2,
+        6.2
+      ]
+    },
+    "spread": {
+      "clip": "Ebb",
+      "view": "top",
+      "seconds": [
+        0,
+        1.75,
+        2.75,
+        4.2,
+        6.2
+      ]
+    },
+    "lift": {
+      "clip": "Ebb",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.75,
+        2.75,
+        4.2,
+        6.2
+      ]
+    },
+    "twist": {
+      "clip": "Ebb",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.75,
+        2.75,
+        4.2,
+        6.2
+      ]
+    }
+  }
+}

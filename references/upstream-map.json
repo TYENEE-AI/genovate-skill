@@ -1,0 +1,544 @@
+[
+  {
+    "repo": "elvarofficial/teardown",
+    "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+    "path": "sims/kit/util.js",
+    "sha256": "d469dbe34188b426a40228347d9e6796a26256dc5a6fa83e857d69c2384f5f73",
+    "lines": [
+      [
+        4,
+        5
+      ],
+      [
+        11,
+        14
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        41,
+        64
+      ]
+    ],
+    "local": "kit/vendor/teardown/curves.mjs",
+    "license": "MIT",
+    "dependencies": "none",
+    "status": "ported",
+    "symbols": [
+      "keyed",
+      "prog",
+      "randDir"
+    ]
+  },
+  {
+    "repo": "wheresryan22/anatomy",
+    "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+    "path": "kit/audit.mjs",
+    "sha256": "74e605b5d549c1f31c8a1104db7560057105cf86809bf6ced00e4ac79194c8e2",
+    "lines": [
+      [
+        5,
+        5
+      ],
+      [
+        100,
+        161
+      ],
+      [
+        170,
+        264
+      ]
+    ],
+    "local": "kit/vendor/anatomy/field.mjs",
+    "license": "MIT",
+    "dependencies": "local vector arithmetic",
+    "status": "ported",
+    "symbols": [
+      "polyDistance",
+      "polygonDistance",
+      "cappedSegment",
+      "sdf",
+      "baseSdf",
+      "cutDistance",
+      "boundsOf"
+    ]
+  },
+  {
+    "repo": "AirsupHQ/machine-skill",
+    "commit": "e0bd066ac5beaf48512935de2fc0f0e55636853a",
+    "path": "scripts/lib/png.mjs",
+    "sha256": "070beb972dfca9e34600c3bd03e487dfd4b71258d145db9a0f47e76fbc9b7cff",
+    "lines": [
+      [
+        29,
+        39
+      ]
+    ],
+    "local": "kit/vendor/machine-skill/pink.mjs",
+    "license": "MIT",
+    "dependencies": "none",
+    "status": "ported",
+    "symbols": [
+      "pinkStats"
+    ]
+  },
+  {
+    "repo": "apekshik/anymachine",
+    "commit": "d7b9bbdba880cad7ea654f561956b08ac1252d23",
+    "path": "backpacks/scripts/softlib.py",
+    "sha256": "9f029c847cede0a46eda113692028f274cda9b6dc7a9a5ebdfe57c2686e92805",
+    "lines": [
+      [
+        114,
+        122
+      ],
+      [
+        149,
+        162
+      ]
+    ],
+    "local": "kit/vendor/anymachine/path.mjs",
+    "license": "MIT",
+    "dependencies": "three",
+    "status": "ported",
+    "symbols": [
+      "rrect_profile",
+      "resample"
+    ]
+  },
+  {
+    "repo": "apekshik/anymachine",
+    "commit": "d7b9bbdba880cad7ea654f561956b08ac1252d23",
+    "path": "backpacks/scripts/rig_parts.py",
+    "sha256": "d9cdf5bb6d6bc132a73f2bc037bda7995a816743e627f37966c6fa6dbf8a8d73",
+    "lines": [
+      [
+        112,
+        153
+      ]
+    ],
+    "local": "kit/vendor/anymachine/path.mjs",
+    "license": "MIT",
+    "dependencies": "three",
+    "status": "ported",
+    "symbols": [
+      "fit_chain_to_path",
+      "chain_weights"
+    ]
+  },
+  {
+    "repo": "AirsupHQ/machine-skill",
+    "commit": "e0bd066ac5beaf48512935de2fc0f0e55636853a",
+    "path": "kit/lab-kit.js",
+    "lines": [
+      [
+        34,
+        35
+      ],
+      [
+        45,
+        58
+      ]
+    ],
+    "local": "kit/vendor/machine-skill/math.mjs",
+    "sha256": "6b6bf13e2f146eb725547538ce9700b0926b63885528cf8ed5f7b85cadb7f236",
+    "license": "MIT",
+    "dependencies": "none",
+    "symbols": [
+      "clamp",
+      "lerp",
+      "approach",
+      "table",
+      "rk4"
+    ],
+    "status": "extracted"
+  },
+  {
+    "repo": "elvarofficial/teardown",
+    "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+    "path": "sims/kit/director.js",
+    "lines": [
+      [
+        44,
+        53
+      ]
+    ],
+    "local": "kit/vendor/teardown/clock.mjs",
+    "sha256": "212507760f382f483a1969a967854890032449fa1f5147a71913279dc6b8375f",
+    "license": "MIT",
+    "dependencies": "none",
+    "symbols": [
+      "before"
+    ],
+    "status": "extracted"
+  },
+  {
+    "repo": "wheresryan22/anatomy",
+    "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+    "path": "kit/iso-kit.mjs",
+    "lines": [
+      [
+        1,
+        32
+      ]
+    ],
+    "local": "kit/vendor/anatomy/projection.mjs",
+    "sha256": "6d3ecc725d30c3b0346da309cf61dfa5a65017c23620bbd4093009d4fb104018",
+    "license": "MIT",
+    "dependencies": "none",
+    "symbols": [
+      "iso",
+      "cameraOf",
+      "depthOf",
+      "pathOf"
+    ],
+    "status": "extracted"
+  },
+  {
+    "repo": "apekshik/anymachine",
+    "commit": "d7b9bbdba880cad7ea654f561956b08ac1252d23",
+    "path": "backpacks/scripts/glb_pose_distance.py",
+    "lines": [
+      [
+        26,
+        49
+      ]
+    ],
+    "local": "kit/vendor/anymachine/distance.mjs",
+    "sha256": "ae556b5cd42c59582f3c2a5976a731507c17249c0a328648849274498ba14c48",
+    "license": "MIT",
+    "dependencies": "none",
+    "symbols": [
+      "comparePose"
+    ],
+    "status": "ported"
+  },
+  {
+    "repo": "AirsupHQ/machine-skill",
+    "commit": "e0bd066ac5beaf48512935de2fc0f0e55636853a",
+    "path": "kit/lab-kit.js",
+    "blob": "ef055b4a685087147145788b19253a531d8cf0fc",
+    "sha256": "6b6bf13e2f146eb725547538ce9700b0926b63885528cf8ed5f7b85cadb7f236",
+    "lines": [
+      [
+        277,
+        320
+      ],
+      [
+        370,
+        402
+      ]
+    ],
+    "local": "kit/vendor/machine-skill/rotary.mjs",
+    "symbols": [
+      "lathe",
+      "shell",
+      "blade"
+    ],
+    "status": "extracted, UV clamp and downstream topology reconstruction",
+    "tests": "evals/geometry93.mjs",
+    "license": "MIT",
+    "dependencies": "three / local modules",
+    "version": "0.9.3"
+  },
+  {
+    "repo": "wheresryan22/anatomy",
+    "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+    "path": "kit/audit.mjs",
+    "blob": "7fc329342210e9130f3dcdac2537cb9022c36e56",
+    "sha256": "74e605b5d549c1f31c8a1104db7560057105cf86809bf6ced00e4ac79194c8e2",
+    "lines": [
+      [
+        11,
+        40
+      ]
+    ],
+    "local": "kit/vendor/anatomy/traced.mjs",
+    "symbols": [
+      "traced"
+    ],
+    "status": "radius-only extraction plus tangent error",
+    "tests": "evals/geometry93.mjs",
+    "license": "MIT",
+    "dependencies": "three / local modules",
+    "version": "0.9.3"
+  },
+  {
+    "repo": "wheresryan22/anatomy",
+    "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+    "path": "kit/audit.mjs",
+    "blob": "7fc329342210e9130f3dcdac2537cb9022c36e56",
+    "sha256": "74e605b5d549c1f31c8a1104db7560057105cf86809bf6ced00e4ac79194c8e2",
+    "lines": [
+      [
+        402,
+        449
+      ],
+      [
+        1859,
+        1892
+      ]
+    ],
+    "local": "kit/inspection/samples.mjs",
+    "symbols": [
+      "springStates",
+      "explodeStates"
+    ],
+    "status": "adapted prefix, release and reversal coverage",
+    "tests": "evals/inspection93.mjs",
+    "license": "MIT",
+    "dependencies": "three / local modules",
+    "version": "0.9.3"
+  },
+  {
+    "repo": "elvarofficial/teardown",
+    "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+    "path": "sims/v8-shared/engine.js",
+    "blob": "d596eb9376885e9e592d0e76dfa608fda06117b5",
+    "sha256": "d97d46ecc48750c7698c22904d1732929bbf7f23d1f16844b4780dc86e8d10d0",
+    "lines": [
+      [
+        492,
+        508
+      ]
+    ],
+    "local": "kit/shared/separation.mjs",
+    "symbols": [
+      "staggered release"
+    ],
+    "status": "time windows generalized; quintic easing",
+    "tests": "evals/inspection93.mjs",
+    "license": "MIT",
+    "dependencies": "three / local modules",
+    "version": "0.9.3"
+  },
+  {
+    "repo": "AirsupHQ/machine-skill",
+    "commit": "e0bd066ac5beaf48512935de2fc0f0e55636853a",
+    "path": "kit/lab-kit.js",
+    "blob": "ef055b4a685087147145788b19253a531d8cf0fc",
+    "sha256": "6b6bf13e2f146eb725547538ce9700b0926b63885528cf8ed5f7b85cadb7f236",
+    "lines": [
+      [
+        873,
+        897
+      ],
+      [
+        924,
+        932
+      ]
+    ],
+    "local": "kit/shared/separation.mjs",
+    "symbols": [
+      "place"
+    ],
+    "status": "world displacement, independent owner graph",
+    "tests": "evals/inspection93.mjs",
+    "license": "MIT",
+    "dependencies": "three / local modules",
+    "version": "0.9.3"
+  },
+  {
+    "repo": "elvarofficial/teardown",
+    "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+    "path": "sims/strandbeest-shared/jansen.js",
+    "blob": "3e510416f4833fbfdf0d22477cec1f5db1044470",
+    "sha256": "41729383c3635ae8bdf7ec11da172a7d938e504053f966070bd11f0209e1158f",
+    "lines": [
+      [
+        9,
+        19
+      ]
+    ],
+    "local": "kit/shared/dynamics.mjs",
+    "symbols": [
+      "cc"
+    ],
+    "status": "ported with branch continuity and unreachable residual",
+    "tests": "evals/motion93.mjs",
+    "license": "MIT",
+    "dependencies": "three / local modules",
+    "version": "0.9.3"
+  },
+  {
+    "repo": "apekshik/anymachine",
+    "commit": "d7b9bbdba880cad7ea654f561956b08ac1252d23",
+    "path": "spider/scripts/spider_lib.py",
+    "blob": "3f005432e9c8e5e289f99cd9597960ea12266e97",
+    "sha256": "d96f22adc06c7089f2e601edf1e1c802e4d4e1de1822a51043d183632ae89dfc",
+    "lines": [
+      [
+        107,
+        129
+      ]
+    ],
+    "local": "kit/shared/dynamics.mjs",
+    "symbols": [
+      "leg_ik"
+    ],
+    "status": "ported to local coordinates and twoLink",
+    "tests": "evals/motion93.mjs",
+    "license": "MIT",
+    "dependencies": "three / local modules",
+    "version": "0.9.3"
+  },
+  {
+    "repo": "apekshik/anymachine",
+    "commit": "d7b9bbdba880cad7ea654f561956b08ac1252d23",
+    "path": "hardsurface/dugout_blender/props_hand/_common/hs.py",
+    "blob": "cf96a25e153637d6e7e7bf1bdb247e9d43c8fc55",
+    "sha256": "01e9db7c7ad8cb64fe866c76a60adb59837f6224085072a5dc9af15835eff8ab",
+    "lines": [
+      [
+        199,
+        208
+      ]
+    ],
+    "local": "kit/bake/groups.mjs",
+    "symbols": [
+      "Build.finish"
+    ],
+    "status": "independent local low copy and separate CPU sources",
+    "tests": "evals/bake93.mjs",
+    "license": "MIT",
+    "dependencies": "three / local modules",
+    "version": "0.9.3"
+  },
+  {
+    "repo": "elvarofficial/teardown",
+    "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+    "path": "sims/strandbeest-shared/jansen.js",
+    "lines": [
+      [
+        1,
+        66
+      ]
+    ],
+    "local": "evals/fixtures/jansen.mjs",
+    "symbols": [
+      "solveLeg",
+      "solveMirror",
+      "footLift"
+    ],
+    "status": "numerical fixture only",
+    "license": "MIT",
+    "version": "0.9.5",
+    "tests": "evals/release95.mjs"
+  },
+  {
+    "repo": "AirsupHQ/machine-skill",
+    "commit": "e0bd066ac5beaf48512935de2fc0f0e55636853a",
+    "path": "kit/lab-kit.js",
+    "lines": [
+      [
+        331,
+        365
+      ],
+      [
+        433,
+        460
+      ]
+    ],
+    "local": "kit/vendor/machine-skill/geometry.mjs",
+    "symbols": [
+      "gear",
+      "pipe",
+      "bolts",
+      "spring"
+    ],
+    "status": "adapted with shared rings for watertight caps",
+    "license": "MIT",
+    "version": "0.9.5",
+    "tests": "evals/release95.mjs"
+  },
+  {
+    "repo": "apekshik/anymachine",
+    "commit": "d7b9bbdba880cad7ea654f561956b08ac1252d23",
+    "path": "spider/scripts/spider_lib.py",
+    "lines": [
+      [
+        71,
+        226
+      ]
+    ],
+    "local": "kit/shared/gait.mjs",
+    "symbols": [
+      "walk_state",
+      "_smooth"
+    ],
+    "status": "numeric port with moving frame contact",
+    "license": "MIT",
+    "version": "0.9.5",
+    "tests": "evals/release95.mjs"
+  },
+  {
+    "repo": "apekshik/anymachine",
+    "commit": "d7b9bbdba880cad7ea654f561956b08ac1252d23",
+    "path": "quadruped/scripts/gait.py",
+    "lines": [
+      [
+        50,
+        74
+      ],
+      [
+        91,
+        279
+      ]
+    ],
+    "local": "kit/shared/gait.mjs",
+    "symbols": [
+      "ik_local",
+      "stance"
+    ],
+    "status": "adapted using contact and twoLink",
+    "license": "MIT",
+    "version": "0.9.5",
+    "tests": "evals/release95.mjs"
+  },
+  {
+    "repo": "wheresryan22/anatomy",
+    "commit": "1482e8469b0a9e0d8cc18ea2740a01423d29ae80",
+    "path": "kit/audit.mjs",
+    "lines": [
+      [
+        1532,
+        1618
+      ],
+      [
+        1859,
+        1870
+      ]
+    ],
+    "local": "kit/inspection/global.mjs",
+    "symbols": [
+      "coverage",
+      "explodeStates"
+    ],
+    "status": "adapted algorithm for actual depth footprints and reversible samples",
+    "license": "MIT",
+    "version": "0.9.5",
+    "tests": "evals/release95.mjs"
+  },
+  {
+    "repo": "elvarofficial/teardown",
+    "commit": "a91262ac1109051e014662d42ecb0b7bc1f113b1",
+    "path": "sims/v8-shared/engine.js",
+    "lines": [
+      [
+        485,
+        535
+      ]
+    ],
+    "local": "kit/inspection/global.mjs",
+    "symbols": [
+      "ops.explode",
+      "lay"
+    ],
+    "status": "analogue via dependencies and local phase",
+    "license": "MIT",
+    "version": "0.9.5",
+    "tests": "evals/release95.mjs"
+  }
+]

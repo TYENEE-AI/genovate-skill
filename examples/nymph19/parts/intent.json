@@ -1,0 +1,25 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "叶片环抱可升降的莲蓬",
+  "focus": [
+    "basin"
+  ],
+  "directions": [
+    {
+      "id": "lily",
+      "principle": "从荷叶的转轴向上举升",
+      "mass": "低矮叠瓣绕轴分布",
+      "motion": "自外向内开放",
+      "risk": "底面操作容易被遮挡"
+    },
+    {
+      "id": "tower",
+      "principle": "花茎悬起莲蓬",
+      "mass": "花梗与高脚花盏",
+      "motion": "先抬后展",
+      "risk": "盛物重心较高"
+    }
+  ],
+  "selected": "lily",
+  "reason": "低重心使人更容易从上方取出回形针，转盘和花苞接触紧凑"
+}

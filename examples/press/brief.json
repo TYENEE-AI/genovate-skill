@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "id": "press",
+  "revision": 2,
+  "parentRevision": 1,
+  "seed": 180641,
+  "prompt": "给我做台老式墨绿卧式往复机的可动小样。左边黄铜大飞轮带着一根红色连杆，推右边银色滑块来回走。只要这一种构型，正面能看清它怎么动。",
+  "preserve": [
+    "黄铜轮与红杆实连",
+    "滑块水平往复"
+  ],
+  "avoid": [],
+  "design": {
+    "assumptions": [
+      "单一指定构型，标准材质，无贴图"
+    ],
+    "silhouette": "左圆右长，轮辐留空，杆在轴前",
+    "drive": "曲柄销带动定长连杆，推拉十字头",
+    "focus": [
+      "轮缘",
+      "曲柄销",
+      "导轨"
+    ]
+  },
+  "behavior": {
+    "verb": "往复",
+    "trigger": "turn",
+    "durationSec": 6,
+    "sampleHz": 24,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  },
+  "change": "把支架上段退到滑块后面，红杆前移，检查滑块在两个行程端点的间隙。"
+}

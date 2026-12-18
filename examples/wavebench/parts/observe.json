@@ -1,0 +1,50 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "tidebox@1",
+  "traits": {
+    "stroke": {
+      "clip": "Tide",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.75,
+        1.5,
+        2.25,
+        3,
+        4.5
+      ],
+      "track": "crest2"
+    },
+    "phase": {
+      "clip": "Tide",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.75,
+        1.5,
+        2.25,
+        3,
+        4.5
+      ],
+      "track": "crest2"
+    },
+    "span": {
+      "clip": "Tide",
+      "seconds": [
+        0,
+        1.5,
+        3
+      ],
+      "view": "front"
+    },
+    "sail": {
+      "clip": "Tide",
+      "seconds": [
+        0,
+        1.5,
+        3
+      ],
+      "view": "side"
+    }
+  }
+}

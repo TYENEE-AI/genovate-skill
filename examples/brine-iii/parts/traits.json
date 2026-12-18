@@ -1,0 +1,121 @@
+{
+  "adapter": "brine@1",
+  "traits": {
+    "wave":{"label":"脉络起伏","min":-1,"max":1,"kind":"number"},
+    "count": {
+      "label": "帆数",
+      "min": 10,
+      "max": 20,
+      "kind": "integer"
+    },
+    "width": {
+      "label": "帆宽",
+      "min": 0.68,
+      "max": 1.35,
+      "kind": "number"
+    },
+    "curl": {
+      "label": "帆尖弯度",
+      "min": -0.18,
+      "max": 0.32,
+      "kind": "number"
+    },
+    "twist": {
+      "label": "扭角",
+      "min": 0.55,
+      "max": 1.65,
+      "kind": "number"
+    },
+    "reverse": {
+      "label": "反向热锋",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    },
+    "power": {
+      "label": "节奏曲线",
+      "min": 0.65,
+      "max": 1.55,
+      "kind": "number"
+    },
+    "scale": {
+      "label": "纹理密度",
+      "min": 0.45,
+      "max": 2,
+      "kind": "number"
+    },
+    "pattern": {
+      "label": "纹样",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    },
+    "flex": {
+      "label": "柔性响应",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    }
+  },
+  "concepts": [
+    [
+      "稀疏长叶",
+      "增大空隙，让每片都能单独读出。",
+      "背面略空",
+      {
+        "count": 10,
+        "width": 0.77,
+        "twist": 0.58
+      }
+    ],
+    [
+      "满弦",
+      "帆缘向外卷曲，像张满的弓。",
+      "侧翼可能重叠",
+      {
+        "width": 1.21,
+        "curl": 0.29
+      }
+    ],
+    [
+      "逆潮",
+      "沿另一侧传播，帆尖向内扣。",
+      "远端藏在环后",
+      {
+        "count": 18,
+        "curl": -0.16,
+        "reverse": 1
+      }
+    ]
+  ],
+  "fabric":"pan1",
+  "span": 4.8,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1.98,
+    2.56
+  ],
+  "relay": {
+    "prefix": "cup",
+    "window": 2.9,
+    "level": 60
+  },
+  "ports": {
+    "fringe": {
+      "type": "fan",
+      "size": 0.25,
+      "capacity": 6
+    }
+  },
+  "defaults": [
+    "width",
+    "curl",
+    "twist",
+    "power"
+  ]
+}

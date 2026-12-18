@@ -1,0 +1,165 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "sundial@1",
+  "traits": {
+    "wing": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "beat": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "tail": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "palette": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL",
+      "evidence": [
+        "material"
+      ]
+    },
+    "fanCount": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "chord": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "warp": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "tip": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "lag": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "antenna": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "coil": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    },
+    "pitch": {
+      "clip": "Hover",
+      "view": "top",
+      "seconds": [
+        0,
+        0.48,
+        1.08,
+        1.76,
+        2.6,
+        3.32
+      ],
+      "track": "tipL"
+    }
+  }
+}

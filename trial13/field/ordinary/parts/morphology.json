@@ -1,0 +1,37 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 1,
+  "modules": [
+    {
+      "id": "hull",
+      "builder": "race",
+      "rootPart": "frame",
+      "editable": [
+        "spanR"
+      ],
+      "role": "hull"
+    },
+    {
+      "id": "output",
+      "builder": "reed",
+      "rootPart": "post0",
+      "editable": [
+        "vanes",
+        "length",
+        "crown"
+      ],
+      "role": "output"
+    },
+    {
+      "id": "control",
+      "builder": "phase",
+      "rootPart": "meter",
+      "editable": [
+        "tilt",
+        "delay",
+        "policy"
+      ],
+      "role": "control"
+    }
+  ]
+}

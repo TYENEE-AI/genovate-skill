@@ -1,0 +1,71 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "nautilus@1",
+  "traits": {
+    "span": {
+      "clip": "Answer",
+      "track": "heart",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.6,
+        2.5,
+        3.8,
+        5.6,
+        6.8
+      ]
+    },
+    "lobes": {
+      "clip": "Answer",
+      "track": "heart",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.6,
+        2.5,
+        3.8,
+        5.6,
+        6.8
+      ]
+    },
+    "folds": {
+      "clip": "Answer",
+      "track": "heart",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.6,
+        2.5,
+        3.8,
+        5.6,
+        6.8
+      ]
+    },
+    "delay": {
+      "clip": "Answer",
+      "track": "heart",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.6,
+        2.5,
+        3.8,
+        5.6,
+        6.8
+      ]
+    },
+    "drift": {
+      "clip": "Answer",
+      "track": "heart",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.6,
+        2.5,
+        3.8,
+        5.6,
+        6.8
+      ]
+    }
+  }
+}

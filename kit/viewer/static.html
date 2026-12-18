@@ -1,0 +1,15 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Genovate · 装配预览</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ef;color:#213437;font:15px/1.65 system-ui}canvas{display:block;width:100%;height:100%;touch-action:none}main{display:grid;height:100dvh;grid-template-columns:minmax(0,1fr) 310px}section{min-height:0;position:relative}aside{padding:26px;background:#fff;overflow:auto}small{letter-spacing:.14em;color:#a84624}h1{font-size:25px;margin:14px 0}button,select,input{font:inherit;accent-color:#bc4e2c}select,input{width:100%;padding:6px;border:1px solid #d3d7d3;border-radius:6px;background:white}button{border:none;background:#1b4041;color:white;padding:9px 15px;border-radius:8px;cursor:pointer}button:disabled{opacity:.42}label{display:block;margin:13px 0}#status{background:#f3f3ed;padding:10px 12px;border-radius:8px}#note{position:absolute;left:4%;bottom:3%;pointer-events:none}#reset{background:#e8efec;color:#234}@media(max-width:760px){main{grid-template-columns:1fr;grid-template-rows:48dvh 52dvh}aside{padding:14px 22px}h1{margin:5px 0;font-size:20px}#note{font-size:12px}}
+</style>
+<main><section><canvas></canvas><div id="note">拖空白旋转　·　滚轮缩放　·　Y 向上，单位 m</div></section>
+<aside><small>GENOVATE　/　IMPORT</small><h1>装配预览</h1><p id="status" role="status">正在读取网格…</p>
+<div id="tools" hidden>
+<label>操作<select id="mode"><option value="rotate">旋转铰链</option><option value="slide">滑动导轨</option></select></label>
+<label>可动件<select id="part"></select></label><label>固定件<select id="fixed"></select></label>
+<button id="pick">拾取轴线与抓点</button> <button id="reset">重选</button>
+<label id="amount">行程（度）</label><input type="number" id="range" value="90" step="any">
+<label>短拖预览<input type="range" id="test" min="0" max="100" value="0" disabled></label>
+<button id="save" disabled>保存绑定文件 ↓</button></div></aside></main>
+<script type="application/octet-stream" id="model">@@MODEL@@</script><script type="application/json" id="meta">@@META@@</script><script>@@SCRIPT@@</script></html>

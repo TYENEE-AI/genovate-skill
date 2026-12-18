@@ -1,0 +1,58 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "hushfold@1",
+  "traits": {
+    "depth": {
+      "clip": "Sounding",
+      "track": "fold2",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.1,
+        2.4,
+        3.1,
+        4.7,
+        6.2
+      ]
+    },
+    "flutes": {
+      "clip": "Sounding",
+      "track": "fold2",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.1,
+        2.4,
+        3.1,
+        4.7,
+        6.2
+      ]
+    },
+    "arch": {
+      "clip": "Sounding",
+      "track": "fold2",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.1,
+        2.4,
+        3.1,
+        4.7,
+        6.2
+      ]
+    },
+    "delay": {
+      "clip": "Sounding",
+      "track": "fold2",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.1,
+        2.4,
+        3.1,
+        4.7,
+        6.2
+      ]
+    }
+  }
+}

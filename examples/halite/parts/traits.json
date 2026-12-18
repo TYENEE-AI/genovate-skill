@@ -1,0 +1,120 @@
+{
+  "clip": "Cycle",
+  "span": 15.2,
+  "center": [
+    0,
+    1,
+    0
+  ],
+  "track": "knee0",
+  "stage": [
+    0,
+    0.55,
+    1.6,
+    2.45,
+    3.7,
+    5.24
+  ],
+  "sceneDesign": {
+    "family": "crawler",
+    "socket": {
+      "type": "hinge",
+      "dof": [
+        "yaw",
+        "curl"
+      ],
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "size": [
+        0.18,
+        0.29
+      ],
+      "unit": 1,
+      "role": "touch",
+      "goal": "carry",
+      "sense": 1,
+      "at": [
+        -1.68,
+        1.47,
+        2.91
+      ],
+      "part": "deck",
+      "capacity": 1,
+      "reach": 2.45
+    },
+    "near": [
+      "crest",
+      "shield",
+      "reach"
+    ],
+    "topology": [
+      "stations", "equalizer"
+    ],
+    "motion": [
+      "pace",
+      "stride",
+      "lift"
+    ],
+    "actions": [
+      "均衡",
+      "先落后足",
+      "慢速贴地"
+    ]
+  },
+  "traits": {
+    "equalizer":{"label":"联动配平副翼","kind":"integer","min":0,"max":1},
+    "accessBay":{"label":"检修口分流","kind":"integer","min":1,"max":2},
+    "pace": {
+      "label": "负重步序",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    },
+    "reach": {
+      "label": "跨距",
+      "min": 1.12,
+      "max": 1.59,
+      "kind": "number"
+    },
+    "stride": {
+      "label": "步长",
+      "min": 0.72,
+      "max": 1.29,
+      "kind": "number"
+    },
+    "lift": {
+      "label": "抬脚",
+      "min": 0.17,
+      "max": 0.45,
+      "kind": "number"
+    },
+    "stations": {
+      "label": "承重站",
+      "min": 4,
+      "max": 6,
+      "kind": "integer"
+    },
+    "shield": {
+      "label": "隔磁夹层",
+      "kind": "integer",
+      "min": 0,
+      "max": 1
+    },
+    "crest": {
+      "label": "镜鞍半径",
+      "kind": "number",
+      "min": 1.14,
+      "max": 1.68
+    }
+  },
+  "adapter": "halite@1"
+}
+

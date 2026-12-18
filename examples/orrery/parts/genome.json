@@ -1,0 +1,8 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "orrery@1",
+  "reach": 1.12,
+  "arch": 0.25,
+  "lag": 0.96,
+  "stroke": 1.08
+}

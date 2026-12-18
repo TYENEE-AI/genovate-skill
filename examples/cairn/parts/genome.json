@@ -1,0 +1,10 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "cairn@1",
+  "layout": 0,
+  "reach": 1.37,
+  "hood": 0.68,
+  "stride": 1.17,
+  "lift": 0.31,
+  "palette": 0
+}

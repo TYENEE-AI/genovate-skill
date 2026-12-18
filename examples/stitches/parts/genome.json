@@ -1,0 +1,6 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "stitches@1",
+  "size": 1,
+  "delay": 0.31
+}

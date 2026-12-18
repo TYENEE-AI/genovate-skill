@@ -1,0 +1,47 @@
+{
+  "adapter": "pelagos@1",
+  "clip": "Dive",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 10,
+  "stage": [
+    0,
+    0.72,
+    1.62,
+    2.64,
+    3.9000000000000004,
+    4.9799999999999995
+  ],
+  "track": "tipL",
+  "traits": {
+    "span": {
+      "kind": "number",
+      "label": "鳍展",
+      "min": 0.68,
+      "max": 1.35
+    },
+    "surge": {
+      "kind": "number",
+      "label": "尾波强度",
+      "min": 0.55,
+      "max": 1.32
+    },
+    "crown": {
+      "kind": "number",
+      "label": "背弓高度",
+      "min": 0.62,
+      "max": 1.55
+    }
+  },
+  "defaults": [
+    "span",
+    "surge",
+    "crown"
+  ],
+  "behaviorTraits": [
+    "surge"
+  ]
+}

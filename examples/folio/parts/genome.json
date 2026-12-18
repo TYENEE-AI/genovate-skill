@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "folio@1",
+  "count": 5,
+  "height": 2.14,
+  "hysteresis": 0.43
+}

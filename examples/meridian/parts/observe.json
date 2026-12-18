@@ -1,0 +1,178 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "meridian@1",
+  "traits": {
+    "layout": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "radius": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "gauge": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "spokes": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "pads": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "tread": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "mass": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "stays": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "beam": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "damping": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "scan": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "balance": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "pad0x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "evidence": [
+        "material"
+      ]
+    }
+  }
+}

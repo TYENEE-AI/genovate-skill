@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "id": "scribe130",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "在强风的盐原上造一台能把阵风刻进金属带的地质仪器。像旧天文台的精密机械。让人能拖风标，看它怎样卸荷，拆开手动反转读出机构。",
+  "preserve": [
+    "弧形母架",
+    "刻针"
+  ],
+  "avoid": [],
+  "seed": 658,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    }
+  },
+  "behavior": {
+    "verb": "Write",
+    "trigger": "gust",
+    "durationSec": 5,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

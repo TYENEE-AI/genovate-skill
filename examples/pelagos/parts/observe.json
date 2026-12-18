@@ -1,0 +1,45 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "pelagos@1",
+  "traits": {
+    "span": {
+      "clip": "Dive",
+      "view": "top",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "tipL"
+    },
+    "surge": {
+      "clip": "Dive",
+      "view": "top",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "tipL"
+    },
+    "crown": {
+      "clip": "Dive",
+      "view": "top",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "tipL"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ferry",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 9601,
+  "prompt": "微重力下，让分布式检修臂交替抱持轨道接口，另一端主动反向补偿。",
+  "preserve": [
+    "中央通孔",
+    "双向补偿"
+  ],
+  "avoid": [
+    "脱节",
+    "运动时穿透主体"
+  ],
+  "design": {
+    "concept": "微重力下，让分布式检修臂交替抱持轨道接口，另一端主动反向补偿。",
+    "keep": [
+      "中央通孔",
+      "双向补偿"
+    ],
+    "views": [
+      "微重力下，让分布式检修臂交替抱持轨道接口，另一端主动反向补偿。",
+      "中央通孔",
+      "双向补偿"
+    ],
+    "assumptions": [
+      "概念运动，展示坐标随主体移动。"
+    ],
+    "mutable": [
+      "承托形式",
+      "臂展",
+      "内孔半径",
+      "末端",
+      "抬臂幅度"
+    ]
+  },
+  "behavior": {
+    "verb": "Cycle",
+    "trigger": "run",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

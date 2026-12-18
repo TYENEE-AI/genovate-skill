@@ -1,0 +1,8 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "hushfold@1",
+  "depth": 0.235,
+  "flutes": 13,
+  "arch": 0.155,
+  "delay": 0.14
+}

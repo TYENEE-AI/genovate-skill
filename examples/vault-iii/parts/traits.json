@@ -1,0 +1,94 @@
+{
+  "adapter": "vault@1",
+  "traits": {
+    "arch": {
+      "label": "肩弓",
+      "min": 0.6,
+      "max": 1.45,
+      "kind": "number"
+    },
+    "track": {
+      "label": "足间距",
+      "min": 0.88,
+      "max": 1.24,
+      "kind": "number"
+    },
+    "sway": {
+      "label": "横移幅度",
+      "min": 0.075,
+      "max": 0.27,
+      "kind": "number"
+    },
+    "stride": {
+      "label": "跨距",
+      "min": 0.42,
+      "max": 0.64,
+      "kind": "number"
+    },
+    "side": {
+      "label": "侧移",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    },
+    "detail": {
+      "label": "精雕",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    },
+    "scale": {
+      "label": "纹理密度",
+      "min": 0.45,
+      "max": 2,
+      "kind": "number"
+    }
+  },
+  "concepts": [
+    [
+      "宽肩",
+      "外扩肩甲，足端留出支撑空间。",
+      "转向时更宽",
+      {
+        "arch": 1.43,
+        "track": 1.16
+      }
+    ],
+    [
+      "窄桥",
+      "收窄躯干，露出近侧叉耳。",
+      "肩甲与支座更近",
+      {
+        "arch": 0.62,
+        "track": 0.9
+      }
+    ],
+    [
+      "侧探",
+      "宽足横移，身体在足间摆动。",
+      "体重变化更明显",
+      {
+        "track": 1.24,
+        "side": 1,
+        "sway": 0.24
+      }
+    ]
+  ],
+  "span": 5.4,
+  "center": [
+    0.28,
+    1.37,
+    0
+  ],
+  "stage": [
+    0,
+    1.43,
+    3.95
+  ],
+  "defaults": [
+    "arch",
+    "track",
+    "stride",
+    "sway"
+  ]
+}

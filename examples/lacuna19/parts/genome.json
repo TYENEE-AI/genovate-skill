@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "silva@1",
+  "mode": 0,
+  "scale": 1,
+  "lag": 0.17
+}

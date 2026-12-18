@@ -1,0 +1,55 @@
+{
+  "length": 3,
+  "views": {
+    "side": {
+      "file": "board.png",
+      "rect": [
+        0,
+        0,
+        627,
+        627
+      ],
+      "threshold": 197
+    },
+    "top": {
+      "file": "board.png",
+      "rect": [
+        627,
+        0,
+        627,
+        627
+      ],
+      "threshold": 197
+    },
+    "front": {
+      "file": "board.png",
+      "rect": [
+        0,
+        627,
+        627,
+        627
+      ],
+      "threshold": 197
+    }
+  },
+  "details": [
+    {
+      "file": "board.png",
+      "rect": [
+        627,
+        627,
+        627,
+        627
+      ],
+      "threshold": 197,
+      "part": "comb8",
+      "width": 0.138,
+      "center": [
+        0.016,
+        0.222,
+        0
+      ],
+      "view": "side"
+    }
+  ]
+}

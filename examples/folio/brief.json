@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0",
+  "id": "folio",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "窗边有一台随纸张湿度逐页张开的晾纸器。推湿度尺、拨纸页，推头会留下黄铜书签。",
+  "preserve": [
+    "五折和纸",
+    "榫接木座",
+    "黄铜书签"
+  ],
+  "avoid": [],
+  "seed": 67289,
+  "design": {
+    "language": {
+      "primary": "minimal"
+    },
+    "identity": "错落悬页",
+    "negativeSpace": "书签轨迹和页间隙",
+    "readAt": [
+      "全景轮廓",
+      "操作中景",
+      "接口特写"
+    ],
+    "worldRule": "湿度使纸页依次卷起，推抵留签",
+    "hero": [
+      "page0",
+      "rack"
+    ],
+    "quiet": [
+      "page3"
+    ],
+    "materials": "原纸、木料、黄铜",
+    "methods": [
+      "逐层错动",
+      "实材尺度",
+      "接触停留"
+    ]
+  },
+  "behavior": {
+    "verb": "Air",
+    "trigger": "run",
+    "durationSec": 7,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

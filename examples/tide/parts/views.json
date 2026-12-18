@@ -1,0 +1,35 @@
+{
+  "length": 4,
+  "views": {
+    "side": {
+      "file": "koi.png",
+      "rect": [
+        0,
+        70,
+        1190,
+        510
+      ],
+      "fill": true
+    },
+    "top": {
+      "file": "koi.png",
+      "rect": [
+        0,
+        590,
+        1190,
+        380
+      ],
+      "fill": true
+    },
+    "front": {
+      "file": "koi.png",
+      "rect": [
+        1190,
+        240,
+        340,
+        560
+      ],
+      "fill": true
+    }
+  }
+}

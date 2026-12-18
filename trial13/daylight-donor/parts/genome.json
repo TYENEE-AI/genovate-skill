@@ -1,0 +1,12 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "solarium@1",
+  "bays": 5,
+  "depth": 1.22,
+  "chord": 0.374,
+  "count": 5,
+  "tilt": 1.07,
+  "delay": 0.26,
+  "style": 1,
+  "policy": 2
+}

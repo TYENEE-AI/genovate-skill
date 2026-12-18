@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "id": "cargo130",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "轨道图书馆的偏载驳船，转动曲柄带动装卸拨臂。拖动箱子改变它靠泊时的姿态。",
+  "preserve": [
+    "可调装卸臂"
+  ],
+  "avoid": [],
+  "seed": 308,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    }
+  },
+  "behavior": {
+    "verb": "Unload",
+    "trigger": "load",
+    "durationSec": 4,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

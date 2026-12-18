@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "id": "shoal",
+  "prompt": "一场散落在暮色中的灯会。没有领队，左右两岸都能发起致意，动静传到对岸时减弱，停手后水面归于平静。",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 193117,
+  "behavior": {
+    "verb": "Greet",
+    "trigger": "shoal",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  },
+  "preserve": [],
+  "avoid": []
+}

@@ -1,0 +1,135 @@
+{
+  "adapter": "scribe@1",
+  "clip": "Write",
+  "span": 8.9,
+  "center": [
+    0,
+    2.23,
+    0
+  ],
+  "track": "reed1",
+  "stage": [
+    0,
+    0.8,
+    1.5,
+    2.25,
+    3.3,
+    4.6
+  ],
+  "traits": {
+    "vanes": {
+      "label": "风片数",
+      "min": 7,
+      "max": 13,
+      "kind": "integer"
+    },
+    "length": {
+      "label": "鳞片长度",
+      "min": 1.17,
+      "max": 2.1,
+      "kind": "number"
+    },
+    "crown": {
+      "label": "展开角",
+      "min": 0.97,
+      "max": 1.43,
+      "kind": "number"
+    },
+    "tilt": {
+      "label": "泄压转角",
+      "min": 0.79,
+      "max": 1.54,
+      "kind": "number"
+    },
+    "delay": {
+      "label": "阻尼",
+      "min": 0.09,
+      "max": 0.52,
+      "kind": "number"
+    },
+    "policy": {
+      "label": "卸荷次序",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    },
+    "spanR": {
+      "label": "承力弧半径",
+      "min": 1.22,
+      "max": 1.58,
+      "kind": "number"
+    }
+  },
+  "defaults": [
+    "vanes",
+    "length",
+    "crown",
+    "tilt",
+    "delay",
+    "policy",
+    "spanR"
+  ],
+  "behaviorTraits": [
+    "tilt",
+    "policy",
+    "delay"
+  ],
+  "sceneDesign": {
+    "family": "salt",
+    "ports": [
+      [
+        "hull",
+        "race",
+        "frame",
+        [
+          "spanR"
+        ],
+        "弧形母架",
+        [
+          "foot"
+        ]
+      ],
+      [
+        "output",
+        "reed",
+        "post0",
+        [
+          "vanes",
+          "length",
+          "crown"
+        ],
+        "风簧阵列",
+        [
+          "*"
+        ]
+      ],
+      [
+        "control",
+        "phase",
+        "meter",
+        [
+          "tilt",
+          "delay",
+          "policy"
+        ],
+        "卸荷与记录"
+      ]
+    ],
+    "topology": [
+      "vanes"
+    ],
+    "near": [
+      "length",
+      "crown"
+    ],
+    "motion": [
+      "policy",
+      "delay"
+    ],
+    "actions": [
+      "中心先卸荷",
+      "边缘先卸荷",
+      "从东向西放风"
+    ]
+  }
+}

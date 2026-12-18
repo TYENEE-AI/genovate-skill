@@ -1,0 +1,18 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "offset",
+  "by": "agent",
+  "reason": "偏心甲壳和四臂间有空隙，换撑时手肘朝外。长架和横担削弱了负重感。",
+  "images": [
+    "offset-hero.png",
+    "offset-turn.png",
+    "offset-peak.png",
+    "offset-top.png",
+    "offset-rear.png"
+  ],
+  "source": "e2564d8f681211a7f532b9e7c5bcaf6a0f2a0dd1eb276315f296e6ba406e2977",
+  "alternatives": [
+    "lance",
+    "cradle"
+  ]
+}

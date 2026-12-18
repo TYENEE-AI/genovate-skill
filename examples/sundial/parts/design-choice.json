@@ -1,0 +1,18 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "split",
+  "by": "agent",
+  "reason": "沿用双叶翼的安装框架。当前翼形由成对组件控制，切回 veil 才使用双叶膜面。",
+  "images": [
+    "split-hero.png",
+    "split-turn.png",
+    "split-peak.png",
+    "split-top.png",
+    "split-rear.png"
+  ],
+  "source": "c2850510721a3b9e9f867658384f5631d32bac1ad70ec13d67df26012ba05cf6",
+  "alternatives": [
+    "dart",
+    "fan"
+  ]
+}

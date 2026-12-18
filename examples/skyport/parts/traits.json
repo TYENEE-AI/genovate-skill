@@ -1,0 +1,43 @@
+{
+  "adapter": "skyport@1",
+  "traits": {
+    "depth": {
+      "kind": "number",
+      "label": "浮囊高度",
+      "min": 0.8,
+      "max": 1.18
+    },
+    "stroke": {
+      "kind": "number",
+      "label": "栈桥行程",
+      "min": 0.78,
+      "max": 1.42
+    },
+    "swell": {
+      "kind": "number",
+      "label": "呼吸幅度",
+      "min": 0.73,
+      "max": 1.22
+    }
+  },
+  "clip": "Call",
+  "stage": [
+    0,
+    2,
+    4
+  ],
+  "span": 6.8,
+  "center": [
+    0,
+    0.18,
+    0
+  ],
+  "defaults": [
+    "depth",
+    "stroke",
+    "swell"
+  ],
+  "behaviorTraits": [
+    "stroke"
+  ]
+}

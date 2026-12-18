@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "mooring@1",
+  "reach": 1,
+  "stride": 1,
+  "pack": 1
+}

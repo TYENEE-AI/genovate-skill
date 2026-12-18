@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0",
+  "id": "cairn",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 9606,
+  "prompt": "一座横跨冻土裂缝的重载步行泵站。外甲分节，停步时同步下沉，露出支架与液压件。",
+  "preserve": [
+    "负重梁",
+    "交错承重"
+  ],
+  "avoid": [
+    "脱节",
+    "运动时穿透主体"
+  ],
+  "design": {
+    "concept": "一座横跨冻土裂缝的重载步行泵站。外甲分节，停步时同步下沉，露出支架与液压件。",
+    "keep": [
+      "负重梁",
+      "交错承重"
+    ],
+    "views": [
+      "一座横跨冻土裂缝的重载步行泵站。外甲分节，停步时同步下沉，露出支架与液压件。",
+      "负重梁",
+      "交错承重"
+    ],
+    "assumptions": [
+      "概念运动，展示坐标随主体移动。"
+    ],
+    "mutable": [
+      "支撑阵列",
+      "跨距",
+      "拱高",
+      "步长",
+      "抬脚"
+    ]
+  },
+  "behavior": {
+    "verb": "Cycle",
+    "trigger": "run",
+    "durationSec": 6,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "adapter": "nautilus@1",
+  "span": 5.7,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1.6,
+    2.5,
+    3.8,
+    5.6,
+    6.8
+  ],
+  "traits": {
+    "folds": {
+      "label": "褶皱深度",
+      "min": 0.06,
+      "max": 0.17,
+      "kind": "number"
+    },
+    "span": {
+      "label": "膜径",
+      "min": 0.65,
+      "max": 1.32,
+      "kind": "number"
+    },
+    "delay": {
+      "label": "层间延迟",
+      "min": 0.08,
+      "max": 0.23,
+      "kind": "number"
+    },
+    "lobes": {
+      "label": "瓣尖数",
+      "min": 5,
+      "max": 13,
+      "kind": "integer"
+    },
+    "drift": {
+      "label": "灯芯滞后",
+      "min": 0.18,
+      "max": 1.28,
+      "kind": "number"
+    }
+  },
+  "defaults": [
+    "span",
+    "lobes",
+    "folds"
+  ],
+  "behaviorTraits": [
+    "delay",
+    "drift"
+  ],
+  "clip": "Answer"
+}

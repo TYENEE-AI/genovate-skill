@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0",
+  "id": "heliostat",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 10041,
+  "prompt": "收割低空热流的十足迁徙铸造厂，背着镂空的日轮和分叉吊臂，像一座能走路的城市。",
+  "preserve": [
+    "承重支架",
+    "全足支撑时作业",
+    "中空热交换器"
+  ],
+  "avoid": [
+    "脱节",
+    "运动时穿透主体"
+  ],
+  "design": {
+    "concept": "收割低空热流的十足迁徙铸造厂，背着镂空的日轮和分叉吊臂，像一座能走路的城市。",
+    "keep": [
+      "承重支架",
+      "全足支撑时作业",
+      "中空热交换器"
+    ],
+    "mutable": [
+      "热交换结构",
+      "吊臂",
+      "步态"
+    ],
+    "views": [
+      "移动时侧面",
+      "铸造时正面",
+      "总装展开"
+    ]
+  },
+  "behavior": {
+    "verb": "Cycle",
+    "trigger": "run",
+    "durationSec": 8,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

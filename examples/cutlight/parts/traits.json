@@ -1,0 +1,76 @@
+{
+  "adapter": "cutlight@1",
+  "clip": "Shade",
+  "span": 6.8,
+  "center": [
+    0,
+    0.8,
+    0
+  ],
+  "track": "sail",
+  "stage": [
+    0,
+    0.5,
+    1.9,
+    3,
+    4.3,
+    5.2
+  ],
+  "traits": {
+    "width": {
+      "kind": "number",
+      "min": 2.3,
+      "max": 3,
+      "label": "幅宽"
+    },
+    "chord": {
+      "kind": "number",
+      "min": 0.8,
+      "max": 1.3,
+      "label": "遮光深度"
+    },
+    "sweep": {
+      "kind": "number",
+      "min": 1.12,
+      "max": 1.5,
+      "label": "行程"
+    }
+  },
+  "sceneDesign": {
+    "family": "pressbox",
+    "offer": {
+      "type": "hinge",
+      "dof": [
+        "pitch"
+      ],
+      "role": "baffle",
+      "unit": 0.8,
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "up": [
+        0,
+        1,
+        0
+      ],
+      "size": [
+        0.08,
+        0.14
+      ],
+      "diameter": 0.1,
+      "goal": "shade",
+      "kind": "screen",
+      "part": "sail"
+    },
+    "near": [
+      "width"
+    ],
+    "motion": [
+      "sweep"
+    ],
+    "topology": [],
+    "actions": []
+  }
+}

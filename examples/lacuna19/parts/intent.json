@@ -1,0 +1,25 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "光海中留空的柔性光环",
+  "focus": [
+    "petal0"
+  ],
+  "directions": [
+    {
+      "id": "ripple",
+      "principle": "向四周收集空白",
+      "mass": "漂浮薄翼围合出开放的中心",
+      "motion": "叶脉逐段张开",
+      "risk": "边缘互相遮挡"
+    },
+    {
+      "id": "strand",
+      "principle": "在一条母丝上采光",
+      "mass": "长串两侧的空隙",
+      "motion": "两岸对生",
+      "risk": "不利于闭环"
+    }
+  ],
+  "selected": "ripple",
+  "reason": "环心保留了手绘圈的空白，长链更适合纵向传导"
+}

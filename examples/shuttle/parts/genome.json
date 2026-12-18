@@ -1,0 +1,23 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "shuttle@1",
+  "layout": 0,
+  "span": 2.91,
+  "chord": 0.82,
+  "stroke": 0.17,
+  "trim": 0.21,
+  "palette": 0,
+  "pivot": 0.72,
+  "moduleGraph": [
+    {
+      "id": "wingL",
+      "slot": "wingL",
+      "type": "veil"
+    },
+    {
+      "id": "wingR",
+      "slot": "wingR",
+      "type": "veil"
+    }
+  ]
+}

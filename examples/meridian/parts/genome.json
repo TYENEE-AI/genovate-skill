@@ -1,0 +1,17 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "meridian@1",
+  "layout": 0,
+  "radius": 1.83,
+  "gauge": 1.14,
+  "spokes": 5,
+  "pads": 20,
+  "tread": 0.34,
+  "mass": 0.78,
+  "stays": 0.32,
+  "beam": 0.92,
+  "damping": 0.29,
+  "scan": 0.77,
+  "balance": 0.16,
+  "palette": 0
+}

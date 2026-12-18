@@ -1,0 +1,19 @@
+{
+  "schema": "genovate.body/1",
+  "root": "belt",
+  "mode": "ring",
+  "clips": [
+    {
+      "name": "Tread",
+      "duration": 6,
+      "loop": true,
+      "sync": "contact"
+    },
+    {
+      "name": "Roll",
+      "duration": 6,
+      "loop": true,
+      "sync": "contact"
+    }
+  ]
+}

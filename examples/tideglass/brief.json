@@ -1,0 +1,23 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tideglass",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 934,
+  "prompt": "做一个收集地外潮汐的计时器。打开时光从中间的空眼浮出来。",
+  "preserve": [
+    "中央孔口",
+    "发光的潮珠"
+  ],
+  "avoid": [],
+  "behavior": {
+    "verb": "涨潮",
+    "trigger": "wake",
+    "durationSec": 4,
+    "sampleHz": 24
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "adapter": "tidebox@1",
+  "traits": {
+    "stroke": {
+      "label": "浪高",
+      "min": 0.13,
+      "max": 0.32,
+      "kind": "number"
+    },
+    "phase": {
+      "label": "相邻相位差",
+      "min": 0.42,
+      "max": 1.12,
+      "kind": "number"
+    },
+    "span": {
+      "label": "浪片深度",
+      "min": 0.65,
+      "max": 1.45,
+      "kind": "number"
+    },
+    "sail": {
+      "label": "三角帆高度",
+      "min": 0.64,
+      "max": 1.45,
+      "kind": "number"
+    }
+  },
+  "defaults": [
+    "stroke",
+    "phase"
+  ],
+  "span": 5.5,
+  "center": [
+    0.22,
+    0.2,
+    0
+  ],
+  "stage": [
+    0,
+    1.5,
+    3
+  ],
+  "concepts": [
+    [
+      "长涌",
+      "相位差小，形成一道长波。",
+      "中段起伏小",
+      {
+        "phase": 0.43,
+        "stroke": 0.3,
+        "span": 1.18
+      }
+    ],
+    [
+      "碎浪",
+      "多道短波左右传递。",
+      "帆体较小",
+      {
+        "phase": 1.11,
+        "stroke": 0.29,
+        "sail": 0.68
+      }
+    ],
+    [
+      "重帆",
+      "帆影主导上方的留白。",
+      "上重下轻",
+      {
+        "sail": 1.45,
+        "phase": 0.57,
+        "span": 0.75
+      }
+    ]
+  ]
+}

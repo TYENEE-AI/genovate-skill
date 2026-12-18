@@ -1,0 +1,44 @@
+{
+  "schema": "genovate.capabilities/1",
+  "view": "top",
+  "status": "partial",
+  "results": [
+    {
+      "key": "width",
+      "probes": [
+        {
+          "value": 0.75,
+          "change": 0.24175627240143371,
+          "travel": 0,
+          "visible": true
+        },
+        {
+          "value": 1.25,
+          "change": 0.19558632626568584,
+          "travel": 0,
+          "visible": true
+        }
+      ],
+      "usable": true
+    },
+    {
+      "key": "height",
+      "probes": [
+        {
+          "value": 0.5,
+          "change": 0,
+          "travel": 0,
+          "visible": false
+        },
+        {
+          "value": 0.86,
+          "change": 0,
+          "travel": 0,
+          "visible": false
+        }
+      ],
+      "usable": false
+    }
+  ],
+  "revision": 2
+}

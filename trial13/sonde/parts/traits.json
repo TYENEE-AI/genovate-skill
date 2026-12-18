@@ -1,0 +1,212 @@
+{
+  "adapter": "sonde@1",
+  "clip": "Sound",
+  "span": 10.9,
+  "center": [
+    0,
+    -0.24,
+    0
+  ],
+  "track": "pulseTip",
+  "stage": [
+    0,
+    0.92,
+    1.67,
+    2.6,
+    3.8,
+    5.55
+  ],
+  "traits": {
+    "combs": {
+      "label": "鳃桨对数",
+      "min": 4,
+      "max": 8,
+      "kind": "integer"
+    },
+    "reach": {
+      "label": "鳃桨长度",
+      "min": 0.71,
+      "max": 1.36,
+      "kind": "number"
+    },
+    "aperture": {
+      "label": "排流开角",
+      "min": 0.35,
+      "max": 1,
+      "kind": "number"
+    },
+    "delay": {
+      "label": "回声延迟（秒）",
+      "min": 0.12,
+      "max": 0.72,
+      "kind": "number"
+    },
+    "echoes": {
+      "label": "听盘数量",
+      "min": 1,
+      "max": 3,
+      "kind": "integer"
+    },
+    "tail": {
+      "label": "尾舵弦长",
+      "min": 0.62,
+      "max": 1.36,
+      "kind": "number"
+    },
+    "offset": {
+      "label": "听盘外展",
+      "min": 0.04,
+      "max": 0.47,
+      "kind": "number"
+    },
+    "stroke": {
+      "label": "泵偏心距",
+      "min": 0.02,
+      "max": 0.17,
+      "kind": "number"
+    },
+    "finish": {
+      "label": "轴座与声学膜",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    },
+    "tint": {
+      "label": "检修漆",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    },
+    "tactic": {
+      "min": 0,
+      "max": 2,
+      "kind": "integer",
+      "label": "排流顺序"
+    }
+  },
+  "defaults": [
+    "combs",
+    "reach",
+    "echoes",
+    "tail",
+    "offset",
+    "aperture"
+  ],
+  "behaviorTraits": [
+    "aperture",
+    "delay",
+    "tactic"
+  ],
+  "environments": {
+    "cave": {
+      "body": {
+        "combs": 1,
+        "reach": 1,
+        "echoes": 1,
+        "offset": 1
+      },
+      "control": {
+        "aperture": 1
+      },
+      "tradeoff": "扩展回声接收面，占用更宽的通道"
+    },
+    "iceSea": {
+      "body": {
+        "reach": -1,
+        "tail": 1
+      },
+      "control": {
+        "aperture": -1
+      },
+      "tradeoff": "收短桨叶，减小排流量"
+    },
+    "gale": {
+      "body": {
+        "reach": -1,
+        "combs": 1
+      },
+      "control": {
+        "aperture": -1
+      },
+      "tradeoff": "增加短桨，减少单桨行程"
+    }
+  },
+  "delayPort": {
+    "role": "sense",
+    "key": "delay",
+    "tracks": [
+      "receiver.quaternion",
+      "bladeA0.quaternion"
+    ]
+  },
+  "sceneDesign": {
+    "family": "hydro",
+    "ports": [
+      [
+        "hull",
+        "keel",
+        "spine",
+        [
+          "tail",
+          "tint"
+        ],
+        "主体与尾舵"
+      ],
+      [
+        "output",
+        "oar",
+        "rakeA",
+        [
+          "combs",
+          "reach",
+          "aperture"
+        ],
+        "鳃桨阵列",
+        [
+          "rakeB"
+        ]
+      ],
+      [
+        "sensor",
+        "range",
+        "ear",
+        [
+          "echoes",
+          "offset"
+        ],
+        "回声耳架"
+      ],
+      [
+        "control",
+        "hydroPhase",
+        "pump",
+        [
+          "delay",
+          "tactic"
+        ],
+        "划水时序"
+      ]
+    ],
+    "topology": [
+      "combs",
+      "echoes"
+    ],
+    "near": [
+      "reach",
+      "offset"
+    ],
+    "motion": [
+      "tactic",
+      "delay"
+    ],
+    "actions": [
+      "顺向排流",
+      "从尾部向前接力",
+      "中段先行，左右交错"
+    ],
+    "axes": [
+      "reach",
+      "aperture"
+    ]
+  }
+}

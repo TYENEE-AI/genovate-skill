@@ -1,0 +1,18 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "split",
+  "by": "agent",
+  "reason": "俯视可辨前后两片膜翼，半程折起后仍有空隙。梭翼跨度过大，扇翼遮住肩部。",
+  "images": [
+    "split-hero.png",
+    "split-turn.png",
+    "split-peak.png",
+    "split-top.png",
+    "split-rear.png"
+  ],
+  "source": "c2850510721a3b9e9f867658384f5631d32bac1ad70ec13d67df26012ba05cf6",
+  "alternatives": [
+    "dart",
+    "fan"
+  ]
+}

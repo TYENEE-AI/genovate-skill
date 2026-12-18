@@ -1,0 +1,71 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [
+    "frame.axis",
+    "driveL.axis",
+    "driveR.axis"
+  ],
+  "preserve": [
+    "driveL.axis",
+    "driveR.axis"
+  ],
+  "axes": [
+    {
+      "id": "lift",
+      "domain": "module",
+      "slots": [
+        "wingL",
+        "wingR"
+      ],
+      "sync": "mirror"
+    },
+    {
+      "id": "wing",
+      "domain": "geometry"
+    },
+    {
+      "id": "beat",
+      "domain": "geometry"
+    },
+    {
+      "id": "tail",
+      "domain": "geometry"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    },
+    {
+      "id": "fanCount",
+      "domain": "geometry"
+    },
+    {
+      "id": "chord",
+      "domain": "geometry"
+    },
+    {
+      "id": "warp",
+      "domain": "geometry"
+    },
+    {
+      "id": "tip",
+      "domain": "geometry"
+    },
+    {
+      "id": "lag",
+      "domain": "behavior"
+    },
+    {
+      "id": "antenna",
+      "domain": "behavior"
+    },
+    {
+      "id": "coil",
+      "domain": "behavior"
+    },
+    {
+      "id": "pitch",
+      "domain": "behavior"
+    }
+  ]
+}

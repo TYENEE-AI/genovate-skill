@@ -1,0 +1,68 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 1,
+  "modules": [
+    {
+      "id": "hall",
+      "rootPart": "pier",
+      "builder": "bay",
+      "role": "housing",
+      "editable": [
+        "layout",
+        "bays",
+        "width",
+        "length",
+        "rise",
+        "bow",
+        "tilt",
+        "lag",
+        "skirt",
+        "pitch",
+        "palette"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "cantilever",
+      "operation": "attachment",
+      "set": {
+        "layout": 1
+      },
+      "label": "交错单边承重",
+      "world": "由相邻跨轮流遮蔽中庭"
+    },
+    {
+      "id": "clerestory",
+      "operation": "split",
+      "set": {
+        "layout": 2
+      },
+      "label": "高低双脊"
+    },
+    {
+      "id": "balance",
+      "operation": "merge",
+      "set": {
+        "layout": 0
+      },
+      "label": "成对支承"
+    },
+    {
+      "id": "extend",
+      "operation": "add",
+      "set": {
+        "bays": 10
+      },
+      "label": "增至十跨"
+    },
+    {
+      "id": "shorten",
+      "operation": "delete",
+      "set": {
+        "bays": 5
+      },
+      "label": "缩为五跨"
+    }
+  ]
+}

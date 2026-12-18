@@ -1,0 +1,78 @@
+{
+  "schema": "genovate.appearance/1",
+  "trait": "palette",
+  "roles": {
+    "skin": {
+      "pattern": "strata",
+      "frequency": 14,
+      "amount": 0.27,
+      "metalness": 0.21,
+      "roughness": 0.28,
+      "base": "#a4d69c"
+    },
+    "rib": {
+      "metalness": 0.72,
+      "roughness": 0.36,
+      "base": "#34443a"
+    },
+    "accent": {
+      "metalness": 0.42,
+      "roughness": 0.28,
+      "base": "#f8af57"
+    },
+    "inlay": {
+      "opacity": 0.65,
+      "base": "#dbf1c6"
+    }
+  },
+  "palettes": [
+    {
+      "roles": {
+        "skin": {
+          "base": "#a4d69c"
+        },
+        "rib": {
+          "base": "#34443a"
+        },
+        "accent": {
+          "base": "#f8af57"
+        },
+        "inlay": {
+          "base": "#dbf1c6"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#9070c5"
+        },
+        "rib": {
+          "base": "#282640"
+        },
+        "accent": {
+          "base": "#fd7752"
+        },
+        "inlay": {
+          "base": "#dbdcfc"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#b54e2b"
+        },
+        "rib": {
+          "base": "#3e2224"
+        },
+        "accent": {
+          "base": "#fcb258"
+        },
+        "inlay": {
+          "base": "#e9b4b2"
+        }
+      }
+    }
+  ]
+}

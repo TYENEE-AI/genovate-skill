@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "id": "pelagos",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 9552,
+  "prompt": "潮骨鲸 · 深海机械脊柱包着透光软组织，潜行后转向",
+  "preserve": [
+    "至少一条真正导出并回读的蒙皮链，鳍根固定、尾端延迟"
+  ],
+  "avoid": [
+    "柔性层拉裂、蒙皮在展开时受双重变换、近看只有发光纹理"
+  ],
+  "design": {
+    "concept": "潮骨鲸 · 深海机械脊柱包着透光软组织，潜行后转向",
+    "keep": [
+      "至少一条真正导出并回读的蒙皮链，鳍根固定、尾端延迟"
+    ],
+    "mutable": [
+      "鳍展",
+      "尾波强度",
+      "背弓高度"
+    ],
+    "views": [
+      "潮骨鲸 · 深海机械脊柱包着透光软组织，潜行后转向",
+      "至少一条真正导出并回读的蒙皮链，鳍根固定、尾端延迟",
+      "沿中线分层，软膜随支撑组移动。回装后再游动"
+    ],
+    "assumptions": [
+      "想象环境中的概念动作，接触与传动在模型局部坐标中演示。"
+    ]
+  },
+  "behavior": {
+    "verb": "Dive",
+    "trigger": "dive",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

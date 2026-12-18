@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "id": "mooring",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 9555,
+  "prompt": "星港寄居者 · 多臂交替攀附并将身体转向下一处支点",
+  "preserve": [
+    "不对称功能臂、抓取时序、支撑转移"
+  ],
+  "avoid": [
+    "双手同时释放、运动中线缆断开、长臂超出镜头"
+  ],
+  "design": {
+    "concept": "星港寄居者 · 多臂交替攀附并将身体转向下一处支点",
+    "keep": [
+      "不对称功能臂、抓取时序、支撑转移"
+    ],
+    "mutable": [
+      "臂展",
+      "攀移幅度",
+      "寄居舱比例"
+    ],
+    "views": [
+      "星港寄居者 · 多臂交替攀附并将身体转向下一处支点",
+      "不对称功能臂、抓取时序、支撑转移",
+      "按功能臂和安装位分层。移动目标后能重新抓稳"
+    ],
+    "assumptions": [
+      "想象环境中的概念动作，接触与传动在模型局部坐标中演示。"
+    ]
+  },
+  "behavior": {
+    "verb": "Climb",
+    "trigger": "climb",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

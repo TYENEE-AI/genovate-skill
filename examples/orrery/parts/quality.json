@@ -1,0 +1,30 @@
+{
+  "clip": "Unseal",
+  "times": [
+    0,
+    1.8,
+    4.1,
+    6.3,
+    8
+  ],
+  "views": [
+    "side",
+    "hero"
+  ],
+  "core": "seal",
+  "rules": [
+    {
+      "issue": "SKYLIGHT",
+      "metric": "voidAt",
+      "center": [
+        0.5,
+        0.5
+      ],
+      "radius": 0.15,
+      "min": 0.003,
+      "view": "side",
+      "part": "rim",
+      "hard": true
+    }
+  ]
+}

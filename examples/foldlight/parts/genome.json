@@ -1,0 +1,9 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "foldlight@1",
+  "radius": 1.52,
+  "scallop": 0,
+  "spread": 1.50934,
+  "hold": 0.03,
+  "ease": 0.61
+}

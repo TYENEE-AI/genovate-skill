@@ -1,0 +1,18 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "keel",
+  "by": "agent",
+  "reason": "背弓向细尾渐收，转身时双鳍之间保留负空间。帆脊显重，阔翼压住中段。",
+  "images": [
+    "keel-hero.png",
+    "keel-turn.png",
+    "keel-peak.png",
+    "keel-top.png",
+    "keel-rear.png"
+  ],
+  "source": "656b1b76dd428c93336f70148fb9490cee76007f08383ab4645adb990350534e",
+  "alternatives": [
+    "sail",
+    "glide"
+  ]
+}

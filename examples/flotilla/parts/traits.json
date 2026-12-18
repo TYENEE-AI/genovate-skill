@@ -1,0 +1,108 @@
+{
+  "adapter": "flotilla@1",
+  "clip": "Cycle",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 10.2,
+  "stage": [
+    0,
+    0.55,
+    1.6,
+    2.45,
+    3.7,
+    5.24
+  ],
+  "track": "prism1",
+  "traits": {
+    "count": {
+      "label": "中继站数",
+      "min": 9,
+      "max": 19,
+      "kind": "integer"
+    },
+    "radius": {
+      "label": "棱镜半径",
+      "min": 0.19,
+      "max": 0.38,
+      "kind": "number"
+    },
+    "spacing": {
+      "label": "网络跨度",
+      "min": 0.69,
+      "max": 1.21,
+      "kind": "number"
+    },
+    "span": {
+      "label": "反射瓣长",
+      "min": 0.48,
+      "max": 1.29,
+      "kind": "number"
+    },
+    "relay": {
+      "label": "邻接传播耗时",
+      "min": 0.14,
+      "max": 0.51,
+      "kind": "number"
+    },
+    "float": {
+      "label": "悬浮高差",
+      "min": 0.18,
+      "max": 0.48,
+      "kind": "number"
+    },
+    "petals": {
+      "label": "反射面数",
+      "min": 3,
+      "max": 6,
+      "kind": "integer"
+    },
+    "lift": {
+      "label": "激活高度",
+      "min": 0.23,
+      "max": 0.72,
+      "kind": "number"
+    },
+    "liftAngle": {
+      "label": "棱镜开启",
+      "min": 0.58,
+      "max": 1.46,
+      "kind": "number"
+    },
+    "depth": {
+      "label": "前后团距",
+      "min": 0.88,
+      "max": 1.26,
+      "kind": "number"
+    },
+    "palette": {
+      "label": "材料体系",
+      "min": 0,
+      "max": 3,
+      "kind": "integer"
+    }
+  },
+  "defaults": [
+    "count",
+    "radius",
+    "spacing",
+    "span",
+    "palette"
+  ],
+  "behaviorTraits": [
+    "relay",
+    "float",
+    "lift",
+    "liftAngle"
+  ],
+  "signal": {
+    "count": "count",
+    "tracks": [
+      "prism{i}.position"
+    ],
+    "component": 1,
+    "accept": "relay"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "id": "midnight",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 9556,
+  "prompt": "极夜牧群 · 无中心的发光单元在扰动后聚散",
+  "preserve": [
+    "局部触发、个体差异、整体传播"
+  ],
+  "avoid": [
+    "套用中央躯干、所有单元同相、为达标虚构零件"
+  ],
+  "design": {
+    "concept": "极夜牧群 · 无中心的发光单元在扰动后聚散",
+    "keep": [
+      "局部触发、个体差异、整体传播"
+    ],
+    "mutable": [
+      "群落宽度",
+      "扰动强度",
+      "光帷长度"
+    ],
+    "views": [
+      "极夜牧群 · 无中心的发光单元在扰动后聚散",
+      "局部触发、个体差异、整体传播",
+      "优先显示群间关系。仅单元确有内构时允许局部整机展开"
+    ],
+    "assumptions": [
+      "想象环境中的概念动作，接触与传动在模型局部坐标中演示。"
+    ]
+  },
+  "behavior": {
+    "verb": "Call",
+    "trigger": "call",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

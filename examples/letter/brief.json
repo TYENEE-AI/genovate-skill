@@ -1,0 +1,20 @@
+{
+  "schemaVersion": "1.0",
+  "id": "letter",
+  "prompt": "给朋友的生日祝福藏在一张对折的纸里，抬起一角才看见里面的烛火，放下时完整盖住。",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 193117,
+  "behavior": {
+    "verb": "Unfold",
+    "trigger": "letter",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  },
+  "preserve": [],
+  "avoid": []
+}

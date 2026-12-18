@@ -1,0 +1,52 @@
+{
+  "clip": "Pass",
+  "span": 6,
+  "track": "iris",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1,
+    2,
+    3.5,
+    5,
+    6
+  ],
+  "traits": {
+    "mode": {
+      "kind": "integer",
+      "min": 0,
+      "max": 2,
+      "label": "连接路径"
+    },
+    "scale": {
+      "kind": "number",
+      "min": 0.86,
+      "max": 1.12,
+      "label": "截面"
+    },
+    "lag": {
+      "kind": "number",
+      "min": 0.06,
+      "max": 0.42,
+      "label": "迟滞"
+    }
+  },
+  "sceneDesign": {
+    "family": "lumen",
+    "topology": [
+      "mode"
+    ],
+    "near": [
+      "scale"
+    ],
+    "motion": [
+      "lag"
+    ],
+    "actions": []
+  },
+  "adapter": "lumen@1"
+}

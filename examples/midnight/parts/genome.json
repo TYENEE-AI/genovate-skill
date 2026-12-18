@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "midnight@1",
+  "width": 1,
+  "pulse": 1,
+  "veil": 1
+}

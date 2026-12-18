@@ -1,0 +1,38 @@
+# Installed packages and tool caches
+node_modules/
+.npm/
+__pycache__/
+*.py[cod]
+.work/
+.m0-*/
+
+# Generated artifacts and local Studio workspaces
+artifacts/
+dist/
+workspace/
+work/
+outputs/
+coverage/
+*.log
+*.tmp
+
+# Local configuration, keys and OS files
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.genovate-studio/
+private/
+.envrc
+.ssh/
+.aws/
+*.p12
+*.pfx
+*.keytab
+*.part

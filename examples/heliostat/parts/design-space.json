@@ -1,0 +1,60 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [],
+  "preserve": [],
+  "axes": [
+    {
+      "id": "layout",
+      "domain": "layout",
+      "values": [
+        "单炉直列",
+        "分裂双炉",
+        "折叠风帆"
+      ]
+    },
+    {
+      "id": "reach",
+      "domain": "geometry"
+    },
+    {
+      "id": "hood",
+      "domain": "geometry"
+    },
+    {
+      "id": "stride",
+      "domain": "behavior"
+    },
+    {
+      "id": "lift",
+      "domain": "behavior"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    },
+    {
+      "id": "spokes",
+      "domain": "geometry"
+    },
+    {
+      "id": "aperture",
+      "domain": "geometry"
+    },
+    {
+      "id": "stations",
+      "domain": "geometry"
+    },
+    {
+      "id": "lateral",
+      "domain": "layout",
+      "values": [
+        "平行",
+        "外张"
+      ]
+    },
+    {
+      "id": "hoist",
+      "domain": "behavior"
+    }
+  ]
+}

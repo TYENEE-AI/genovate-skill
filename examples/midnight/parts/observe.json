@@ -1,0 +1,45 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "midnight@1",
+  "traits": {
+    "width": {
+      "clip": "Call",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "flare0"
+    },
+    "pulse": {
+      "clip": "Call",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "flare0"
+    },
+    "veil": {
+      "clip": "Call",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "flare0"
+    }
+  }
+}

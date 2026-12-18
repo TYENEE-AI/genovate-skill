@@ -1,0 +1,64 @@
+{
+  "schema": "genovate.finish/1",
+  "groups": [
+    {
+      "id": "tide",
+      "owner": "iris",
+      "low": "rim",
+      "sources": [
+        {
+          "id": "base",
+          "recipe": "copyLow",
+          "materialId": "jade"
+        },
+        {
+          "id": "crest",
+          "recipe": "facetRibs",
+          "materialId": "brass",
+          "height": 0.0019,
+          "count": 16,
+          "steps": 6
+        }
+      ],
+      "materials": {
+        "jade": {
+          "color": [
+            0.04,
+            0.32,
+            0.34
+          ],
+          "metalness": 0.31,
+          "roughness": 0.29
+        },
+        "brass": {
+          "color": [
+            0.93,
+            0.69,
+            0.34
+          ],
+          "metalness": 0.77,
+          "roughness": 0.27
+        }
+      },
+      "uv": {
+        "mode": "auto",
+        "size": 512,
+        "paddingPx": 4
+      },
+      "cage": {
+        "unit": "localSpan",
+        "front": 0.018,
+        "back": 0.012
+      },
+      "outputs": [
+        "baseColor",
+        "normal",
+        "orm"
+      ],
+      "required": true,
+      "criticalMasks": [
+        "crest"
+      ]
+    }
+  ]
+}

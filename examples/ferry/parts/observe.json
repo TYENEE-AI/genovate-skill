@@ -1,0 +1,87 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "ferry@1",
+  "traits": {
+    "layout": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "saddle0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "reach": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "saddle0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "orbit": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "saddle0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "tool": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "saddle0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "arc": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "saddle0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "saddle0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "evidence": [
+        "material"
+      ]
+    }
+  }
+}

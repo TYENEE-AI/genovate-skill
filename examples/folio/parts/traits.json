@@ -1,0 +1,52 @@
+{
+  "clip": "Air",
+  "span": 6.4,
+  "track": "page2",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1.3,
+    2.5,
+    3.4,
+    5,
+    6
+  ],
+  "traits": {
+    "count": {
+      "min": 4,
+      "max": 6,
+      "label": "纸框数",
+      "kind": "integer"
+    },
+    "height": {
+      "min": 1.9,
+      "max": 2.44,
+      "label": "纸张高度",
+      "kind": "number"
+    },
+    "hysteresis": {
+      "min": 0.22,
+      "max": 0.67,
+      "label": "吸湿延迟",
+      "kind": "number"
+    }
+  },
+  "sceneDesign": {
+    "family": "folio",
+    "topology": [
+      "count"
+    ],
+    "near": [
+      "height"
+    ],
+    "motion": [
+      "hysteresis"
+    ],
+    "actions": []
+  },
+  "adapter": "folio@1"
+}

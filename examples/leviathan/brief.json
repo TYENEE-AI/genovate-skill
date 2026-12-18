@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0",
+  "id": "leviathan",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 10104,
+  "prompt": "在冰卫星下方的液态海，长达数百米的巨型机械生物沿洋流滑航。多列鳍扇依次发力，胸部有一对透空涡轮，经过海沟时转弯和下潜。",
+  "preserve": [
+    "贯通水道",
+    "分节脊柱",
+    "脊柱波和左右鳍协调"
+  ],
+  "avoid": [
+    "脱节",
+    "运动时穿透主体"
+  ],
+  "design": {
+    "concept": "在冰卫星下方的液态海，长达数百米的巨型机械生物沿洋流滑航。多列鳍扇依次发力，胸部有一对透空涡轮，经过海沟时转弯和下潜。",
+    "keep": [
+      "贯通水道",
+      "分节脊柱",
+      "脊柱波和左右鳍协调"
+    ],
+    "mutable": [
+      "背帆",
+      "翼列",
+      "尾部节数"
+    ],
+    "views": [
+      "斜俯视",
+      "双侧泵",
+      "背甲下层"
+    ]
+  },
+  "behavior": {
+    "verb": "Cycle",
+    "trigger": "run",
+    "durationSec": 8,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "schema": "genovate.appearance/1",
+  "trait": "palette",
+  "roles": {
+    "skin": {
+      "pattern": "tiles",
+      "frequency": 10,
+      "amount": 0.14,
+      "metalness": 0.61,
+      "roughness": 0.27,
+      "base": "#7363bb"
+    },
+    "rib": {
+      "metalness": 0.72,
+      "roughness": 0.36,
+      "base": "#1a172f"
+    },
+    "accent": {
+      "metalness": 0.42,
+      "roughness": 0.28,
+      "base": "#c9fb83"
+    },
+    "inlay": {
+      "metalness": 0.24,
+      "roughness": 0.32,
+      "base": "#ada3eb"
+    }
+  },
+  "palettes": [
+    {
+      "roles": {
+        "skin": {
+          "base": "#7363bb"
+        },
+        "rib": {
+          "base": "#1a172f"
+        },
+        "accent": {
+          "base": "#c9fb83"
+        },
+        "inlay": {
+          "base": "#ada3eb"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#cf573d"
+        },
+        "rib": {
+          "base": "#33132e"
+        },
+        "accent": {
+          "base": "#fff6c4"
+        },
+        "inlay": {
+          "base": "#d68b91"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#8cc7c3"
+        },
+        "rib": {
+          "base": "#0c343a"
+        },
+        "accent": {
+          "base": "#ef9357"
+        },
+        "inlay": {
+          "base": "#f7ecdf"
+        }
+      }
+    },
+    {
+      "roles": {
+        "skin": {
+          "base": "#87949f"
+        },
+        "rib": {
+          "base": "#1b151e"
+        },
+        "accent": {
+          "base": "#7a81ff"
+        },
+        "inlay": {
+          "base": "#e299ec"
+        }
+      }
+    }
+  ]
+}

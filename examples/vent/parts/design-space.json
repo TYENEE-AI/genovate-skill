@@ -1,0 +1,47 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [],
+  "preserve": [],
+  "axes": [
+    {
+      "id": "rays",
+      "domain": "geometry"
+    },
+    {
+      "id": "length",
+      "domain": "geometry"
+    },
+    {
+      "id": "radius",
+      "domain": "geometry"
+    },
+    {
+      "id": "gill",
+      "domain": "geometry"
+    },
+    {
+      "id": "folds",
+      "domain": "geometry"
+    },
+    {
+      "id": "bow",
+      "domain": "geometry"
+    },
+    {
+      "id": "sweep",
+      "domain": "behavior"
+    },
+    {
+      "id": "delay",
+      "domain": "behavior"
+    },
+    {
+      "id": "pulse",
+      "domain": "behavior"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    }
+  ]
+}

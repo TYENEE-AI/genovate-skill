@@ -1,0 +1,10 @@
+{
+  "adapter": "tambour@1",
+  "schema": "genovate.genome/1",
+  "lift": 1.44,
+  "rise": 1.9,
+  "spacing": 0.139,
+  "count": 15,
+  "knob": 0,
+  "tone": 0
+}

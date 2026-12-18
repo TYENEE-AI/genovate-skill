@@ -1,0 +1,15 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "flotilla@1",
+  "count": 14,
+  "radius": 0.28,
+  "spacing": 1,
+  "span": 0.84,
+  "relay": 0.39,
+  "float": 0.28,
+  "petals": 4,
+  "lift": 0.44,
+  "liftAngle": 1.19,
+  "depth": 1,
+  "palette": 0
+}

@@ -1,0 +1,42 @@
+{
+  "adapter": "nocturne@1",
+  "span": 8.4,
+  "stage": [
+    0,
+    2.2,
+    4.9
+  ],
+  "center": [
+    0,
+    0.05,
+    0
+  ],
+  "clip": "Dawn",
+  "traits": {
+    "rise": {
+      "label": "山势",
+      "kind": "number",
+      "min": 0.8,
+      "max": 1.22
+    },
+    "spacing": {
+      "label": "峡谷宽度",
+      "kind": "number",
+      "min": 0.85,
+      "max": 1.12
+    },
+    "delay": {
+      "label": "传光间隔",
+      "kind": "number",
+      "min": 0.05,
+      "max": 0.17
+    }
+  },
+  "defaults": [
+    "rise",
+    "spacing"
+  ],
+  "behaviorTraits": [
+    "delay"
+  ]
+}

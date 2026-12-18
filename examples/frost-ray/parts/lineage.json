@@ -1,0 +1,74 @@
+{
+  "id": "E02",
+  "by": "agent",
+  "reason": "末帧比亲本窄28%",
+  "node": "99af17f4-e2ab-40bb-96f6-e7bc964f6410/E02",
+  "mode": "interactive",
+  "parents": [
+    "parent"
+  ],
+  "operations": [
+    {
+      "key": "reach",
+      "from": 2.15,
+      "to": 1.452059,
+      "label": "外翼展长"
+    },
+    {
+      "key": "rake",
+      "from": 0.77,
+      "to": 1.35577,
+      "label": "翼尖后掠"
+    }
+  ],
+  "repairs": [],
+  "history": [],
+  "chain": [
+    {
+      "id": "E02",
+      "parents": [
+        "parent"
+      ],
+      "edits": [
+        {
+          "key": "reach",
+          "from": 2.15,
+          "to": 1.452059,
+          "label": "外翼展长"
+        },
+        {
+          "key": "rake",
+          "from": 0.77,
+          "to": 1.35577,
+          "label": "翼尖后掠"
+        }
+      ],
+      "repairs": [],
+      "round": "R1"
+    }
+  ],
+  "locks": [],
+  "preserve": [],
+  "constraints": [],
+  "observation": {
+    "clip": "Scan",
+    "view": "top",
+    "seconds": [
+      0,
+      1.3,
+      2.3,
+      3.2,
+      4.8
+    ],
+    "track": "markerL",
+    "keys": [
+      "reach",
+      "rake",
+      "delay"
+    ],
+    "skipFit": true,
+    "extra": [],
+    "diversity": true,
+    "behaviorOnly": false
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "id": "dusk-roller",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 972,
+  "prompt": "我想养一只会把落日卷起来的沙漠小生灵。不要翅膀，背上要有摸起来有起伏的彩色纹样，做成能动的 3D，下载的 GLB 也得有烘焙贴图。",
+  "preserve": [
+    "落日被卷进长尾",
+    "有实际起伏的彩釉背甲",
+    "沙漠小生灵"
+  ],
+  "avoid": [
+    "翅膀"
+  ],
+  "design": {
+    "assumptions": [
+      "耳廓像沙狐、背甲像犰狳，背着霞光走过浮沙"
+    ]
+  },
+  "behavior": {
+    "verb": "蜷尾收日",
+    "trigger": "curl",
+    "durationSec": 7,
+    "sampleHz": 24
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

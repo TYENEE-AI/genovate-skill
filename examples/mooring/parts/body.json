@@ -1,0 +1,39 @@
+{
+  "schema": "genovate.body/1",
+  "root": "hull",
+  "mode": "climb",
+  "contacts": [
+    [
+      "arm0",
+      "elbow0",
+      "hand0"
+    ],
+    [
+      "arm1",
+      "elbow1",
+      "hand1"
+    ],
+    [
+      "arm2",
+      "elbow2",
+      "hand2"
+    ],
+    [
+      "arm3",
+      "elbow3",
+      "hand3"
+    ]
+  ],
+  "clips": [
+    {
+      "name": "Climb",
+      "duration": 6,
+      "loop": true
+    },
+    {
+      "name": "Reach",
+      "duration": 6,
+      "loop": true
+    }
+  ]
+}

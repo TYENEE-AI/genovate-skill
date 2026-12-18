@@ -1,0 +1,105 @@
+{
+  "adapter": "solstice@1",
+  "traits": {
+    "count": {
+      "label": "帆数",
+      "min": 8,
+      "max": 16,
+      "kind": "integer"
+    },
+    "length": {
+      "label": "帆长",
+      "min": 0.92,
+      "max": 2.02,
+      "kind": "number"
+    },
+    "sweep": {
+      "label": "卷曲",
+      "min": -0.32,
+      "max": 1.14,
+      "kind": "number"
+    },
+    "spread": {
+      "label": "帆宽",
+      "min": 0.22,
+      "max": 0.52,
+      "kind": "number"
+    },
+    "delay": {
+      "label": "相邻启动间隔",
+      "min": 0.025,
+      "max": 0.105,
+      "kind": "number"
+    },
+    "detail": {
+      "label": "精饰",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    },
+    "twist": {
+      "label": "帆缘扭角",
+      "min": 0.13,
+      "max": 0.78,
+      "kind": "number"
+    }
+  },
+  "span": 7,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1.36,
+    2.28,
+    3.9,
+    5.9,
+    6.8
+  ],
+  "defaults": [
+    "count",
+    "length",
+    "sweep",
+    "spread"
+  ],
+  "concepts": [
+    [
+      "短冠",
+      "留出厚重金环",
+      "重心集中",
+      {
+        "length": 0.95,
+        "count": 16,
+        "sweep": 0.16
+      }
+    ],
+    [
+      "螺旋",
+      "长帆依次卷出",
+      "注意帆尖遮挡",
+      {
+        "length": 1.87,
+        "count": 10,
+        "sweep": 0.92
+      }
+    ],
+    [
+      "星芒",
+      "细直向外",
+      "中心较疏",
+      {
+        "count": 8,
+        "length": 1.95,
+        "spread": 0.24,
+        "sweep": -0.19
+      }
+    ]
+  ],
+  "behaviorTraits": [
+    "delay",
+    "twist"
+  ],
+  "clip": "Dawn"
+}

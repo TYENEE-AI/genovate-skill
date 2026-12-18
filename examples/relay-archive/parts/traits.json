@@ -1,0 +1,96 @@
+{
+  "adapter": "relay@1",
+  "clip": "Unload",
+  "track": "foil",
+  "span": 6.9,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "traits": {
+    "mount": {
+      "label": "喷口轴线",
+      "min": -0.16,
+      "max": 0.16,
+      "kind": "number"
+    },
+    "payload": {
+      "label": "货箱配重",
+      "min": 0.7,
+      "max": 1.65,
+      "kind": "number"
+    },
+    "brakeGain": {
+      "label": "反推提前量",
+      "min": 1.05,
+      "max": 2.45,
+      "kind": "number"
+    },
+    "balance": {
+      "label": "侧向平衡",
+      "min": 0,
+      "max": 1,
+      "kind": "number"
+    },
+    "policy": {
+      "label": "配平策略",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    },
+    "jets": {
+      "label": "喷口数",
+      "min": 2,
+      "max": 4,
+      "kind": "integer"
+    }
+  },
+  "defaults": {
+    "schema": "genovate.genome/1",
+    "adapter": "relay@1",
+    "mount": 0,
+    "payload": 1.32,
+    "brakeGain": 1.65,
+    "balance": 0,
+    "policy": 0,
+    "jets": 3
+  },
+  "behaviorTraits": [
+    "brakeGain",
+    "policy",
+    "balance"
+  ],
+  "sceneDesign": {
+    "family": "orbit",
+    "ports": [],
+    "near": [
+      "mount",
+      "payload"
+    ],
+    "motion": [
+      "policy",
+      "brakeGain",
+      "balance"
+    ],
+    "topology": [
+      "jets"
+    ],
+    "actions": [
+      "姿态回正",
+      "按载荷配平",
+      "提前反推"
+    ],
+    "axes": [
+      "mount",
+      "payload"
+    ]
+  }
+}

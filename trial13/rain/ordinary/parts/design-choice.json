@@ -1,0 +1,18 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "basin",
+  "by": "agent",
+  "reason": "环盆初态留出了完整的接雨面，收拢时能看到一圈褶尖和下方的水坠。悬索端面过窄，螺卷侧缝很大，两个方案的水路都难以辨认。",
+  "images": [
+    "basin-hero.png",
+    "basin-turn.png",
+    "basin-peak.png",
+    "basin-top.png",
+    "basin-rear.png"
+  ],
+  "source": "efaab0a11eca34dabb5aa87d2618b91fe4007306c94c63a7e3dd90c190c1d016",
+  "alternatives": [
+    "sling",
+    "scroll"
+  ]
+}

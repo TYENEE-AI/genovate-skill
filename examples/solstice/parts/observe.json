@@ -1,0 +1,84 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "solstice@1",
+  "traits": {
+    "count": {
+      "clip": "Dawn",
+      "track": "tip0",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.36,
+        2.28,
+        3.9,
+        5.9,
+        6.8
+      ]
+    },
+    "length": {
+      "clip": "Dawn",
+      "track": "tip0",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.36,
+        2.28,
+        3.9,
+        5.9,
+        6.8
+      ]
+    },
+    "sweep": {
+      "clip": "Dawn",
+      "track": "tip0",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.36,
+        2.28,
+        3.9,
+        5.9,
+        6.8
+      ]
+    },
+    "spread": {
+      "clip": "Dawn",
+      "track": "tip0",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.36,
+        2.28,
+        3.9,
+        5.9,
+        6.8
+      ]
+    },
+    "delay": {
+      "clip": "Dawn",
+      "track": "tip0",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.36,
+        2.28,
+        3.9,
+        5.9,
+        6.8
+      ]
+    },
+    "twist": {
+      "clip": "Dawn",
+      "track": "tip0",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.36,
+        2.28,
+        3.9,
+        5.9,
+        6.8
+      ]
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "adapter": "skywell@1",
+  "traits": {
+    "layers": {
+      "label": "檐层数",
+      "min": 4,
+      "max": 7,
+      "kind": "integer"
+    },
+    "width": {
+      "label": "檐宽",
+      "min": 0.98,
+      "max": 1.66,
+      "kind": "number"
+    },
+    "twist": {
+      "label": "错层角",
+      "min": -0.24,
+      "max": 0.53,
+      "kind": "number"
+    },
+    "flare": {
+      "label": "檐角翘度",
+      "min": 0.055,
+      "max": 0.49,
+      "kind": "number"
+    },
+    "rise": {
+      "label": "升起间距",
+      "min": 0.1,
+      "max": 0.31,
+      "kind": "number"
+    },
+    "detail": {
+      "label": "精饰",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    }
+  },
+  "span": 6.6,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    2.25,
+    4.25
+  ],
+  "defaults": [
+    "width",
+    "layers",
+    "flare",
+    "rise"
+  ],
+  "concepts": [
+    [
+      "细塔",
+      "细腰叠檐",
+      "层间接近",
+      {
+        "layers": 7,
+        "width": 1.06,
+        "flare": 0.11,
+        "rise": 0.18
+      }
+    ],
+    [
+      "悬盖",
+      "横向铺展",
+      "检查侧面",
+      {
+        "layers": 4,
+        "width": 1.64,
+        "flare": 0.33
+      }
+    ],
+    [
+      "涡庭",
+      "错开四角",
+      "检查顶部",
+      {
+        "layers": 5,
+        "twist": 0.52,
+        "flare": 0.47
+      }
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "source": "https://ambientcg.com/view?id=Wood049",
+  "credit": "ambientCG",
+  "sizeMeters": 0.8,
+  "scaleSource": "publisher",
+  "license": "CC0 1.0",
+  "redistribute": true,
+  "process": "Color, NormalGL, Roughness. Downsampled 1K JPEG to 512 PNG for local PBR.",
+  "map": "Wood049_Color.png",
+  "normalMap": "Wood049_NormalGL.png",
+  "roughnessMap": "Wood049_Roughness.png"
+}

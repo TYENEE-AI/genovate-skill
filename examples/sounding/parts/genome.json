@@ -1,0 +1,15 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "sounding@1",
+  "arch": 1,
+  "track": 1,
+  "sway": 0.155,
+  "stride": 0.56,
+  "side": 0,
+  "detail": 1,
+  "scale": 1,
+  "hesitate": 0.52,
+  "reach": 0.36,
+  "plume": 0.65,
+  "rays": 4
+}

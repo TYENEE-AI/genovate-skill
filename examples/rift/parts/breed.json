@@ -1,0 +1,26 @@
+{
+  "intent": "保留 A 的五片冰壳和悬浮灯芯，借 B 的十六片盐帆依次响应的节奏。",
+  "transfer": [
+    {
+      "from": "motion.frontPhase",
+      "to": "motion.orderAndLag",
+      "sourceCount": 16,
+      "targetCount": 5
+    }
+  ],
+  "preserve": [
+    "count",
+    "span",
+    "curl",
+    "tilt",
+    "width",
+    "wave"
+  ],
+  "constraints": [
+    {
+      "metric": "coreVisibleAtPeak",
+      "min": 0.6
+    }
+  ],
+  "repairLimit": 2
+}

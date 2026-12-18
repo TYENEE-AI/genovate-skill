@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "id": "daylight-b",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "五开间可调节视野的滨水遮阳棚",
+  "preserve": [
+    "阅读席",
+    "通透廊架"
+  ],
+  "avoid": [
+    "整面拉帘"
+  ],
+  "seed": 741,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    },
+    "plausibility": "mechanism"
+  },
+  "behavior": {
+    "verb": "Shade",
+    "trigger": "follow",
+    "durationSec": 6,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

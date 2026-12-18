@@ -1,0 +1,32 @@
+{
+  "adapter": "selvedge@1",
+  "clip": "Ripple",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 6.7,
+  "stage": [
+    0,
+    0.8,
+    1.6,
+    2.4,
+    3.2,
+    4.3,
+    5.1
+  ],
+  "view": "top",
+  "traits": {
+    "width": {
+      "kind": "number",
+      "label": "叶片宽度",
+      "min": 0.75,
+      "max": 1.25
+    }
+  },
+  "defaults": [
+    "width"
+  ],
+  "behaviorTraits": []
+}

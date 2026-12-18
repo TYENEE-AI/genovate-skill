@@ -1,0 +1,44 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "连续拱廊与双轨牵引。拖动标桩决定终点，锁柄落下后立旗。",
+  "focus": [
+    "shoe",
+    "wingNear",
+    "gantry"
+  ],
+  "features": [
+    {
+      "id": "rails",
+      "part": "ways",
+      "test": "anchor",
+      "anchor": "base"
+    },
+    {
+      "id": "reach",
+      "part": "gantry",
+      "test": "motion",
+      "clip": "Deploy"
+    }
+  ],
+  "mustKeep": [
+    "rails"
+  ],
+  "directions": [
+    {
+      "id": "portal",
+      "principle": "高架门形压梁",
+      "mass": "横梁跨顶",
+      "motion": "梁下压封顶",
+      "risk": "入口遮挡与活动净空"
+    },
+    {
+      "id": "arc",
+      "principle": "双肩环形牵引",
+      "mass": "环肋围出负空间",
+      "motion": "肩部翼根让位，拱顶锁止",
+      "risk": "翼根和线束避让"
+    }
+  ],
+  "selected": "arc",
+  "reason": "横压梁在工作位遮挡入口上沿，还把支架抬到舱顶以上。双肩弧架在背视仍可看见拱肋、引导缆与翼间空隙。"
+}

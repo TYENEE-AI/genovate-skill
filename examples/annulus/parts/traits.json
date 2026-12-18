@@ -1,0 +1,47 @@
+{
+  "adapter": "annulus@1",
+  "clip": "Tread",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 6.4,
+  "stage": [
+    0,
+    0.72,
+    1.62,
+    2.64,
+    3.9000000000000004,
+    4.9799999999999995
+  ],
+  "track": "toe0",
+  "traits": {
+    "radius": {
+      "kind": "number",
+      "label": "中孔半径",
+      "min": 0.8,
+      "max": 1.22
+    },
+    "lift": {
+      "kind": "number",
+      "label": "波峰起伏",
+      "min": 0.5,
+      "max": 1.48
+    },
+    "crest": {
+      "kind": "number",
+      "label": "棘冠高度",
+      "min": 0.5,
+      "max": 1.55
+    }
+  },
+  "defaults": [
+    "radius",
+    "lift",
+    "crest"
+  ],
+  "behaviorTraits": [
+    "lift"
+  ]
+}

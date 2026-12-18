@@ -1,0 +1,54 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "mellow@1",
+  "traits": {
+    "reach": {
+      "clip": "Unfurl",
+      "track": "frame",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.45,
+        3.3,
+        5.9,
+        8.5
+      ]
+    },
+    "loft": {
+      "clip": "Unfurl",
+      "track": "frame",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.45,
+        3.3,
+        5.9,
+        8.5
+      ]
+    },
+    "delay": {
+      "clip": "Unfurl",
+      "track": "frame",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.45,
+        3.3,
+        5.9,
+        8.5
+      ]
+    },
+    "open": {
+      "clip": "Unfurl",
+      "track": "frame",
+      "view": "hero",
+      "seconds": [
+        0,
+        1.45,
+        3.3,
+        5.9,
+        8.5
+      ]
+    }
+  }
+}

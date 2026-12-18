@@ -1,0 +1,31 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "siesta@1",
+  "traits": {
+    "width": {
+      "clip": "Load",
+      "track": "pull",
+      "view": "hero"
+    },
+    "chin": {
+      "clip": "Load",
+      "track": "pull",
+      "view": "hero"
+    },
+    "crown": {
+      "clip": "Load",
+      "track": "pull",
+      "view": "hero"
+    },
+    "wait": {
+      "clip": "Load",
+      "track": "pull",
+      "view": "hero"
+    },
+    "tilt": {
+      "clip": "Load",
+      "track": "pull",
+      "view": "hero"
+    }
+  }
+}

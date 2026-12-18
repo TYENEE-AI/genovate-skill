@@ -1,0 +1,12 @@
+{
+  "source": "https://ambientcg.com/view?id=Rock030",
+  "credit": "ambientCG",
+  "sizeMeters": 3,
+  "scaleSource": "art direction",
+  "license": "CC0 1.0",
+  "redistribute": true,
+  "process": "Color, NormalGL, Roughness. Downsampled 1K JPEG to 512 PNG for local PBR.",
+  "map": "Rock030_Color.png",
+  "normalMap": "Rock030_NormalGL.png",
+  "roughnessMap": "Rock030_Roughness.png"
+}

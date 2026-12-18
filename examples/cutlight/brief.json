@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "id": "cutlight",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "一台暗房接触印相台，灯扫过时用黄铜翼挡住原片。",
+  "preserve": [
+    "铰接遮光翼"
+  ],
+  "avoid": [
+    "窗列"
+  ],
+  "seed": 965,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    },
+    "plausibility": "mechanism"
+  },
+  "behavior": {
+    "verb": "Shade",
+    "trigger": "follow",
+    "durationSec": 6,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

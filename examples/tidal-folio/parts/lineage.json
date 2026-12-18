@@ -1,0 +1,34 @@
+{
+  "id": "C1",
+  "reason": "我想让它像一块海岸破碎的标本。群岛平铺得最开，收拢后更接近石头。",
+  "by": "agent",
+  "node": "5be12c28-3f1/C1",
+  "parents": [
+    "tidal-folio@2"
+  ],
+  "operations": [
+    {
+      "key": "coast",
+      "from": 1,
+      "to": 1.5,
+      "label": "岸线起伏"
+    },
+    {
+      "key": "spread",
+      "from": 1,
+      "to": 1.14,
+      "label": "横向延展"
+    },
+    {
+      "key": "twist",
+      "from": 0.86,
+      "to": 0.56,
+      "label": "潮流转角"
+    }
+  ],
+  "mode": "concept",
+  "locks": [],
+  "preserve": [],
+  "constraints": [],
+  "history": []
+}

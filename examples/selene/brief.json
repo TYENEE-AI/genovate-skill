@@ -1,0 +1,54 @@
+{
+  "schemaVersion": "1.0",
+  "id": "selene16",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "我想创造一个能够在月球上帮人类建造基地的机器人",
+  "preserve": [
+    "双轨架设",
+    "基地防护拱廊",
+    "人工压锁"
+  ],
+  "avoid": [
+    "游戏角色"
+  ],
+  "seed": 47251,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    },
+    "plausibility": "mechanism",
+    "identity": "偏低双肩包环",
+    "negativeSpace": "门洞与翼下",
+    "readAt": [
+      "全景轮廓",
+      "操作中景",
+      "接口特写"
+    ],
+    "worldRule": "拖动标桩重算过廊净距，张翼后才允许压锁",
+    "hero": [
+      "shoe",
+      "wingNear",
+      "gantry"
+    ],
+    "quiet": [
+      "vault0"
+    ],
+    "materials": "喷涂隔热板、滚压轨、烧结护套",
+    "methods": [
+      "环向分段",
+      "透空铰耳",
+      "低角度擦光"
+    ]
+  },
+  "behavior": {
+    "verb": "Deploy",
+    "trigger": "build",
+    "durationSec": 10,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

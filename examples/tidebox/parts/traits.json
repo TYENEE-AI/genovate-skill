@@ -1,0 +1,88 @@
+{
+  "adapter": "field-recorder@1",
+  "traits": {
+    "width": {
+      "label": "机身宽度",
+      "min": 0.85,
+      "max": 1.2,
+      "kind": "number"
+    },
+    "dial": {
+      "label": "拨盘半径",
+      "min": 0.215,
+      "max": 0.4,
+      "kind": "number"
+    },
+    "lid": {
+      "label": "开盖弧度",
+      "min": 0.66,
+      "max": 1.58,
+      "kind": "number"
+    },
+    "lift": {
+      "label": "音柱扬程",
+      "min": 0.14,
+      "max": 0.59,
+      "kind": "number"
+    },
+    "step": {
+      "label": "波峰间距",
+      "min": 0.13,
+      "max": 0.52,
+      "kind": "number"
+    },
+    "detail": {
+      "label": "精饰",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    }
+  },
+  "span": 5.3,
+  "center": [
+    0,
+    0.52,
+    0
+  ],
+  "stage": [
+    0,
+    1.74,
+    3.45,
+    4.6
+  ],
+  "defaults": [
+    "width",
+    "lid",
+    "lift"
+  ],
+  "concepts": [
+    [
+      "袖珍",
+      "短机身，拨盘突出",
+      "盖较窄",
+      {
+        "width": 0.85,
+        "dial": 0.39
+      }
+    ],
+    [
+      "横幅",
+      "长机身，扁平展开",
+      "注意近端支撑",
+      {
+        "width": 1.18,
+        "lid": 0.77
+      }
+    ],
+    [
+      "高背",
+      "盖板竖立，短音柱",
+      "合盖检查",
+      {
+        "width": 0.94,
+        "lid": 1.55,
+        "lift": 0.18
+      }
+    ]
+  ]
+}

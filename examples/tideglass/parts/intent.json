@@ -1,0 +1,50 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "潮珠穿过空眼，蓝釉边缘翻出金色内壁",
+  "focus": [
+    "iris"
+  ],
+  "features": [
+    {
+      "id": "eye",
+      "part": "iris",
+      "test": "opening",
+      "view": "side"
+    },
+    {
+      "id": "lift",
+      "part": "pearl",
+      "test": "motion",
+      "clip": "Tide"
+    }
+  ],
+  "mustKeep": [
+    "eye",
+    "lift"
+  ],
+  "directions": [
+    {
+      "id": "orbit",
+      "principle": "环形潮尺",
+      "mass": "留空的单环",
+      "motion": "潮珠绕环升起",
+      "risk": "轴向不明显"
+    },
+    {
+      "id": "bell",
+      "principle": "钟罩",
+      "mass": "双锥收腰",
+      "motion": "钟罩抬起",
+      "risk": "上部过重"
+    },
+    {
+      "id": "fan",
+      "principle": "分瓣折扇",
+      "mass": "放射弧片",
+      "motion": "各片逐次翻转",
+      "risk": "可能遮住空眼"
+    }
+  ],
+  "selected": "fan",
+  "reason": "钟罩遮住空眼，双环的轴向变化在小图中不清楚。选折扇，保留中央空眼，将矩形片收成弯曲翼面，避免外圈显得生硬。"
+}

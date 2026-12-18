@@ -1,0 +1,161 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "heliostat@1",
+  "traits": {
+    "layout": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "reach": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "hood": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "stride": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "lift": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "evidence": [
+        "material"
+      ]
+    },
+    "spokes": {
+      "clip": "Cycle",
+      "track": "wheel0",
+      "view": "front",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "focus": {
+        "node": "kiln0",
+        "span": 6.7,
+        "center": [
+          0,
+          2,
+          -0.8
+        ]
+      }
+    },
+    "aperture": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "stations": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "lateral": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "hoist": {
+      "clip": "Cycle",
+      "track": "knee0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    }
+  }
+}

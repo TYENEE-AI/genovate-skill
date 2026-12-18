@@ -1,0 +1,7 @@
+{
+  "adapter": "sip-of-moon@1",
+  "schema": "genovate.genome/1",
+  "handleSpan": 1,
+  "button": 1,
+  "swing": 1
+}

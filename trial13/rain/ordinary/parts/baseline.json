@@ -1,0 +1,455 @@
+{
+  "revision": 3,
+  "design": {
+    "salt": {
+      "geometry": "c95ec5c3f36e466a7d1efdfb541cc5b0acda57652b0345345ae5df3e7720fe32",
+      "material": "36f377ea69b6c58ba04010810a9eb331808f99956719acebe7bcd5b328cc1b9e",
+      "binding": "64a43f672480926320a048dab7e48e269e29cf2f7cb0c8d49ee9e9256f5a0c78",
+      "motion": "4b9177aafbd2fd6bbaeb0a234f89c852ee5e96d833e5f590570c2969c8b00bf1",
+      "meshes": 27,
+      "tracks": 0
+    },
+    "veil": {
+      "geometry": "feec6139ba19bf07dc71eb849ac14a0f203f71e283a12a395ef9f56493c7d6d7",
+      "material": "12c719fe164c230760475af415506374ad7f4c431dab4f989f3df922a7c487ff",
+      "binding": "108c65cda5b06e2ba9a1abeeea4be42e57a1bc30016749794ba22cde188096d1",
+      "motion": "9068c34db7e01b28a7add4530575c785fb082edbb7ab79fcb681d59520b32afc",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "seam": {
+      "geometry": "fc9b58867790ca23582477b9cfc1d76d0f9782acbb6811601c814400666d83cc",
+      "material": "dc6f132d880fbabd52070039c9137bfba2df238405bdce4cd7fd33a6fa696ae2",
+      "binding": "695aa01166b4b2b5c484f2f38125996d06bd58f71755a9ff295cd7225dbf4f2e",
+      "motion": "d6fc32aeba5a6b6d59dc20208a66bdbba1c7c4acb739b2c53f6acb1d4c2ed202",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter0": {
+      "geometry": "1346a76e8ebe172192fa784a3539fd3ff99419616ae0bb5a58a4dba3393058df",
+      "material": "8cfd35192c7346306c22d368bb53458f1ebdce2710345f7c5264cc14aaa5d9b5",
+      "binding": "9707667ac00fcdd32d2ad3292e0d3a4949d62ae89bc320f8f894621296bf0edb",
+      "motion": "a471a191e31482a539a9f5a9ccdc0b63d6852b144a50bb8cff6205d727c24b79",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew0": {
+      "geometry": "40ad743d16a81607a7ecf30a7614b9574819334b1e8c84f092d20c0d2652bffc",
+      "material": "f9557500c7b28c7d87227bc9a20809508ee0239f104cb974189ace140894a902",
+      "binding": "6356bbe672dde9fe156b3a19c829b277e748380df19515b906c6495f65951d41",
+      "motion": "7e99d74e40d9b873737e7e6629e3e5ff64525bdaa0dcca87c0e2ed99f4dda90e",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter1": {
+      "geometry": "dac0a6445b368efcdefab250b5707f0e5627ee2c3e39e0df5989b8f69570669a",
+      "material": "483f2cdaf157e0c8507d4848f2abcb6a0acd7b8f0278810e3daf96dbf1048dd3",
+      "binding": "23b4ef7f0b9d98ece74af4c4a3859d6879a16820e9236667d504cdfb2bbfdf5f",
+      "motion": "13ca602817b86e3fc28353d32b304e4188fcbba17ab8a5b0fab594af097f5da0",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew1": {
+      "geometry": "1596aa9604b28ddd1ce06587ea3da1d30ff6349e198b1d040b0335ab2e93c6d5",
+      "material": "6a160e75de70c7e2e487b426f5aaf105b16afc9deb3c8e698a66e97827a459e6",
+      "binding": "be73dbefefa1074d26ff3e5b8bdf9036ba5cfa2c9d46ba1ceee3c12ca1edc49c",
+      "motion": "3018f5606ec106d8c65d89044b5adbcc9ca48b51a246438efcdc8ecd5dd6efee",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter2": {
+      "geometry": "1e8ac649363aff68709b52b2b6ac032d56855fc32eabe97bfeea0dfaf5c8686e",
+      "material": "496b5e5de8fb23042906cb9a6d5b7884a713c082afe249a7b4c48405c01f8eaf",
+      "binding": "fd8c71a58d5839b7abf9ce408fb8aa274b15f7ca59594d75ada389ceda144a67",
+      "motion": "153eabbb9228dc15676daa1c3b052494026654083e077f3efbd15b2a94f90f0d",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew2": {
+      "geometry": "c1aea2b18318a9da0183c2377c9d99193bb92d973ca2ddc3ce64abcf5185dd48",
+      "material": "7d4a901f76c3ce3948f916d198302b92084830a117da5dcaa359b1e9f1d9549c",
+      "binding": "2d73a136d63782f2b94b2869f0307c57668f6045ec98daed246eaff2e7c30a11",
+      "motion": "609e4ed68fa662dfffb69e6ea425288abd2a5bd1697c0c03f71600954c76aec5",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter3": {
+      "geometry": "a5ac33577f97b708564456f5df2ce58a4f9b1da501a2c7e7db196e8018105252",
+      "material": "cd8f31c2c6deba6efff6e76ff493480e43aa7c48bd97feb87deacb8d7454d9be",
+      "binding": "3dd1ca6ea531d706459caac70b5db3af855c12f0235dcdfe2e2e26ce299551cd",
+      "motion": "0aa03c3f57d89553e158b01dd42a47d1b972fa1de394b4b102a96a6c426d8bf0",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew3": {
+      "geometry": "2cbe237ce4aca6373253fc3345d46637435713046574f1c8749a5d06a8847fc0",
+      "material": "02d71c9d55c339eaf6eb46f6a9e28e581e7e2b53e981bbb93ab677ddb014d80a",
+      "binding": "88a52290620cf500a8fe0cd92785b556c21406309bd4537d1e37885d8c334e12",
+      "motion": "3a4cb47bd98f0e7b97f67a40eb4bb81d0037c489c0d89cb12d8b529ecf59bdc6",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter4": {
+      "geometry": "b2f24cd29b490f79f7ee034bf20a13ec67efda0106bae825e404bf82242d182a",
+      "material": "dea57f41522efdd1d657a71c3b63e973a142d28d88306eb583746cdbfb161014",
+      "binding": "47c1c9e5827f595b5736d145ebf54b26458d27f6acb2391486dba646166c3312",
+      "motion": "f95733e08272cc9eca4fa48819689d8620752a03f57c1a1d4d5278f7ac8dd11a",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew4": {
+      "geometry": "cb074965ced336ba44706b82db3f11a58ec104eb70d121ad10c0a88932847734",
+      "material": "66123875f0b5c5b4502316363ddc7460ea3c5cd135e1c043402260381982b45f",
+      "binding": "7e7155106aa91c15a1a0da6f94bf3ca9a5e3b918fadcfe278f74ad01756fe43b",
+      "motion": "605c0ace4d020a400d5dfbb9163676c39cadc29ef1d2b8969e264c46f5175082",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter5": {
+      "geometry": "dd41ad3112c23d4604ea7f2b1b151a0e70e7277f2cda08fc3bf326247d349c12",
+      "material": "8935a10d504295f945603f65342a52a936e20ba99423e6c797739992beccc8bd",
+      "binding": "8c9a25be0a981194e9abb6f6b9c52a919d1a52be49b2e0c1a8a96157033d16ec",
+      "motion": "eca7958345ba7517632c5faa267a9f7203cacf10bd128ef80a011c2040e261a1",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew5": {
+      "geometry": "37080a71974eb3d7548f3043ae127d9f68eba1a4776dd1f5088d5fdea8bc1b9d",
+      "material": "9dc3b5c54f1e8635b10d562917c8ad2c42ef34d039dfd966de0ace7fef10ad98",
+      "binding": "362bd7e6944ff5aa4378a58909d794ae24f413ea49ed0bd7977daf9997fd71e9",
+      "motion": "0e2d6de79de758e22ef6f3cc812ba77c5ca2817ca2afaf27005f949eaa17630c",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter6": {
+      "geometry": "b7164a54a28a41f92d3d9563b2ae3fcf09205550d09e874dfc4bdf038ec2356b",
+      "material": "3731ab6a129b433b176fa3fde406f162d7ce9abbe677807e3c42224c090650ad",
+      "binding": "7f94f4b8e049c313c0caac8b943b994d30b3eed148bc24209337cb5292fb6933",
+      "motion": "77928bff8a5cfa9c04b62fdbe9d1b94662ec9e0445e78eaadea841e8114c5f68",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew6": {
+      "geometry": "ec0bf59c90986a49d13f7451fa8914d93c6b1cd844409bc1cc816be9a9495cf8",
+      "material": "af3fa9331e50498ab9eb0fe9a11d20992cbc59a3a2c3c70df3946cef7faaf61b",
+      "binding": "77167565be8f0805a2e96bb1a59bbfe58628df9ba56809a743a3d8081f98e658",
+      "motion": "e797f978b736b0b2daa133ab5f5c95af4244a87ba72c3e150f7c80c424e5bddf",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter7": {
+      "geometry": "28143bc20acaf7dc6fba7368673c4573c3dc53f0d032f93d38e6605d25fb22a1",
+      "material": "1f5c3f5cbf18b7e5fb341ed8e59b969f66f73b6a310097b2bcce5edc1aa325a6",
+      "binding": "255c4db443eb84bd912f67883c16b4f6801e21bad275127f529f9ab8bc61672a",
+      "motion": "e96913e1234538d6b4857205de51572d73cecc87ba8b1bec980e0b7c26704b21",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew7": {
+      "geometry": "492fb4901e260a19ec86079d321fc7835eac059a546f492485959f466e47a88a",
+      "material": "c6514d58d2f5c31463fef086cd73a46b919df513eb6f86450d89c7877a76be20",
+      "binding": "2d071403ebf7c84f51be53d92b44c5486f10670faf45d0e3c72786e47d23baa7",
+      "motion": "524a61df0da86a94a10c16e84ba8d06cceb5b9ff4ccdd75c746edede09df31c7",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter8": {
+      "geometry": "ff1aeba0e9a545f427a4eb9db7f20bf20cab07744703797b3d9561d271fcd0bd",
+      "material": "1446b92dadeb36c436bc1ae721ef3adf286a1fae2a1cebfb751149b99c94ec4c",
+      "binding": "3c8f513b6b93c0161ce288ca234a367a16c9c2958995d675954fe7e89f15e25b",
+      "motion": "055c06e92147d8195f614176fcc2db433b10037a9c69d64f489e0049f195a6e8",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew8": {
+      "geometry": "be7a622d5e5929dc58e59856d9953b3347f8eb818a2294b081baee54bb2a3eb7",
+      "material": "697b2dca59f6cb2e11f7f0c08b12b465e416b44763e4f70272f51b45ef66e9b2",
+      "binding": "e3cd77cac12a083a628fb5e615363a146ddfdf31bf5dfcd1078e287cd7e51bee",
+      "motion": "3674c8409bc369471972c5db74d29f9aba32ed21cf8e30461b756698cb94557b",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter9": {
+      "geometry": "9c7fbcfc4aa35999f390212ba2f9b3292bbcc296bd94e74874eeaffc494ec6fd",
+      "material": "d243771424094c9535719e43411c07ae5d65ace232a27447819a240412bb448b",
+      "binding": "9fae9a6027bf81acb3478a0fdba09406f66f01018628ff67f83deba8648296f1",
+      "motion": "aa4e2d15dbff7e1b7ca339c0ccdc2faa20b5e1f513dcac4337c0ae70ad0311d6",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew9": {
+      "geometry": "16d756ea17941d0de971c2b390d5d84e03130c54b13c4c904edd9007e3f9928e",
+      "material": "34eeee11eaffa6f65e67314a0aaffc000f2cb9fdd1994e88c811224d9efd3f42",
+      "binding": "ac2f85408758da39a7b551b4839c23874fe08c1850bea535cc26b09043b1931c",
+      "motion": "d84d5a6ae66b22fc5022a8284e1c27a7e62012c685f8870d7eb651920a249d27",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter10": {
+      "geometry": "b0ea953bf0612b1ff3e9eb216dbf596f5dba9aca8a1ba4d61a7e8a0f6a1d4d87",
+      "material": "bd7857d3eb6ef8ebeb9c3acfeb7b8b4d1d8153a0d86aefe5e6a3e30301c83494",
+      "binding": "77fec09d8c0a2ff3170bd8b18b14ce71662a30e57d202a64626ac65660433a82",
+      "motion": "3486d7f07300ad8c727fed781a04c2e007998eb3ba3a4d143d555c60d0ab728b",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew10": {
+      "geometry": "dcaee0e01b91c1d957c8ffa0b11d1649fe5bf49f787c116829c5f8ffd3f9f0cd",
+      "material": "a082bba9635840511c2f8b363331cfe73fc655651c6b652a1876943d6f45a650",
+      "binding": "3109240684e82234401c02bfbc81b58f85fa074e4a08815daa62a0b6b41a8b58",
+      "motion": "e4b5a28d57257e8c58ca47e1e7cbd5f15a784644b81b6b1ec0bc3f878bd839c9",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter11": {
+      "geometry": "7ce9a618b5f49a0bf34b0bf98315fee8ea616e180ec5bb9ea86dcab2419b45ec",
+      "material": "568b936561e4df940b745050d747cb53d4a0ff1134966b0dabefa63fba3abce3",
+      "binding": "bcdf9449ebb297483c37861702d7717f65ff855951a356b1a6e2eb11b2473821",
+      "motion": "48fe8c5d2e2ec4508951ae376e8dff915d73c756058b063be7b2c9d6e087cd71",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew11": {
+      "geometry": "8da80ee7914796ac1c87380f404b12ff902272583aa4804cc131f4e017a640d6",
+      "material": "d32369e690a8363606f02445244c34a1b08928f4dc0bc480536ee07bb3d48cfb",
+      "binding": "14d893a426d5fd3cd069b2d8224e4efdd9b6d0b63e1ce718049c74afd1874b71",
+      "motion": "f1744c1c008889d4aafabb9563f6d514037c13ad29abc83714d92e14043dbefe",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "pendant": {
+      "geometry": "cd6218916463543ab47586e4988b39bf377b65bd6444ddf42c77089b6be72e37",
+      "material": "ffff5acc1bb18f1c398b39166176129b6a34722d5f3a2c791dd9c55a3685231c",
+      "binding": "9f0d84bb786eb7fa9cf41d4f6bdbcff7788d10550548be9aa2bb85d02e9545c0",
+      "motion": "1310744ef47bf865809784b93dcdc93802ba669a419988e8012f7206b885f044",
+      "meshes": 4,
+      "tracks": 1
+    }
+  },
+  "export": {
+    "salt": {
+      "geometry": "c95ec5c3f36e466a7d1efdfb541cc5b0acda57652b0345345ae5df3e7720fe32",
+      "material": "b9992b1b227b02968d34edd93a7df35e9ed7fac49e3f3a4b8aa7dd5bb24a6d20",
+      "binding": "64a43f672480926320a048dab7e48e269e29cf2f7cb0c8d49ee9e9256f5a0c78",
+      "motion": "4b9177aafbd2fd6bbaeb0a234f89c852ee5e96d833e5f590570c2969c8b00bf1",
+      "meshes": 27,
+      "tracks": 0
+    },
+    "veil": {
+      "geometry": "feec6139ba19bf07dc71eb849ac14a0f203f71e283a12a395ef9f56493c7d6d7",
+      "material": "018ca675d040df72f377618a4b139f7423cc1c9a7fc33954beb1972078e28621",
+      "binding": "108c65cda5b06e2ba9a1abeeea4be42e57a1bc30016749794ba22cde188096d1",
+      "motion": "9068c34db7e01b28a7add4530575c785fb082edbb7ab79fcb681d59520b32afc",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "seam": {
+      "geometry": "fc9b58867790ca23582477b9cfc1d76d0f9782acbb6811601c814400666d83cc",
+      "material": "62d3034ba1e935138e69f43bedd20ba0a25ac1ddbdcebb03b565b96113ee2cab",
+      "binding": "695aa01166b4b2b5c484f2f38125996d06bd58f71755a9ff295cd7225dbf4f2e",
+      "motion": "d6fc32aeba5a6b6d59dc20208a66bdbba1c7c4acb739b2c53f6acb1d4c2ed202",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter0": {
+      "geometry": "1346a76e8ebe172192fa784a3539fd3ff99419616ae0bb5a58a4dba3393058df",
+      "material": "8f1aef6260cf74133afeb1dfc77b2463bb14adcf27078d2520382630c19e02cd",
+      "binding": "9707667ac00fcdd32d2ad3292e0d3a4949d62ae89bc320f8f894621296bf0edb",
+      "motion": "a471a191e31482a539a9f5a9ccdc0b63d6852b144a50bb8cff6205d727c24b79",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew0": {
+      "geometry": "40ad743d16a81607a7ecf30a7614b9574819334b1e8c84f092d20c0d2652bffc",
+      "material": "c93cee247bca68c405b2455fde9398f3faf3621cae56c7ab1d7fec139e42767d",
+      "binding": "6356bbe672dde9fe156b3a19c829b277e748380df19515b906c6495f65951d41",
+      "motion": "7e99d74e40d9b873737e7e6629e3e5ff64525bdaa0dcca87c0e2ed99f4dda90e",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter1": {
+      "geometry": "dac0a6445b368efcdefab250b5707f0e5627ee2c3e39e0df5989b8f69570669a",
+      "material": "7ccd4c1cf822c527d3f74ef0eb0bacfe873febe7a7d24c6cb7f51501122bb7b6",
+      "binding": "23b4ef7f0b9d98ece74af4c4a3859d6879a16820e9236667d504cdfb2bbfdf5f",
+      "motion": "13ca602817b86e3fc28353d32b304e4188fcbba17ab8a5b0fab594af097f5da0",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew1": {
+      "geometry": "1596aa9604b28ddd1ce06587ea3da1d30ff6349e198b1d040b0335ab2e93c6d5",
+      "material": "94ab79dc415bab734e94e0d94de937902d1176ae90734fe7553c3ed461d4cfb9",
+      "binding": "be73dbefefa1074d26ff3e5b8bdf9036ba5cfa2c9d46ba1ceee3c12ca1edc49c",
+      "motion": "3018f5606ec106d8c65d89044b5adbcc9ca48b51a246438efcdc8ecd5dd6efee",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter2": {
+      "geometry": "1e8ac649363aff68709b52b2b6ac032d56855fc32eabe97bfeea0dfaf5c8686e",
+      "material": "304a296d07a07cf9bb45d7196bb079f0141f25557f97af7648b270b846b64106",
+      "binding": "fd8c71a58d5839b7abf9ce408fb8aa274b15f7ca59594d75ada389ceda144a67",
+      "motion": "153eabbb9228dc15676daa1c3b052494026654083e077f3efbd15b2a94f90f0d",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew2": {
+      "geometry": "c1aea2b18318a9da0183c2377c9d99193bb92d973ca2ddc3ce64abcf5185dd48",
+      "material": "cb2ad2f2a27ff8068503b77f2596113aaa1af73ad6a6f58f089cbed6ae7a107f",
+      "binding": "2d73a136d63782f2b94b2869f0307c57668f6045ec98daed246eaff2e7c30a11",
+      "motion": "609e4ed68fa662dfffb69e6ea425288abd2a5bd1697c0c03f71600954c76aec5",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter3": {
+      "geometry": "a5ac33577f97b708564456f5df2ce58a4f9b1da501a2c7e7db196e8018105252",
+      "material": "7034a490d5bfa6e3addd50b0ea82f3f9aa4de703807ff66d7f3b7cbc037775b1",
+      "binding": "3dd1ca6ea531d706459caac70b5db3af855c12f0235dcdfe2e2e26ce299551cd",
+      "motion": "0aa03c3f57d89553e158b01dd42a47d1b972fa1de394b4b102a96a6c426d8bf0",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew3": {
+      "geometry": "2cbe237ce4aca6373253fc3345d46637435713046574f1c8749a5d06a8847fc0",
+      "material": "84f268ebbfd624f327586b8cf945474aa055818c43c82dcb4d3c74885bc083e6",
+      "binding": "88a52290620cf500a8fe0cd92785b556c21406309bd4537d1e37885d8c334e12",
+      "motion": "3a4cb47bd98f0e7b97f67a40eb4bb81d0037c489c0d89cb12d8b529ecf59bdc6",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter4": {
+      "geometry": "b2f24cd29b490f79f7ee034bf20a13ec67efda0106bae825e404bf82242d182a",
+      "material": "e94617d49dc1ad9127d9e264b37a13a5fedce0888377702feca588188d915d3f",
+      "binding": "47c1c9e5827f595b5736d145ebf54b26458d27f6acb2391486dba646166c3312",
+      "motion": "f95733e08272cc9eca4fa48819689d8620752a03f57c1a1d4d5278f7ac8dd11a",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew4": {
+      "geometry": "cb074965ced336ba44706b82db3f11a58ec104eb70d121ad10c0a88932847734",
+      "material": "63ea02de619fb897f043b81921d3f8e1661ba16415fb3df630f0e3cbbc316b20",
+      "binding": "7e7155106aa91c15a1a0da6f94bf3ca9a5e3b918fadcfe278f74ad01756fe43b",
+      "motion": "605c0ace4d020a400d5dfbb9163676c39cadc29ef1d2b8969e264c46f5175082",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter5": {
+      "geometry": "dd41ad3112c23d4604ea7f2b1b151a0e70e7277f2cda08fc3bf326247d349c12",
+      "material": "ced1efa3f572956f2081950728cd60ff890aa7aeaebf5b59129f6e53522ac901",
+      "binding": "8c9a25be0a981194e9abb6f6b9c52a919d1a52be49b2e0c1a8a96157033d16ec",
+      "motion": "eca7958345ba7517632c5faa267a9f7203cacf10bd128ef80a011c2040e261a1",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew5": {
+      "geometry": "37080a71974eb3d7548f3043ae127d9f68eba1a4776dd1f5088d5fdea8bc1b9d",
+      "material": "a825afc2a7308add2c0ff04226669d411c2c39c28c470fa0661457f164788e33",
+      "binding": "362bd7e6944ff5aa4378a58909d794ae24f413ea49ed0bd7977daf9997fd71e9",
+      "motion": "0e2d6de79de758e22ef6f3cc812ba77c5ca2817ca2afaf27005f949eaa17630c",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter6": {
+      "geometry": "b7164a54a28a41f92d3d9563b2ae3fcf09205550d09e874dfc4bdf038ec2356b",
+      "material": "e0bd0eddc115103912acd82ffeb17b8abb2a49052ab420afa39701b10f92f332",
+      "binding": "7f94f4b8e049c313c0caac8b943b994d30b3eed148bc24209337cb5292fb6933",
+      "motion": "77928bff8a5cfa9c04b62fdbe9d1b94662ec9e0445e78eaadea841e8114c5f68",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew6": {
+      "geometry": "ec0bf59c90986a49d13f7451fa8914d93c6b1cd844409bc1cc816be9a9495cf8",
+      "material": "fdd5e0a00c16e0243a521d6d385aa22f6eaec49a8c0143f4cd081fa51fdca061",
+      "binding": "77167565be8f0805a2e96bb1a59bbfe58628df9ba56809a743a3d8081f98e658",
+      "motion": "e797f978b736b0b2daa133ab5f5c95af4244a87ba72c3e150f7c80c424e5bddf",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter7": {
+      "geometry": "28143bc20acaf7dc6fba7368673c4573c3dc53f0d032f93d38e6605d25fb22a1",
+      "material": "3dcd50f30a0e4a4edd4685f66479223aa4041e9cab3220a421caceff2705a7c5",
+      "binding": "255c4db443eb84bd912f67883c16b4f6801e21bad275127f529f9ab8bc61672a",
+      "motion": "e96913e1234538d6b4857205de51572d73cecc87ba8b1bec980e0b7c26704b21",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew7": {
+      "geometry": "492fb4901e260a19ec86079d321fc7835eac059a546f492485959f466e47a88a",
+      "material": "7dbaa0aed462dbf22175e0500d881ae7367e864003e424860e7fd8f9ca6639fa",
+      "binding": "2d071403ebf7c84f51be53d92b44c5486f10670faf45d0e3c72786e47d23baa7",
+      "motion": "524a61df0da86a94a10c16e84ba8d06cceb5b9ff4ccdd75c746edede09df31c7",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter8": {
+      "geometry": "ff1aeba0e9a545f427a4eb9db7f20bf20cab07744703797b3d9561d271fcd0bd",
+      "material": "82ed1c0d4bfb0790be5cd76541f1b0ca6955c88a9c5375db6df30419e8a54a33",
+      "binding": "3c8f513b6b93c0161ce288ca234a367a16c9c2958995d675954fe7e89f15e25b",
+      "motion": "055c06e92147d8195f614176fcc2db433b10037a9c69d64f489e0049f195a6e8",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew8": {
+      "geometry": "be7a622d5e5929dc58e59856d9953b3347f8eb818a2294b081baee54bb2a3eb7",
+      "material": "88f62d1c54c88e82f48b959a8e795973a87777de2fbdf8d0a35668a2f4ac44e0",
+      "binding": "e3cd77cac12a083a628fb5e615363a146ddfdf31bf5dfcd1078e287cd7e51bee",
+      "motion": "3674c8409bc369471972c5db74d29f9aba32ed21cf8e30461b756698cb94557b",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter9": {
+      "geometry": "9c7fbcfc4aa35999f390212ba2f9b3292bbcc296bd94e74874eeaffc494ec6fd",
+      "material": "10d8e924d6e338be3f9f98a207ff713cc2edf5dd11829be4bff01a8a6f0844a7",
+      "binding": "9fae9a6027bf81acb3478a0fdba09406f66f01018628ff67f83deba8648296f1",
+      "motion": "aa4e2d15dbff7e1b7ca339c0ccdc2faa20b5e1f513dcac4337c0ae70ad0311d6",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew9": {
+      "geometry": "16d756ea17941d0de971c2b390d5d84e03130c54b13c4c904edd9007e3f9928e",
+      "material": "5e0d53dacadd50141972cc95adc54dfa11a7a06a43361e3cc9c1560a02f73f5a",
+      "binding": "ac2f85408758da39a7b551b4839c23874fe08c1850bea535cc26b09043b1931c",
+      "motion": "d84d5a6ae66b22fc5022a8284e1c27a7e62012c685f8870d7eb651920a249d27",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter10": {
+      "geometry": "b0ea953bf0612b1ff3e9eb216dbf596f5dba9aca8a1ba4d61a7e8a0f6a1d4d87",
+      "material": "adc9e0ff80b47181a287aea139c075d6b69e28f7014ecbfa869cb4f835627aa6",
+      "binding": "77fec09d8c0a2ff3170bd8b18b14ce71662a30e57d202a64626ac65660433a82",
+      "motion": "3486d7f07300ad8c727fed781a04c2e007998eb3ba3a4d143d555c60d0ab728b",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew10": {
+      "geometry": "dcaee0e01b91c1d957c8ffa0b11d1649fe5bf49f787c116829c5f8ffd3f9f0cd",
+      "material": "671ec0fbb95f8fee7815f205cdb45450853c05dc85cadcee8905c90a382c232d",
+      "binding": "3109240684e82234401c02bfbc81b58f85fa074e4a08815daa62a0b6b41a8b58",
+      "motion": "e4b5a28d57257e8c58ca47e1e7cbd5f15a784644b81b6b1ec0bc3f878bd839c9",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "gutter11": {
+      "geometry": "7ce9a618b5f49a0bf34b0bf98315fee8ea616e180ec5bb9ea86dcab2419b45ec",
+      "material": "26222615346d40e3a74fd53caf3552c25040ec2f3ccf54f2248822d2b8c2c4bb",
+      "binding": "bcdf9449ebb297483c37861702d7717f65ff855951a356b1a6e2eb11b2473821",
+      "motion": "48fe8c5d2e2ec4508951ae376e8dff915d73c756058b063be7b2c9d6e087cd71",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "dew11": {
+      "geometry": "8da80ee7914796ac1c87380f404b12ff902272583aa4804cc131f4e017a640d6",
+      "material": "7e586075da3ca70051b12efce67b87e3ed24e1df3249ff92674884d8504bc10d",
+      "binding": "14d893a426d5fd3cd069b2d8224e4efdd9b6d0b63e1ce718049c74afd1874b71",
+      "motion": "f1744c1c008889d4aafabb9563f6d514037c13ad29abc83714d92e14043dbefe",
+      "meshes": 1,
+      "tracks": 1
+    },
+    "pendant": {
+      "geometry": "cd6218916463543ab47586e4988b39bf377b65bd6444ddf42c77089b6be72e37",
+      "material": "b77fab7ee3fc9e8ce3030788d649fc8e62df58f460e2fbb59c95082a350c7f4b",
+      "binding": "9f0d84bb786eb7fa9cf41d4f6bdbcff7788d10550548be9aa2bb85d02e9545c0",
+      "motion": "1310744ef47bf865809784b93dcdc93802ba669a419988e8012f7206b885f044",
+      "meshes": 4,
+      "tracks": 1
+    }
+  }
+}

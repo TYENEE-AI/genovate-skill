@@ -1,0 +1,375 @@
+{
+  "schema": "genovate.inspection/1",
+  "mode": "assembly",
+  "policy": "suggested",
+  "goal": {
+    "part": "wingL",
+    "joint": [
+      {
+        "part": "wingL",
+        "at": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "part": "pinL",
+        "at": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "reveal": "slide",
+    "explain": "先向上拔出橙帽销轴，再向左移开声翼，露出固定双耳间的空档。"
+  },
+  "groups": [
+    {
+      "id": "seat",
+      "parts": [
+        "forkL"
+      ],
+      "fixed": true
+    },
+    {
+      "id": "pull",
+      "parts": [
+        "pinL"
+      ],
+      "axis": [
+        0,
+        1,
+        0
+      ],
+      "travel": [
+        0.09,
+        0.14
+      ],
+      "stage": 0
+    },
+    {
+      "id": "slide",
+      "parts": [
+        "wingL"
+      ],
+      "space": "world",
+      "axis": [
+        -1,
+        0,
+        0
+      ],
+      "travel": [
+        0.08,
+        0.15
+      ],
+      "stage": 1,
+      "after": [
+        "pull"
+      ]
+    }
+  ],
+  "global": {
+    "strategy": "bilateral",
+    "reference": "frame",
+    "pose": {
+      "clip": "Scan",
+      "time": 3.5
+    },
+    "direction": [
+      0.14,
+      0.62,
+      1
+    ],
+    "groups": [
+      {
+        "id": "frame",
+        "parts": [
+          "keel"
+        ],
+        "fixed": true,
+        "label": "中框"
+      },
+      {
+        "id": "belly",
+        "nodes": [
+          "boot"
+        ],
+        "axis": [
+          0,
+          -1,
+          0
+        ],
+        "label": "腹部底壳"
+      },
+      {
+        "id": "shell",
+        "nodes": [
+          "crown",
+          "gasketL",
+          "gasketR",
+          "accentL",
+          "accentR"
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "travel": [
+          0.1,
+          0.2
+        ],
+        "label": "背甲"
+      },
+      {
+        "id": "canopy",
+        "nodes": [
+          "hood",
+          "dorsal",
+          "port",
+          "led0",
+          "led1",
+          "led2"
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "travel": [
+          0.32,
+          0.52
+        ],
+        "label": "声学窗"
+      },
+      {
+        "id": "tail",
+        "nodes": [
+          "eye",
+          "towStem",
+          "coupling0",
+          "coupling1",
+          "coupling2",
+          "coupling3"
+        ],
+        "axis": [
+          -1,
+          0.26,
+          -1
+        ],
+        "label": "拖曳环"
+      },
+      {
+        "id": "railL",
+        "nodes": [
+          "railL"
+        ],
+        "axis": [
+          -0.18,
+          1,
+          -0.38
+        ],
+        "travel": [
+          0.21,
+          0.25
+        ],
+        "label": "弧梁"
+      },
+      {
+        "id": "postL",
+        "parts": [
+          "forkL"
+        ],
+        "fixed": true,
+        "label": "翼座"
+      },
+      {
+        "id": "capL",
+        "nodes": [
+          "headL",
+          "hexL",
+          "gripL"
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "travel": [
+          0.26,
+          0.32
+        ],
+        "label": "轴帽"
+      },
+      {
+        "id": "pinL",
+        "travel": [
+          0.12,
+          0.16
+        ],
+        "parts": [
+          "pinL"
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "label": "翼轴"
+      },
+      {
+        "id": "finL",
+        "parts": [
+          "wingL"
+        ],
+        "axis": [
+          -1,
+          0,
+          0
+        ],
+        "after": [
+          "pinL"
+        ],
+        "label": "左翼"
+      },
+      {
+        "id": "arrayL",
+        "nodes": [
+          "sensorL",
+          "tile0L",
+          "tile1L",
+          "tile2L",
+          "tile3L",
+          "tile4L",
+          "tile5L",
+          "tile6L",
+          "tile7L",
+          "tile8L"
+        ],
+        "axis": [
+          -1,
+          0.64,
+          0
+        ],
+        "after": [
+          "pinL"
+        ],
+        "travel": [
+          0.32,
+          0.44
+        ],
+        "label": "接收阵列"
+      },
+      {
+        "id": "railR",
+        "nodes": [
+          "railR"
+        ],
+        "axis": [
+          0.18,
+          1,
+          -0.38
+        ],
+        "travel": [
+          0.21,
+          0.25
+        ],
+        "label": "弧梁"
+      },
+      {
+        "id": "postR",
+        "parts": [
+          "forkR"
+        ],
+        "fixed": true,
+        "label": "翼座"
+      },
+      {
+        "id": "capR",
+        "nodes": [
+          "headR",
+          "hexR",
+          "gripR"
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "travel": [
+          0.26,
+          0.32
+        ],
+        "label": "轴帽"
+      },
+      {
+        "id": "pinR",
+        "travel": [
+          0.12,
+          0.16
+        ],
+        "parts": [
+          "pinR"
+        ],
+        "axis": [
+          0,
+          1,
+          0
+        ],
+        "label": "翼轴"
+      },
+      {
+        "id": "finR",
+        "parts": [
+          "wingR"
+        ],
+        "axis": [
+          1,
+          0,
+          0
+        ],
+        "after": [
+          "pinR"
+        ],
+        "label": "右翼"
+      },
+      {
+        "id": "arrayR",
+        "nodes": [
+          "sensorR",
+          "tile0R",
+          "tile1R",
+          "tile2R",
+          "tile3R",
+          "tile4R",
+          "tile5R",
+          "tile6R",
+          "tile7R",
+          "tile8R"
+        ],
+        "axis": [
+          1,
+          0.64,
+          0
+        ],
+        "after": [
+          "pinR"
+        ],
+        "travel": [
+          0.32,
+          0.44
+        ],
+        "label": "接收阵列"
+      }
+    ],
+    "labels": [
+      "canopy",
+      "arrayL",
+      "belly",
+      "pinR",
+      "finR"
+    ]
+  }
+}

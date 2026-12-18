@@ -1,0 +1,18 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "rim",
+  "by": "agent",
+  "reason": "原比例保持中心孔通透，鳞片的相位清楚。高冠容易分散注意，短辐挤压片间空隙。",
+  "images": [
+    "rim-hero.png",
+    "rim-turn.png",
+    "rim-peak.png",
+    "rim-top.png",
+    "rim-rear.png"
+  ],
+  "source": "e91317f4b36ddb5b09fc4eb2f7e21dd60a5869f56bb1dcd07a6675fcc1021ad3",
+  "alternatives": [
+    "fluted",
+    "tread"
+  ]
+}

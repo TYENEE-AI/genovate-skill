@@ -1,0 +1,27 @@
+{
+  "adapter": "chorus@1",
+  "schema": "genovate.genome/1",
+  "layout": 0,
+  "eye": 1,
+  "aperture": 1.19,
+  "rays": 16,
+  "crest": 1.32,
+  "sweep": 0.95,
+  "delay": 0.28,
+  "span": 1.8,
+  "chord": 0.61,
+  "palette": 0,
+  "moduleGraph": [
+    {
+      "id": "wingL",
+      "slot": "wingL",
+      "type": "veil"
+    },
+    {
+      "id": "wingR",
+      "slot": "wingR",
+      "type": "veil"
+    }
+  ],
+  "reverse": 0
+}

@@ -1,0 +1,152 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "flotilla@1",
+  "traits": {
+    "count": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "radius": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "spacing": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "span": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "relay": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "float": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "petals": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "lift": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "liftAngle": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "depth": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "view": "top",
+      "track": "prism1",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "evidence": [
+        "material"
+      ]
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "id": "rainharp",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 917,
+  "prompt": "盐洞的雨落在什么乐器上？做一把浮在倒挂盐林下的回声竖琴，水滴沿一根根弦爬回云层，琴桥慢慢向上张开。",
+  "preserve": [
+    "不对称的拱洞",
+    "水珠沿弦上行"
+  ],
+  "avoid": [],
+  "design": {
+    "concept": "矿物弓框与细金弦围成侧向拱洞，通过一列音锤把雨珠送上去。",
+    "keep": [
+      "不对称的拱洞",
+      "水珠沿弦上行"
+    ],
+    "views": [
+      "hero",
+      "side",
+      "top"
+    ]
+  },
+  "behavior": {
+    "verb": "向上拨雨",
+    "trigger": "play",
+    "durationSec": 8,
+    "sampleHz": 24
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

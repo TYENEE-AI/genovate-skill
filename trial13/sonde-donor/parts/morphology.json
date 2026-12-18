@@ -1,0 +1,57 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 1,
+  "modules": [
+    {
+      "id": "trunk",
+      "rootPart": "spine",
+      "builder": "body",
+      "role": "structure",
+      "editable": [
+        "tint",
+        "finish"
+      ]
+    },
+    {
+      "id": "fan",
+      "rootPart": "rakeA",
+      "builder": "bank",
+      "role": "propulsion",
+      "editable": [
+        "combs",
+        "reach",
+        "aperture",
+        "delay",
+        "tactic"
+      ]
+    },
+    {
+      "id": "sensors",
+      "rootPart": "ear",
+      "builder": "echo",
+      "role": "sensor",
+      "editable": [
+        "echoes",
+        "offset"
+      ]
+    },
+    {
+      "id": "power",
+      "rootPart": "pump",
+      "builder": "pump",
+      "role": "drive",
+      "editable": [
+        "stroke"
+      ]
+    },
+    {
+      "id": "caudal",
+      "rootPart": "rudder",
+      "builder": "fluke",
+      "role": "stabilizer",
+      "editable": [
+        "tail"
+      ]
+    }
+  ]
+}

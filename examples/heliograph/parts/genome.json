@@ -1,0 +1,10 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "heliograph@1",
+  "count": 12,
+  "length": 1.52,
+  "sweep": 0.52,
+  "spread": 0.39,
+  "delay": 0.105,
+  "detail": 1
+}

@@ -1,0 +1,133 @@
+{
+  "schema": "genovate.finish/1",
+  "groups": [
+    {
+      "id": "cowl",
+      "owner": "canopy",
+      "low": "cowl",
+      "sources": [
+        {
+          "id": "rim",
+          "recipe": "copyLow",
+          "materialId": "carbon"
+        },
+        {
+          "id": "knurl",
+          "recipe": "stitch",
+          "materialId": "alloy",
+          "height": 0.00043,
+          "count": 18,
+          "steps": 4
+        }
+      ],
+      "materials": {
+        "carbon": {
+          "color": [
+            0.13,
+            0.21,
+            0.26
+          ],
+          "metalness": 0.5,
+          "roughness": 0.38
+        },
+        "alloy": {
+          "color": [
+            0.71,
+            0.81,
+            0.85
+          ],
+          "metalness": 0.75,
+          "roughness": 0.29
+        }
+      },
+      "mix": {
+        "normal": 0.87,
+        "ao": 0.68,
+        "color": 0.13
+      },
+      "uv": {
+        "mode": "auto",
+        "size": 256,
+        "paddingPx": 4
+      },
+      "cage": {
+        "unit": "localSpan",
+        "front": 0.018,
+        "back": 0.012
+      },
+      "outputs": [
+        "baseColor",
+        "normal",
+        "orm"
+      ],
+      "required": true,
+      "criticalMasks": [
+        "knurl"
+      ]
+    },
+    {
+      "id": "fairing",
+      "owner": "cabin",
+      "low": "fairing",
+      "sources": [
+        {
+          "id": "rim",
+          "recipe": "copyLow",
+          "materialId": "carbon"
+        },
+        {
+          "id": "knurl",
+          "recipe": "facetRibs",
+          "materialId": "alloy",
+          "height": 0.00035,
+          "count": 23,
+          "steps": 4
+        }
+      ],
+      "materials": {
+        "carbon": {
+          "color": [
+            0.13,
+            0.21,
+            0.26
+          ],
+          "metalness": 0.5,
+          "roughness": 0.38
+        },
+        "alloy": {
+          "color": [
+            0.71,
+            0.81,
+            0.85
+          ],
+          "metalness": 0.75,
+          "roughness": 0.29
+        }
+      },
+      "mix": {
+        "normal": 0.87,
+        "ao": 0.68,
+        "color": 0.13
+      },
+      "uv": {
+        "mode": "auto",
+        "size": 256,
+        "paddingPx": 4
+      },
+      "cage": {
+        "unit": "localSpan",
+        "front": 0.018,
+        "back": 0.012
+      },
+      "outputs": [
+        "baseColor",
+        "normal",
+        "orm"
+      ],
+      "required": true,
+      "criticalMasks": [
+        "knurl"
+      ]
+    }
+  ]
+}

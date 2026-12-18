@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "id": "hushbloom",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 417,
+  "prompt": "一朵会吃噪音的漂浮花",
+  "preserve": [
+    "漂浮",
+    "吞咽"
+  ],
+  "avoid": [
+    "实录声音"
+  ],
+  "design": {
+    "obsidian": false
+  },
+  "behavior": {
+    "verb": "吞咽",
+    "trigger": "feed",
+    "durationSec": 8
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

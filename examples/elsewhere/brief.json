@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "id": "elsewhere",
+  "revision": 2,
+  "parentRevision": 1,
+  "seed": 555,
+  "prompt": "设计一条会改变重力的雨巷。一本摊开的旧书里，两侧阶梯翻成空中的拱桥，巷子的门一直竖直，金色的雨从街底落回天空。",
+  "preserve": [
+    "双页书基座",
+    "拱门保持竖直",
+    "逆雨"
+  ],
+  "avoid": [],
+  "design": {},
+  "behavior": {
+    "verb": "翻转重力",
+    "trigger": "rain",
+    "durationSec": 8,
+    "sampleHz": 30,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "复看后细化收拢和支承关系"
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "id": "saltarc19",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "在潮汐冰架上建一台用浮筒带动偏心摆臂的机械记录仪。让冰水挤过刻度，积盐拖慢它下一次回摆。",
+  "preserve": [
+    "拱桥刻度和偏心摆臂"
+  ],
+  "avoid": [],
+  "seed": 108,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    },
+    "identity": "拱形刻度桥，珐琅蓝浮筒，锈红摆针",
+    "worldRule": "冰盐堆积造成回摆迟滞",
+    "hero": [
+      "needle",
+      "float"
+    ],
+    "readAt": [
+      "全景",
+      "操作",
+      "背面"
+    ],
+    "negativeSpace": "刻度桥内侧的扇形开口",
+    "methods": [
+      "浮筒牵引与差动指针"
+    ]
+  },
+  "behavior": {
+    "verb": "Pass",
+    "trigger": "run",
+    "durationSec": 7,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

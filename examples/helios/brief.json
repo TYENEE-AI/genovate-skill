@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "id": "helios",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 9553,
+  "prompt": "日冕蜂 · 稀薄大气下扑翼悬停，遇气流展开感知冠",
+  "preserve": [
+    "中空胸腔、成对驱动、通透翼膜、滞后的腹节"
+  ],
+  "avoid": [
+    "机身只有叠壳，翼膜穿轴，传动件与主动作无因果"
+  ],
+  "design": {
+    "concept": "日冕蜂 · 稀薄大气下扑翼悬停，遇气流展开感知冠",
+    "keep": [
+      "中空胸腔、成对驱动、通透翼膜、滞后的腹节"
+    ],
+    "mutable": [
+      "前翼展长",
+      "摆幅",
+      "尾节长度"
+    ],
+    "views": [
+      "日冕蜂 · 稀薄大气下扑翼悬停，遇气流展开感知冠",
+      "中空胸腔、成对驱动、通透翼膜、滞后的腹节",
+      "一键看外盖、轴销、双翼、驱动和腹节。点击翼根可追到驱动"
+    ],
+    "assumptions": [
+      "想象环境中的概念动作，接触与传动在模型局部坐标中演示。"
+    ]
+  },
+  "behavior": {
+    "verb": "Hover",
+    "trigger": "hover",
+    "durationSec": 4,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

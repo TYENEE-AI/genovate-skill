@@ -1,0 +1,48 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [],
+  "preserve": [],
+  "axes": [
+    {
+      "id": "layout",
+      "domain": "layout",
+      "values": [
+        "串列双翼",
+        "单片展弦",
+        "三叶分流"
+      ]
+    },
+    {
+      "id": "span",
+      "domain": "geometry"
+    },
+    {
+      "id": "chord",
+      "domain": "geometry"
+    },
+    {
+      "id": "stroke",
+      "domain": "geometry"
+    },
+    {
+      "id": "trim",
+      "domain": "behavior"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    },
+    {
+      "id": "wingUnit",
+      "domain": "module",
+      "slots": [
+        "wingL",
+        "wingR"
+      ]
+    },
+    {
+      "id": "pivot",
+      "domain": "geometry"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "展开贴身双翼，在冰下划出宽弧",
+  "focus": [
+    "pinL",
+    "wingL"
+  ],
+  "features": [
+    {
+      "id": "open",
+      "part": "wingL",
+      "test": "motion",
+      "clip": "Scan"
+    },
+    {
+      "id": "fixed",
+      "part": "forkL",
+      "test": "geometry"
+    }
+  ],
+  "mustKeep": [
+    "open",
+    "fixed"
+  ],
+  "directions": [
+    {
+      "id": "delta",
+      "principle": "肩部直接承接宽翼",
+      "mass": "根部宽，翼尖回勾",
+      "motion": "竖轴向外扫开",
+      "risk": "折起时内缘可能靠近尾舱"
+    },
+    {
+      "id": "harp",
+      "principle": "开窗弓形骨架",
+      "mass": "弦边两条细梁包围空槽",
+      "motion": "围绕肩轴展开双弧",
+      "risk": "翼面承载面积小"
+    },
+    {
+      "id": "fan",
+      "principle": "叠层扇翼",
+      "mass": "两片错层的短翼",
+      "motion": "副片在主翼之后打开",
+      "risk": "叠层可能遮挡轴套"
+    }
+  ],
+  "selected": "delta",
+  "reason": "俯视下整片弧翼轮廓连续，阵列有足够安装面，开窗翼空隙过大，叠翼双尖过于抢眼。"
+}

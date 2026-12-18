@@ -1,0 +1,49 @@
+{
+  "adapter": "tambour@1",
+  "clip": "Lift",
+  "track": "slat0",
+  "span": 5.95,
+  "center": [
+    0,
+    0.95,
+    0
+  ],
+  "stage": [
+    0,
+    0.85,
+    1.63,
+    2.5,
+    4.64,
+    5.8
+  ],
+  "traits": {
+    "lift": {
+      "min": 1.25,
+      "max": 1.6,
+      "label": "开度"
+    },
+    "rise": {
+      "label": "提起时间",
+      "min": 1.34,
+      "max": 2.3
+    },
+    "count": {
+      "min": 14,
+      "max": 18,
+      "label": "帘片数",
+      "kind": "integer"
+    },
+    "knob": {
+      "min": 0,
+      "max": 2,
+      "kind": "integer",
+      "label": "握持方式"
+    },
+    "tone": {
+      "min": 0,
+      "max": 2,
+      "label": "木色",
+      "kind": "integer"
+    }
+  }
+}

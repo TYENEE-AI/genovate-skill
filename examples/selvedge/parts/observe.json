@@ -1,0 +1,19 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "selvedge@1",
+  "traits": {
+    "width": {
+      "clip": "Ripple",
+      "view": "top",
+      "seconds": [
+        0,
+        0.8,
+        1.6,
+        2.4,
+        3.2,
+        4.3,
+        5.1
+      ]
+    }
+  }
+}

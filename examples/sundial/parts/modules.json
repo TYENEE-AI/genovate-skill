@@ -1,0 +1,80 @@
+{
+  "schema": "genovate.modules/1",
+  "allowed": [
+    "replace"
+  ],
+  "ports": {
+    "wingL": {
+      "family": "aero",
+      "role": "flight",
+      "connector": "axle",
+      "dof": 1,
+      "order": 0,
+      "required": true,
+      "min": 0.09,
+      "max": 0.13,
+      "pair": "wingR"
+    },
+    "wingR": {
+      "family": "aero",
+      "role": "flight",
+      "connector": "axle",
+      "dof": 1,
+      "order": 1,
+      "required": true,
+      "min": 0.09,
+      "max": 0.13,
+      "pair": "wingL"
+    }
+  },
+  "types": {
+    "veil": {
+      "family": "aero",
+      "role": "flight",
+      "connector": "axle",
+      "dof": 1,
+      "size": 0.115,
+      "driver": "quaternion",
+      "label": "双膜翼"
+    },
+    "reed": {
+      "family": "aero",
+      "role": "flight",
+      "connector": "axle",
+      "dof": 1,
+      "size": 0.115,
+      "driver": "quaternion",
+      "label": "百叶翼"
+    },
+    "comb": {
+      "family": "aero",
+      "role": "flight",
+      "connector": "axle",
+      "dof": 1,
+      "size": 0.115,
+      "driver": "quaternion",
+      "label": "交错梳翼"
+    },
+    "fan": {
+      "family": "aero",
+      "role": "flight",
+      "connector": "axle",
+      "dof": 1,
+      "size": 0.115,
+      "driver": "quaternion",
+      "label": "放射扇翼"
+    }
+  },
+  "initial": [
+    {
+      "id": "wingL",
+      "slot": "wingL",
+      "type": "reed"
+    },
+    {
+      "id": "wingR",
+      "slot": "wingR",
+      "type": "reed"
+    }
+  ]
+}

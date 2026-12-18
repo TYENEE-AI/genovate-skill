@@ -1,0 +1,15 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "sonde@1",
+  "combs": 5,
+  "reach": 1,
+  "aperture": 0.62,
+  "delay": 0.49,
+  "echoes": 3,
+  "tail": 0.92,
+  "offset": 0.16,
+  "stroke": 0.152,
+  "finish": 0,
+  "tint": 0,
+  "tactic": 0
+}

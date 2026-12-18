@@ -1,0 +1,68 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [
+    "keel.axis"
+  ],
+  "preserve": [
+    "keel.axis"
+  ],
+  "axes": [
+    {
+      "id": "layout",
+      "domain": "layout",
+      "values": [
+        "双轨夹舱",
+        "三轮跨沟",
+        "偏置独轮"
+      ]
+    },
+    {
+      "id": "radius",
+      "domain": "geometry"
+    },
+    {
+      "id": "gauge",
+      "domain": "geometry"
+    },
+    {
+      "id": "spokes",
+      "domain": "geometry"
+    },
+    {
+      "id": "pads",
+      "domain": "geometry"
+    },
+    {
+      "id": "tread",
+      "domain": "geometry"
+    },
+    {
+      "id": "mass",
+      "domain": "geometry"
+    },
+    {
+      "id": "stays",
+      "domain": "geometry"
+    },
+    {
+      "id": "beam",
+      "domain": "geometry"
+    },
+    {
+      "id": "damping",
+      "domain": "behavior"
+    },
+    {
+      "id": "scan",
+      "domain": "behavior"
+    },
+    {
+      "id": "balance",
+      "domain": "behavior"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    }
+  ]
+}

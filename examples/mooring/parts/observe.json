@@ -1,0 +1,45 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "mooring@1",
+  "traits": {
+    "reach": {
+      "clip": "Climb",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "hand0"
+    },
+    "stride": {
+      "clip": "Climb",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "hand0"
+    },
+    "pack": {
+      "clip": "Climb",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "hand0"
+    }
+  }
+}

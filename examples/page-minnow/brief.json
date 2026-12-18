@@ -1,0 +1,1 @@
+{"schemaVersion":"1.0","id":"page-minnow","revision":1,"parentRevision":null,"seed":315,"prompt":"我想养一张会偷吃星光的书签，像一条躲在书页里的小鱼。做一个能动的给我看看。","preserve":["扁平书签","像小鱼一样躲在书页里","偷吃星光"],"avoid":["整本书自转"],"design":{"assumptions":["夜蓝色的星图册","夹在书页之间的鱼形缎带"]},"behavior":{"verb":"探出书页偷吃星光","trigger":"feed","durationSec":7,"sampleHz":30},"delivery":{"profile":"standard","locale":"zh-CN"}}

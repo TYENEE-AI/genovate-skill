@@ -1,0 +1,11 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "vault@1",
+  "arch": 1,
+  "track": 1,
+  "sway": 0.155,
+  "stride": 0.56,
+  "side": 0,
+  "detail": 0,
+  "scale": 1
+}

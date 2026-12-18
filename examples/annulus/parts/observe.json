@@ -1,0 +1,45 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "annulus@1",
+  "traits": {
+    "radius": {
+      "clip": "Tread",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "toe0"
+    },
+    "lift": {
+      "clip": "Tread",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "toe0"
+    },
+    "crest": {
+      "clip": "Tread",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "toe0"
+    }
+  }
+}

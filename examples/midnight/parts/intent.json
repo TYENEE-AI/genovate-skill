@@ -1,0 +1,43 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "局部触发、个体差异、整体传播",
+  "focus": [
+    "cell0"
+  ],
+  "features": [
+    {
+      "id": "mount",
+      "part": "cell0",
+      "test": "anchor",
+      "anchor": "axis"
+    }
+  ],
+  "mustKeep": [
+    "mount"
+  ],
+  "directions": [
+    {
+      "id": "drift",
+      "principle": "双溪交汇",
+      "mass": "高低两股",
+      "motion": "从近邻扩散",
+      "risk": "轮廓重叠"
+    },
+    {
+      "id": "orbit",
+      "principle": "环形漂流",
+      "mass": "中部留空",
+      "motion": "沿环唤醒",
+      "risk": "对称过强"
+    },
+    {
+      "id": "shoal",
+      "principle": "斜列鱼群",
+      "mass": "宽扁横列",
+      "motion": "侧向波动",
+      "risk": "个体难辨"
+    }
+  ],
+  "selected": "drift",
+  "reason": "两簇自然分流，交汇处有高差，能跟随波前辨认先后。环列和方阵过于规整。"
+}

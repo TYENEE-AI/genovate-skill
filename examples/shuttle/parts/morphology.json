@@ -1,0 +1,120 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 0.01,
+  "modules": [
+    {
+      "id": "wingL",
+      "rootPart": "wingL",
+      "role": "flight",
+      "builder": "flightSurface",
+      "editable": [
+        "span",
+        "layout",
+        "pivot",
+        "chord"
+      ],
+      "dependsOn": [
+        "pinL",
+        "sled"
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "slot": "wingL",
+          "part": "wingL",
+          "anchor": "axis",
+          "type": "axle",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.09,
+            0.13
+          ],
+          "capacity": 1,
+          "dof": [
+            "rotateZ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wingR",
+      "rootPart": "wingR",
+      "role": "flight",
+      "builder": "flightSurface",
+      "editable": [
+        "span",
+        "layout",
+        "pivot",
+        "chord"
+      ],
+      "dependsOn": [
+        "pinR",
+        "sled"
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "slot": "wingR",
+          "part": "wingR",
+          "anchor": "axis",
+          "type": "axle",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.09,
+            0.13
+          ],
+          "capacity": 1,
+          "dof": [
+            "rotateZ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "drive",
+      "rootPart": "rotor",
+      "role": "motor",
+      "builder": "eccentric",
+      "editable": [
+        "stroke"
+      ]
+    },
+    {
+      "id": "frame",
+      "rootPart": "frame",
+      "role": "frame",
+      "builder": "truss",
+      "editable": [
+        "palette",
+        "pivot"
+      ]
+    },
+    {
+      "id": "trim",
+      "rootPart": "tail",
+      "role": "trim",
+      "builder": "stack",
+      "editable": [
+        "trim"
+      ]
+    }
+  ]
+}

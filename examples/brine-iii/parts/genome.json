@@ -1,0 +1,21 @@
+{
+  "wave":0,
+  "schema": "genovate.genome/1",
+  "adapter": "brine@1",
+  "count": 16,
+  "width": 1,
+  "curl": 0,
+  "twist": 1.05,
+  "reverse": 0,
+  "power": 1,
+  "scale": 1,
+  "pattern": 0,
+  "flex": 0,
+  "fringe": {
+    "type": "fan",
+    "bladeCount": 4,
+    "length": 0.24,
+    "twist": 0.67,
+    "phase": 0.23
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "id": "silva",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "我想在一片没有上下之分的光海里养一团会把空隙织成花瓣的浮苔，我能用手指在它身边画一个歪歪扭扭的圈，让它照着圈里那片空白的形状开一朵花吗？",
+  "preserve": [
+    "光海中留空的柔性光环"
+  ],
+  "avoid": [],
+  "seed": 88511,
+  "design": {
+    "language": {
+      "primary": "fantasy"
+    },
+    "identity": "光海中留空的柔性光环",
+    "worldRule": "我想在一片没有上下之分的光海里养一团会把空隙织成花瓣的浮苔，我能用手指在它身边画一个歪歪扭扭的圈，让它照着圈里那片空白的形状开一朵花吗？",
+    "hero": [
+      "petal0"
+    ],
+    "readAt": [
+      "全景",
+      "操作",
+      "背面"
+    ],
+    "negativeSpace": "漂浮薄翼围合出开放的中心",
+    "methods": [
+      "向四周收集空白",
+      "在一条母丝上采光"
+    ]
+  },
+  "behavior": {
+    "verb": "Pass",
+    "trigger": "run",
+    "durationSec": 7,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

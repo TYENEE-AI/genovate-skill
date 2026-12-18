@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "vesper@1",
+  "height": 1,
+  "comb": 1,
+  "beam": 1
+}

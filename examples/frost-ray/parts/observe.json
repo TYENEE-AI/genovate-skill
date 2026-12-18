@@ -1,0 +1,43 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "frostray@1",
+  "traits": {
+    "reach": {
+      "clip": "Scan",
+      "view": "top",
+      "seconds": [
+        0,
+        1.3,
+        2.3,
+        3.2,
+        4.8
+      ],
+      "track": "markerL"
+    },
+    "rake": {
+      "clip": "Scan",
+      "view": "top",
+      "seconds": [
+        0,
+        1.3,
+        2.3,
+        3.2,
+        4.8
+      ],
+      "track": "markerL"
+    },
+    "delay": {
+      "clip": "Scan",
+      "view": "top",
+      "seconds": [
+        0,
+        1.3,
+        2.3,
+        3.2,
+        4.8
+      ],
+      "track": "markerL"
+    }
+  }
+}
+

@@ -1,0 +1,8 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "tidal-folio@1",
+  "coast": 1.5,
+  "spread": 1.14,
+  "lift": 0.25,
+  "twist": 0.56
+}

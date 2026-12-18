@@ -1,0 +1,8 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "selene@1",
+  "bays": 6,
+  "vault": 1.6,
+  "delay": 0.52,
+  "leaf": 1.14
+}

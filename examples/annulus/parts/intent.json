@@ -1,0 +1,43 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "闭环波、无明显接缝，接触方式切换",
+  "focus": [
+    "seg0"
+  ],
+  "features": [
+    {
+      "id": "mount",
+      "part": "seg0",
+      "test": "anchor",
+      "anchor": "axis"
+    }
+  ],
+  "mustKeep": [
+    "mount"
+  ],
+  "directions": [
+    {
+      "id": "rim",
+      "principle": "轮缘步瓣",
+      "mass": "宽孔窄环",
+      "motion": "外缘蠕动",
+      "risk": "接地误差"
+    },
+    {
+      "id": "fluted",
+      "principle": "高冠花轮",
+      "mass": "向外放射",
+      "motion": "高冠起伏",
+      "risk": "花瓣重叠"
+    },
+    {
+      "id": "tread",
+      "principle": "短辐厚轮",
+      "mass": "厚履窄孔",
+      "motion": "沿面交替",
+      "risk": "透空不足"
+    }
+  ],
+  "selected": "rim",
+  "reason": "原比例保持中心孔通透，鳞片的相位清楚。高冠容易分散注意，短辐挤压片间空隙。"
+}

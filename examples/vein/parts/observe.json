@@ -1,0 +1,139 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "vein@1",
+  "traits": {
+    "forks": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "height": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "span": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "facets": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "taper": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "buds": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "angle": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "swell": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "delay": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bud1x0",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "evidence": [
+        "material"
+      ]
+    }
+  }
+}

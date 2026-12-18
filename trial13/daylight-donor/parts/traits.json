@@ -1,0 +1,146 @@
+{
+  "adapter": "solarium@1",
+  "clip": "Shade",
+  "span": 11,
+  "center": [
+    0,
+    1.65,
+    0.1
+  ],
+  "track": "leaf1x2",
+  "stage": [
+    0,
+    0.6,
+    1.45,
+    2.2,
+    3.5,
+    4.1
+  ],
+  "traits": {
+    "bays": {
+      "label": "分区",
+      "min": 3,
+      "max": 6,
+      "kind": "integer"
+    },
+    "depth": {
+      "label": "檐深",
+      "min": 0.34,
+      "max": 1.6,
+      "kind": "number"
+    },
+    "chord": {
+      "label": "叶宽",
+      "min": 0.24,
+      "max": 0.427,
+      "kind": "number"
+    },
+    "count": {
+      "label": "遮阳排数",
+      "min": 4,
+      "max": 6,
+      "kind": "integer"
+    },
+    "tilt": {
+      "label": "最大转角",
+      "min": 0.56,
+      "max": 1.48,
+      "kind": "number"
+    },
+    "delay": {
+      "label": "追光延迟",
+      "min": 0.07,
+      "max": 0.39,
+      "kind": "number"
+    },
+    "style": {
+      "label": "格架",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    },
+    "policy": {
+      "min": 0,
+      "max": 2,
+      "kind": "integer",
+      "label": "遮光方式"
+    }
+  },
+  "defaults": [
+    "bays",
+    "depth",
+    "chord",
+    "count",
+    "tilt",
+    "delay"
+  ],
+  "behaviorTraits": [
+    "tilt",
+    "delay",
+    "policy"
+  ],
+  "sceneDesign": {
+    "family": "solar",
+    "ports": [
+      [
+        "hull",
+        "rail",
+        "plinth",
+        [
+          "depth",
+          "style"
+        ],
+        "廊架与挑檐",
+        [
+          "awning"
+        ]
+      ],
+      [
+        "output",
+        "blade",
+        "screen0",
+        [
+          "count",
+          "bays",
+          "chord"
+        ],
+        "百叶阵列",
+        [
+          "*"
+        ]
+      ],
+      [
+        "control",
+        "occlusion",
+        "leaf1x2",
+        [
+          "delay",
+          "tilt",
+          "policy"
+        ],
+        "遮光策略"
+      ]
+    ],
+    "topology": [
+      "bays",
+      "count"
+    ],
+    "near": [
+      "depth",
+      "chord"
+    ],
+    "motion": [
+      "policy",
+      "delay"
+    ],
+    "actions": [
+      "按直晒范围逐组转动",
+      "直接转到遮光位",
+      "优先保留视野"
+    ],
+    "axes": [
+      "depth",
+      "chord"
+    ]
+  }
+}

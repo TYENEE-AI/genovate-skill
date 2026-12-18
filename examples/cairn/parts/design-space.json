@@ -1,0 +1,36 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [],
+  "preserve": [],
+  "axes": [
+    {
+      "id": "layout",
+      "domain": "layout",
+      "values": [
+        "六足重载",
+        "四足紧凑",
+        "八足长梁"
+      ]
+    },
+    {
+      "id": "reach",
+      "domain": "geometry"
+    },
+    {
+      "id": "hood",
+      "domain": "geometry"
+    },
+    {
+      "id": "stride",
+      "domain": "behavior"
+    },
+    {
+      "id": "lift",
+      "domain": "behavior"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    }
+  ]
+}

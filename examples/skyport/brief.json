@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "id": "skyport",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 917,
+  "prompt": "一座给迁徙云朵停靠的高空旅馆，浮在没有地面的星球。夜里放下折叠的停泊坪，两边的浮囊吸进暮色，点亮引航灯。",
+  "preserve": [
+    "浮动双体",
+    "折叠的观云栈桥"
+  ],
+  "avoid": [],
+  "design": {
+    "concept": "两艘月牙状浮囊托起窄长建筑，打开一侧的栈桥，让云从中庭停靠。",
+    "keep": [
+      "浮动双体",
+      "折叠的观云栈桥"
+    ],
+    "views": [
+      "hero",
+      "side",
+      "top"
+    ]
+  },
+  "behavior": {
+    "verb": "展开云港",
+    "trigger": "play",
+    "durationSec": 8,
+    "sampleHz": 24
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

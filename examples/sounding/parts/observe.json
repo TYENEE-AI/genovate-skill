@@ -1,0 +1,117 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "sounding@1",
+  "traits": {
+    "stride": {
+      "clip": "Walk",
+      "view": "side",
+      "phases": [
+        0,
+        0.14,
+        0.32,
+        0.56,
+        0.76
+      ],
+      "track": "toeFL",
+      "evidence": [
+        "silhouette",
+        "trajectory"
+      ]
+    },
+    "sway": {
+      "clip": "Sidestep",
+      "view": "front",
+      "phases": [
+        0,
+        0.25,
+        0.75
+      ],
+      "track": "bridge",
+      "requires": {
+        "side": 1
+      },
+      "evidence": [
+        "silhouette",
+        "trajectory"
+      ]
+    },
+    "track": {
+      "clip": "Tap",
+      "view": "hero",
+      "track": "whisker",
+      "seconds": [
+        0,
+        0.8,
+        1.4,
+        2.54,
+        3.4,
+        4.6
+      ]
+    },
+    "arch": {
+      "clip": "Tap",
+      "view": "hero",
+      "track": "whisker",
+      "seconds": [
+        0,
+        0.8,
+        1.4,
+        2.54,
+        3.4,
+        4.6
+      ]
+    },
+    "hesitate": {
+      "clip": "Tap",
+      "view": "hero",
+      "track": "whisker",
+      "seconds": [
+        0,
+        0.8,
+        1.4,
+        2.54,
+        3.4,
+        4.6
+      ]
+    },
+    "reach": {
+      "clip": "Tap",
+      "view": "hero",
+      "track": "whisker",
+      "seconds": [
+        0,
+        0.8,
+        1.4,
+        2.54,
+        3.4,
+        4.6
+      ]
+    },
+    "plume": {
+      "clip": "Tap",
+      "view": "hero",
+      "track": "whisker",
+      "seconds": [
+        0,
+        0.8,
+        1.4,
+        2.54,
+        3.4,
+        4.6
+      ]
+    },
+    "rays": {
+      "clip": "Tap",
+      "view": "hero",
+      "track": "whisker",
+      "seconds": [
+        0,
+        0.8,
+        1.4,
+        2.54,
+        3.4,
+        4.6
+      ]
+    }
+  }
+}

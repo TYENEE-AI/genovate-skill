@@ -1,0 +1,49 @@
+{
+  "schema": "genovate.artifact/1",
+  "edges": [
+    {
+      "type": "hinge",
+      "from": {
+        "part": "forkL",
+        "anchor": "axis"
+      },
+      "to": {
+        "part": "pinL",
+        "anchor": "axis"
+      }
+    },
+    {
+      "type": "hinge",
+      "from": {
+        "part": "pinL",
+        "anchor": "axis"
+      },
+      "to": {
+        "part": "wingL",
+        "anchor": "axis"
+      }
+    },
+    {
+      "type": "hinge",
+      "from": {
+        "part": "forkR",
+        "anchor": "axis"
+      },
+      "to": {
+        "part": "pinR",
+        "anchor": "axis"
+      }
+    },
+    {
+      "type": "hinge",
+      "from": {
+        "part": "pinR",
+        "anchor": "axis"
+      },
+      "to": {
+        "part": "wingR",
+        "anchor": "axis"
+      }
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "vent@1",
+  "traits": {
+    "rays": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "length": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "radius": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "gill": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "folds": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "bow": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "sweep": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "delay": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "pulse": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "bone0x4",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "evidence": [
+        "material"
+      ]
+    }
+  }
+}

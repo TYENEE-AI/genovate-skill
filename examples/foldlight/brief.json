@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "id": "foldlight",
+  "revision": 5,
+  "parentRevision": 4,
+  "seed": 907,
+  "prompt": "床头放一本可以发光的折扇。拧动底座滚轮，纸页摊开成一轮夕阳，还能看清里面的折痕和转轴。",
+  "preserve": [
+    "成对外骨",
+    "山形纸缘",
+    "黄铜扇轴"
+  ],
+  "avoid": [
+    "无联系的装饰"
+  ],
+  "design": {
+    "concepts": [
+      "横排百叶",
+      "偏心翻页",
+      "双开折扇"
+    ],
+    "decision": "双开折扇在较窄桌面上仍有充分的展开面积。",
+    "focus": "双侧外骨共轴，渐变折纸面与灯架之间露出放射状骨架，滚轮浅刻度。"
+  },
+  "behavior": {
+    "verb": "摊开夕阳",
+    "trigger": "read",
+    "durationSec": 8,
+    "sampleHz": 40,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "加入直接操控与拆解"
+}

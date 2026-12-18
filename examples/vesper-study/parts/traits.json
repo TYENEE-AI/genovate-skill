@@ -1,0 +1,66 @@
+{
+  "adapter": "vesper@1",
+  "traits": {
+    "height": {
+      "label": "壳高",
+      "min": 0.62,
+      "max": 1.45,
+      "kind": "number"
+    },
+    "comb": {
+      "label": "滤梳宽度",
+      "min": 0.55,
+      "max": 1.22,
+      "kind": "number"
+    },
+    "beam": {
+      "label": "梭体宽度",
+      "min": 0.69,
+      "max": 1.35,
+      "kind": "number"
+    }
+  },
+  "concepts": [
+    [
+      "窄舟",
+      "让双壳长而窄。",
+      "腔室变窄",
+      {
+        "beam": 0.73,
+        "height": 0.86
+      }
+    ],
+    [
+      "深舱",
+      "扩大上方空腔。",
+      "背面轮廓更重",
+      {
+        "height": 1.4
+      }
+    ],
+    [
+      "宽翼",
+      "向两侧铺开，压低壳顶。",
+      "侧视变薄",
+      {
+        "beam": 1.27,
+        "height": 0.64
+      }
+    ]
+  ],
+  "span": 4.3,
+  "center": [
+    0,
+    0.38,
+    0
+  ],
+  "stage": [
+    0,
+    1.4,
+    2.95
+  ],
+  "defaults": [
+    "height",
+    "beam"
+  ]
+}

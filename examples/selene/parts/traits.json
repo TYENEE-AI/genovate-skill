@@ -1,0 +1,60 @@
+{
+  "adapter": "selene@1",
+  "clip": "Deploy",
+  "span": 13.6,
+  "center": [
+    0,
+    0.45,
+    0
+  ],
+  "track": "gantry",
+  "stage": [
+    0,
+    1,
+    2.6,
+    4.6,
+    6.8,
+    8.6,
+    9.9
+  ],
+  "traits": {
+    "bays": {
+      "min": 5,
+      "max": 8,
+      "kind": "integer",
+      "label": "伸缩筒节数"
+    },
+    "vault": {
+      "min": 1.48,
+      "max": 1.83,
+      "kind": "number",
+      "label": "通廊半径"
+    },
+    "delay": {
+      "min": 0.31,
+      "max": 0.92,
+      "kind": "number",
+      "label": "牵引缓冲"
+    },
+    "leaf": {
+      "min": 0.85,
+      "max": 1.35,
+      "kind": "number",
+      "label": "侧翼长度"
+    }
+  },
+  "sceneDesign": {
+    "family": "habitat",
+    "actions": [],
+    "near": [
+      "vault",
+      "leaf"
+    ],
+    "motion": [
+      "delay"
+    ],
+    "topology": [
+      "bays"
+    ]
+  }
+}

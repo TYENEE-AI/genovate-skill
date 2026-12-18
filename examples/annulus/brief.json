@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0",
+  "id": "annulus",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 9554,
+  "prompt": "环蚀兽 · 环状无头身体从滚动变成分段步行",
+  "preserve": [
+    "闭环波、无明显接缝，接触方式切换"
+  ],
+  "avoid": [
+    "强加头尾，周期首尾突然跳变，部件顺序反转"
+  ],
+  "design": {
+    "concept": "环蚀兽 · 环状无头身体从滚动变成分段步行",
+    "keep": [
+      "闭环波、无明显接缝，接触方式切换"
+    ],
+    "mutable": [
+      "中孔半径",
+      "波峰起伏",
+      "棘冠高度"
+    ],
+    "views": [
+      "环蚀兽 · 环状无头身体从滚动变成分段步行",
+      "闭环波、无明显接缝，接触方式切换",
+      "环向错层，保持段序、中心孔和两侧接缝"
+    ],
+    "assumptions": [
+      "想象环境中的概念动作，接触与传动在模型局部坐标中演示。"
+    ]
+  },
+  "behavior": {
+    "verb": "Tread",
+    "trigger": "tread",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

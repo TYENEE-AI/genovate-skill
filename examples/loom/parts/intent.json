@@ -1,0 +1,43 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "八足、不同长度节段、受约束关节、躯干侧移、待机与行进切换",
+  "focus": [
+    "leg0"
+  ],
+  "features": [
+    {
+      "id": "mount",
+      "part": "leg0",
+      "test": "anchor",
+      "anchor": "axis"
+    }
+  ],
+  "mustKeep": [
+    "mount"
+  ],
+  "directions": [
+    {
+      "id": "vault",
+      "principle": "分叉拱架",
+      "mass": "细腰和长尾囊",
+      "motion": "足端绕过腹部",
+      "risk": "后足可能相碰"
+    },
+    {
+      "id": "disc",
+      "principle": "扁宽盘架",
+      "mass": "躯干平铺",
+      "motion": "横向跨缝",
+      "risk": "压缩关节空白"
+    },
+    {
+      "id": "needle",
+      "principle": "线列脊架",
+      "mass": "细长中轴",
+      "motion": "长轴上依次起落",
+      "risk": "前后脚过远"
+    }
+  ],
+  "selected": "vault",
+  "reason": "四对足有独立扇区，腹甲随尾囊收小。宽盘挤压足根，长轴拉散悬吊重心。"
+}

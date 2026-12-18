@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "id": "heliograph",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 802,
+  "prompt": "在小行星背面，做一枚靠晨光报时的日晷。中间一定要空，金红色的帆一圈圈展开，光从齿缝之间穿过去。",
+  "preserve": [
+    "中心穿孔",
+    "逐片展帆"
+  ],
+  "avoid": [],
+  "design": {
+    "keep": [
+      "中心穿孔",
+      "逐片展帆"
+    ],
+    "silhouette": "螺旋帆冠与负空间",
+    "connections": "径向销轴和游标独立转动",
+    "close": [
+      "帆索",
+      "织纹",
+      "刻度"
+    ]
+  },
+  "behavior": {
+    "verb": "追光",
+    "trigger": "wake",
+    "durationSec": 8,
+    "sampleHz": 24,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "id": "europa",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 1583,
+  "prompt": "木卫二冰顶下的陌生悬浮群体，像一道裂光照亮的活的洋流。压力改变内腔的组织。",
+  "preserve": [
+    "中央孔隙",
+    "非对称开口",
+    "光囊的次序"
+  ],
+  "avoid": [
+    "花瓣",
+    "眼睛",
+    "头尾"
+  ],
+  "behavior": {
+    "verb": "Respire",
+    "trigger": "respond",
+    "durationSec": 8,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

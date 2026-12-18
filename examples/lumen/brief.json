@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0",
+  "id": "lumen",
+  "revision": 1,"parentRevision":null,
+  "prompt": "海岸站在盐雾消散时展开光谱仪。推开遮光板，光学匣沿双轨升起。",
+  "preserve": [
+    "分瓣护罩、双轨光学匣、反光校准窗"
+  ],
+  "avoid": [],
+  "seed": 88511,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    },
+    "identity": "分瓣护罩、双轨光学匣、反光校准窗",
+    "worldRule": "海岸站在盐雾消散时展开光谱仪。推开遮光板，光学匣沿双轨升起。",
+    "hero": [
+      "iris"
+    ],
+    "readAt": [
+      "全景",
+      "操作",
+      "背面"
+    ],
+    "negativeSpace": "上承式龙门",
+    "methods": [
+      "门桥跨越整个光学单元",
+      "叉座从两侧支撑光学匣"
+    ]
+  },
+  "behavior": {
+    "verb": "Pass",
+    "trigger": "run",
+    "durationSec": 7,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

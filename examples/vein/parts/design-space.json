@@ -1,0 +1,47 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [],
+  "preserve": [],
+  "axes": [
+    {
+      "id": "forks",
+      "domain": "geometry"
+    },
+    {
+      "id": "height",
+      "domain": "geometry"
+    },
+    {
+      "id": "span",
+      "domain": "geometry"
+    },
+    {
+      "id": "facets",
+      "domain": "geometry"
+    },
+    {
+      "id": "taper",
+      "domain": "geometry"
+    },
+    {
+      "id": "buds",
+      "domain": "geometry"
+    },
+    {
+      "id": "angle",
+      "domain": "geometry"
+    },
+    {
+      "id": "swell",
+      "domain": "behavior"
+    },
+    {
+      "id": "delay",
+      "domain": "behavior"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "id": "nymph",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "我想在书桌上放一朵能装回形针的睡莲，用手转动底下的荷叶，花瓣就一片片张开，盛着回形针的小莲蓬也跟着升起来，反着转又能收回成一朵花苞。",
+  "preserve": [
+    "叶片环抱可升降的莲蓬"
+  ],
+  "avoid": [],
+  "seed": 88511,
+  "design": {
+    "language": {
+      "primary": "organic"
+    },
+    "identity": "叶片环抱可升降的莲蓬",
+    "worldRule": "我想在书桌上放一朵能装回形针的睡莲，用手转动底下的荷叶，花瓣就一片片张开，盛着回形针的小莲蓬也跟着升起来，反着转又能收回成一朵花苞。",
+    "hero": [
+      "basin"
+    ],
+    "readAt": [
+      "全景",
+      "操作",
+      "背面"
+    ],
+    "negativeSpace": "低矮叠瓣绕轴分布",
+    "methods": [
+      "从荷叶的转轴向上举升",
+      "花茎悬起莲蓬"
+    ]
+  },
+  "behavior": {
+    "verb": "Pass",
+    "trigger": "run",
+    "durationSec": 7,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

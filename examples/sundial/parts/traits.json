@@ -1,0 +1,107 @@
+{
+  "adapter": "sundial@1",
+  "clip": "Hover",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 8,
+  "stage": [
+    0,
+    0.48,
+    1.08,
+    1.76,
+    2.6,
+    3.32
+  ],
+  "track": "tipL",
+  "traits": {
+    "wing": {
+      "label": "翼展",
+      "min": 0.76,
+      "max": 1.25,
+      "kind": "number"
+    },
+    "beat": {
+      "label": "摇杆摆幅",
+      "min": 0.75,
+      "max": 1.21,
+      "kind": "number"
+    },
+    "tail": {
+      "label": "蓄能节长度",
+      "min": 0.77,
+      "max": 1.23,
+      "kind": "number"
+    },
+    "palette": {
+      "label": "材料方案",
+      "min": 0,
+      "max": 4,
+      "kind": "integer"
+    },
+    "fanCount": {
+      "label": "翼片数",
+      "min": 4,
+      "max": 8,
+      "kind": "integer"
+    },
+    "chord": {
+      "label": "翼片弦长",
+      "min": 0.67,
+      "max": 1.22,
+      "kind": "number"
+    },
+    "warp": {
+      "label": "曲面拱高",
+      "min": 0.5,
+      "max": 1.6,
+      "kind": "number"
+    },
+    "tip": {
+      "label": "末段上翘",
+      "min": 0.55,
+      "max": 1.48,
+      "kind": "number"
+    },
+    "lag": {
+      "label": "翼缘延迟",
+      "min": 0.18,
+      "max": 0.73,
+      "kind": "number"
+    },
+    "antenna": {
+      "label": "触须展开",
+      "min": 0.36,
+      "max": 1.19,
+      "kind": "number"
+    },
+    "coil": {
+      "label": "腹部弯曲",
+      "min": 0.6,
+      "max": 1.45,
+      "kind": "number"
+    },
+    "pitch": {
+      "label": "翼根扭转",
+      "min": 0.4,
+      "max": 1.52,
+      "kind": "number"
+    }
+  },
+  "defaults": [
+    "wing",
+    "tail",
+    "beat",
+    "fanCount",
+    "chord",
+    "palette"
+  ],
+  "behaviorTraits": [
+    "lag",
+    "antenna",
+    "coil",
+    "pitch"
+  ]
+}

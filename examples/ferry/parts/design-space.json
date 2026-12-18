@@ -1,0 +1,36 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [],
+  "preserve": [],
+  "axes": [
+    {
+      "id": "layout",
+      "domain": "layout",
+      "values": [
+        "环形换位",
+        "并列双梁",
+        "三岔接力"
+      ]
+    },
+    {
+      "id": "reach",
+      "domain": "geometry"
+    },
+    {
+      "id": "orbit",
+      "domain": "geometry"
+    },
+    {
+      "id": "tool",
+      "domain": "geometry"
+    },
+    {
+      "id": "arc",
+      "domain": "behavior"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    }
+  ]
+}

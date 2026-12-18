@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "id": "nautilus",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 714,
+  "prompt": "一盏像深海裸鳃类的灯，外膜先收，灯芯后浮，释压后从内向外舒展。",
+  "preserve": [
+    "送入压力波"
+  ],
+  "avoid": [],
+  "design": {
+    "assumptions": [
+      "通过网页按钮触发，动画已写入模型。"
+    ]
+  },
+  "behavior": {
+    "verb": "送入压力波",
+    "trigger": "signal",
+    "durationSec": 8,
+    "sampleHz": 30,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "pelagos@1",
+  "span": 1,
+  "surge": 1,
+  "crown": 1
+}

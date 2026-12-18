@@ -1,0 +1,83 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 16,
+  "modules": [
+    {
+      "id": "keel",
+      "rootPart": "deck",
+      "role": "support",
+      "builder": "carriage",
+      "editable": [
+        "stations",
+        "stride",
+        "reach",
+        "lift",
+        "palette"
+      ]
+    },
+    {
+      "id": "heat",
+      "rootPart": "kiln0",
+      "role": "collector",
+      "builder": "collector",
+      "editable": [
+        "layout",
+        "spokes",
+        "aperture",
+        "hood"
+      ],
+      "dependsOn": [
+        "deck"
+      ]
+    },
+    {
+      "id": "gantry",
+      "rootPart": "head",
+      "role": "crane",
+      "builder": "gantry",
+      "editable": [
+        "lateral",
+        "hoist"
+      ],
+      "dependsOn": [
+        "deck"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "binary",
+      "operation": "split",
+      "set": {
+        "layout": 1
+      },
+      "world": "热源在两个独立子炉间换位",
+      "label": "双炉分担热流"
+    },
+    {
+      "id": "gather",
+      "operation": "merge",
+      "set": {
+        "layout": 0
+      },
+      "label": "合并到单个日轮"
+    },
+    {
+      "id": "sail",
+      "operation": "attachment",
+      "set": {
+        "layout": 2
+      },
+      "label": "以并联折帆收集侧风",
+      "world": "通过折叠多孔帆储存温差"
+    },
+    {
+      "id": "wide",
+      "operation": "symmetry",
+      "set": {
+        "lateral": 1
+      },
+      "label": "双吊臂向外分叉"
+    }
+  ]
+}

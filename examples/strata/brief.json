@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "id": "strata",
+  "revision": 2,
+  "parentRevision": 1,
+  "seed": 69,
+  "prompt": "一台像蝠鲼一样在空气里游动的深海测绘仪。翼面像蓝黑色肌肉，背上是一块安静的白瓷，避免卡通表情。",
+  "preserve": [
+    "连续翼波",
+    "有重量的尾迹",
+    "陶瓷和哑光钛"
+  ],
+  "avoid": [],
+  "design": {},
+  "behavior": {
+    "verb": "逆流滑翔",
+    "trigger": "surge",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "保留流线和传播节奏，让翼面纹理更有层次，背部加连贯的保护壳、接缝和进水口，改善留白"
+}

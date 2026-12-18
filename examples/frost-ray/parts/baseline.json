@@ -1,0 +1,119 @@
+{
+  "revision": 1,
+  "design": {
+    "keel": {
+      "geometry": "e14d291f4e688635e42cba9a1eeba36fe2cc22b08c66eac8c95e76f49f8bb0d3",
+      "material": "1a4dc7c064f31983c3ea040d75abb7ce52f22cc16bbcb1763a1fd4312d7e62b1",
+      "binding": "8fd05132787a82210df05b9184137d7b220d2d9e1d10f9332315c70b0d185977",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 11,
+      "tracks": 0
+    },
+    "forkL": {
+      "geometry": "a3049d9abd52a524f0af269aa44293d2c219522e6b64882dc41e61e927c5ad19",
+      "material": "0f3bddd9084c7deb4bc154720ebde9b655adadac1be39485721ae23a9ca2128d",
+      "binding": "0255484ad70a443db8452f96e40294c9796cbea9dfdf7167e9fa2ada69868aad",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 4,
+      "tracks": 0
+    },
+    "pinL": {
+      "geometry": "72ce04b9355993dda9813694242f47cf0184a77cd13abe69a7eb5d85ebb2141a",
+      "material": "4d136e6a5a65a9c0b6f3bb73162130b91fcabd7c47c3c89acd44e9d84791712c",
+      "binding": "6a59012582f03c74bbce14d4f55bf8e40300b0dd8eba12838d2dbc014a7190c7",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 5,
+      "tracks": 0
+    },
+    "wingL": {
+      "geometry": "2318851ef0f6b3247e7b3f7e138a9977364e3c827fa0f1dc23d5d10a0f82fb7f",
+      "material": "e52a8ce24c5fe58810ee217fd4ec81bed9f1fcc2e47e2d346bedc7e8ab5a91e2",
+      "binding": "de7687d153ba3dd4810b0618adb182d8e36f060db112b0f02f1428d0b8421a5b",
+      "motion": "dbf15101c9c7a2a2343f07cf133ebd66cc9c7528608a37ba0cf075ed73e3f3de",
+      "meshes": 16,
+      "tracks": 1
+    },
+    "forkR": {
+      "geometry": "fb8caa481e1a20f1ff48d4e2a3d07d8175b87e0f0fd0152bb34a114e0a8ab765",
+      "material": "53c2f345b7fe3337dcebee59d9953cc286b7f2e01011720e691b0484f10c3de0",
+      "binding": "f6754c6335f5130689bdd0b3b7749255d57a7efdca9ecfcf5c0cee8afc8e27c6",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 4,
+      "tracks": 0
+    },
+    "pinR": {
+      "geometry": "b0a4e358fc2f2d1f9d9c55ac057f482d9b21a9226e05c128196c1ff846fc4800",
+      "material": "53bfdca2bd1b8e2fb9bd25f8e85e843c5debf657deea24ac591231b18e535c1b",
+      "binding": "e69aa9c7d43b1cc4563cb8f049b3e04dfba5840a65b5c7905dbd85ce94b486c2",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 5,
+      "tracks": 0
+    },
+    "wingR": {
+      "geometry": "40b006485a6563728692d8d387489042f32401e909f1358571ff6d6f1f565625",
+      "material": "5a52eeb5dcaff2500f8b4539d30d9eda13dcb448cb3a1fddf771f360e5efeec6",
+      "binding": "3325593250825058aa3c7c665c2710f76833591889a89cf3a398519a02d9847c",
+      "motion": "973f814d9b8b0e3756a89e45c9f17e66466ff69a7ac48ac1450e4102625c2e38",
+      "meshes": 16,
+      "tracks": 1
+    }
+  },
+  "export": {
+    "keel": {
+      "geometry": "32ffde3c86275a40d94816c601c80009de9001531ad1572b3203d81485394b5d",
+      "material": "3f93489fd35046dfa0ff7025e376b74d2463032a7c6e630541942faf84324a5e",
+      "binding": "8fd05132787a82210df05b9184137d7b220d2d9e1d10f9332315c70b0d185977",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 11,
+      "tracks": 0
+    },
+    "forkL": {
+      "geometry": "a3049d9abd52a524f0af269aa44293d2c219522e6b64882dc41e61e927c5ad19",
+      "material": "e61c91a17bae123e29482c505a5f2bd41e5474fc81f2f5e5408181281e905d44",
+      "binding": "0255484ad70a443db8452f96e40294c9796cbea9dfdf7167e9fa2ada69868aad",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 4,
+      "tracks": 0
+    },
+    "pinL": {
+      "geometry": "6a6ef304cbbd5a082a46d3a446e0a2dcda00143abe7c6ce88511e748dc1532b8",
+      "material": "0e2aaa6bf85901d4d4ba93518841121465dd312a7bd2303ee53304887cb41a3c",
+      "binding": "6a59012582f03c74bbce14d4f55bf8e40300b0dd8eba12838d2dbc014a7190c7",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 5,
+      "tracks": 0
+    },
+    "wingL": {
+      "geometry": "2318851ef0f6b3247e7b3f7e138a9977364e3c827fa0f1dc23d5d10a0f82fb7f",
+      "material": "79e6eeeea7170de7eba576ececb67f9fad8e07e4fae0466a5a0426e46eda5b32",
+      "binding": "de7687d153ba3dd4810b0618adb182d8e36f060db112b0f02f1428d0b8421a5b",
+      "motion": "dbf15101c9c7a2a2343f07cf133ebd66cc9c7528608a37ba0cf075ed73e3f3de",
+      "meshes": 16,
+      "tracks": 1
+    },
+    "forkR": {
+      "geometry": "fb8caa481e1a20f1ff48d4e2a3d07d8175b87e0f0fd0152bb34a114e0a8ab765",
+      "material": "1b8c2c30dff5cc0041e6ace9ad690e50f9723c6a08ab9400d3857efc602d579c",
+      "binding": "f6754c6335f5130689bdd0b3b7749255d57a7efdca9ecfcf5c0cee8afc8e27c6",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 4,
+      "tracks": 0
+    },
+    "pinR": {
+      "geometry": "28af97d8f3b905c8c95461ec7c65fa5b3cbba9d1990ae7d148a34c50380682ac",
+      "material": "db43f65e0a922a27760cc1e42c11d21b6ff1b272a1524618652b3ffc18ae278f",
+      "binding": "e69aa9c7d43b1cc4563cb8f049b3e04dfba5840a65b5c7905dbd85ce94b486c2",
+      "motion": "6da140321272a1bef7851ded68a94d75387d7cb06e8cdae285e4d545912b25c7",
+      "meshes": 5,
+      "tracks": 0
+    },
+    "wingR": {
+      "geometry": "40b006485a6563728692d8d387489042f32401e909f1358571ff6d6f1f565625",
+      "material": "511e40d4cf418483538b342c8d8d2eda1e294f61aa00f50d6c79a9148dc94982",
+      "binding": "3325593250825058aa3c7c665c2710f76833591889a89cf3a398519a02d9847c",
+      "motion": "973f814d9b8b0e3756a89e45c9f17e66466ff69a7ac48ac1450e4102625c2e38",
+      "meshes": 16,
+      "tracks": 1
+    }
+  }
+}

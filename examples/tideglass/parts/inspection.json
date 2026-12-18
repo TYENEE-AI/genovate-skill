@@ -1,0 +1,32 @@
+{
+  "schema": "genovate.inspection/1",
+  "mode": "assembly",
+  "goal": {
+    "part": "pearl"
+  },
+  "policy": "suggested",
+  "groups": [
+    {
+      "id": "center",
+      "parts": [
+        "pearl"
+      ],
+      "fixed": true
+    },
+    {
+      "id": "diaphragm",
+      "parts": [
+        "iris"
+      ],
+      "axis": [
+        0,
+        0,
+        -1
+      ],
+      "travel": [
+        0.18,
+        0.41
+      ]
+    }
+  ]
+}

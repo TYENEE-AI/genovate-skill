@@ -1,0 +1,43 @@
+{
+  "adapter": "rainharp@1",
+  "traits": {
+    "bow": {
+      "kind": "number",
+      "label": "拱洞宽度",
+      "min": 0.78,
+      "max": 1.21
+    },
+    "stroke": {
+      "kind": "number",
+      "label": "扬锤幅度",
+      "min": 0.62,
+      "max": 1.32
+    },
+    "fan": {
+      "kind": "number",
+      "label": "盐晶张角",
+      "min": 0.4,
+      "max": 1.2
+    }
+  },
+  "clip": "Call",
+  "stage": [
+    0,
+    2,
+    4
+  ],
+  "span": 5.85,
+  "center": [
+    0,
+    0.3,
+    0
+  ],
+  "defaults": [
+    "bow",
+    "stroke",
+    "fan"
+  ],
+  "behaviorTraits": [
+    "stroke"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "halite@1",
+  "stations": 4,
+  "pace": 1,
+  "lift": 0.32,
+  "stride": 1.11,
+  "reach": 1.37,
+  "crest": 1.28,
+  "shield": 1,
+  "transmission": "gears", "equalizer": 0, "accessBay": 1, "serviceGear": true, "finishHD": true
+}
+

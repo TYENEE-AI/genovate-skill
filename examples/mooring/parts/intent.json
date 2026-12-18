@@ -1,0 +1,43 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "不对称功能臂、抓取时序、支撑转移",
+  "focus": [
+    "arm0"
+  ],
+  "features": [
+    {
+      "id": "mount",
+      "part": "arm0",
+      "test": "anchor",
+      "anchor": "axis"
+    }
+  ],
+  "mustKeep": [
+    "mount"
+  ],
+  "directions": [
+    {
+      "id": "offset",
+      "principle": "偏心寄居舱",
+      "mass": "臂大舱小",
+      "motion": "对角攀附",
+      "risk": "长臂出框"
+    },
+    {
+      "id": "lance",
+      "principle": "长体直列",
+      "mass": "纵向挂舱",
+      "motion": "依次接力",
+      "risk": "窄体过长"
+    },
+    {
+      "id": "cradle",
+      "principle": "横担吊架",
+      "mass": "展肩低舱",
+      "motion": "双侧牵引",
+      "risk": "重心不明"
+    }
+  ],
+  "selected": "offset",
+  "reason": "偏心甲壳和四臂间有空隙，换撑时手肘朝外。长架和横担削弱了负重感。"
+}

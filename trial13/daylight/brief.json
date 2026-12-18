@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "id": "day130",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "海边图书馆的逐光廊。不关一整面窗，只让阳光要照到书页的那几扇百叶转动。",
+  "preserve": [
+    "阅读席",
+    "通透廊架"
+  ],
+  "avoid": [
+    "整面拉帘"
+  ],
+  "seed": 741,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    },
+    "plausibility": "mechanism"
+  },
+  "behavior": {
+    "verb": "Shade",
+    "trigger": "follow",
+    "durationSec": 6,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

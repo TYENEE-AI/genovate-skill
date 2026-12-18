@@ -1,0 +1,60 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [
+    "pier.axis"
+  ],
+  "preserve": [
+    "pier.axis"
+  ],
+  "axes": [
+    {
+      "id": "layout",
+      "domain": "layout",
+      "values": [
+        "对开折廊",
+        "交错悬挑",
+        "高低风塔"
+      ]
+    },
+    {
+      "id": "bays",
+      "domain": "geometry"
+    },
+    {
+      "id": "width",
+      "domain": "geometry"
+    },
+    {
+      "id": "length",
+      "domain": "geometry"
+    },
+    {
+      "id": "rise",
+      "domain": "geometry"
+    },
+    {
+      "id": "bow",
+      "domain": "geometry"
+    },
+    {
+      "id": "tilt",
+      "domain": "behavior"
+    },
+    {
+      "id": "lag",
+      "domain": "behavior"
+    },
+    {
+      "id": "skirt",
+      "domain": "geometry"
+    },
+    {
+      "id": "pitch",
+      "domain": "geometry"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    }
+  ]
+}

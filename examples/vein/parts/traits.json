@@ -1,0 +1,93 @@
+{
+  "adapter": "vein@1",
+  "clip": "Cycle",
+  "center": [
+    0,
+    1.42,
+    0
+  ],
+  "span": 8.6,
+  "stage": [
+    0,
+    0.55,
+    1.6,
+    2.45,
+    3.7,
+    5.24
+  ],
+  "track": "bud1x0",
+  "traits": {
+    "forks": {
+      "label": "新晶脉",
+      "min": 4,
+      "max": 10,
+      "kind": "integer"
+    },
+    "height": {
+      "label": "结晶高度",
+      "min": 1.68,
+      "max": 3.31,
+      "kind": "number"
+    },
+    "span": {
+      "label": "生长跨度",
+      "min": 1.48,
+      "max": 2.65,
+      "kind": "number"
+    },
+    "facets": {
+      "label": "截面棱数",
+      "min": 4,
+      "max": 8,
+      "kind": "integer"
+    },
+    "taper": {
+      "label": "尖端占比",
+      "min": 0.11,
+      "max": 0.34,
+      "kind": "number"
+    },
+    "buds": {
+      "label": "侧生晶数",
+      "min": 2,
+      "max": 6,
+      "kind": "integer"
+    },
+    "angle": {
+      "label": "斜生角",
+      "min": 0.23,
+      "max": 0.85,
+      "kind": "number"
+    },
+    "swell": {
+      "label": "舒展幅度",
+      "min": 0.21,
+      "max": 0.67,
+      "kind": "number"
+    },
+    "delay": {
+      "label": "生长延迟",
+      "min": 0.12,
+      "max": 0.46,
+      "kind": "number"
+    },
+    "palette": {
+      "label": "材料体系",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    }
+  },
+  "defaults": [
+    "forks",
+    "height",
+    "span",
+    "buds",
+    "angle",
+    "palette"
+  ],
+  "behaviorTraits": [
+    "swell",
+    "delay"
+  ]
+}

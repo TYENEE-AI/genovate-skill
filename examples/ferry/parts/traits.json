@@ -1,0 +1,68 @@
+{
+  "adapter": "ferry@1",
+  "clip": "Cycle",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 9.65,
+  "stage": [
+    0,
+    0.55,
+    1.6,
+    2.45,
+    3.7,
+    5.24
+  ],
+  "track": "saddle0",
+  "traits": {
+    "layout": {
+      "label": "承托形式",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    },
+    "reach": {
+      "label": "臂展",
+      "min": 0.84,
+      "max": 1.32,
+      "kind": "number"
+    },
+    "orbit": {
+      "label": "内孔半径",
+      "min": 0.76,
+      "max": 1.24,
+      "kind": "number"
+    },
+    "tool": {
+      "label": "末端",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    },
+    "arc": {
+      "label": "抬臂幅度",
+      "min": 0.32,
+      "max": 0.82,
+      "kind": "number"
+    },
+    "palette": {
+      "label": "材料体系",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    }
+  },
+  "defaults": [
+    "layout",
+    "reach",
+    "orbit",
+    "tool",
+    "arc",
+    "palette"
+  ],
+  "behaviorTraits": [
+    "arc"
+  ]
+}

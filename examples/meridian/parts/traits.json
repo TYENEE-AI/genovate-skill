@@ -1,0 +1,113 @@
+{
+  "adapter": "meridian@1",
+  "clip": "Cycle",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 7.4,
+  "stage": [
+    0,
+    0.55,
+    1.6,
+    2.45,
+    3.7,
+    5.24
+  ],
+  "track": "pad0x0",
+  "traits": {
+    "layout": {
+      "label": "支撑布局",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    },
+    "radius": {
+      "label": "外履带半径",
+      "min": 1.52,
+      "max": 2.09,
+      "kind": "number"
+    },
+    "gauge": {
+      "label": "轮距",
+      "min": 0.94,
+      "max": 1.35,
+      "kind": "number"
+    },
+    "spokes": {
+      "label": "悬臂数量",
+      "min": 3,
+      "max": 8,
+      "kind": "integer"
+    },
+    "pads": {
+      "label": "履带节数",
+      "min": 14,
+      "max": 25,
+      "kind": "integer"
+    },
+    "tread": {
+      "label": "着地宽度",
+      "min": 0.23,
+      "max": 0.46,
+      "kind": "number"
+    },
+    "mass": {
+      "label": "配重摆长",
+      "min": 0.62,
+      "max": 0.91,
+      "kind": "number"
+    },
+    "stays": {
+      "label": "舱架弧度",
+      "min": 0.15,
+      "max": 0.44,
+      "kind": "number"
+    },
+    "beam": {
+      "label": "测头长度",
+      "min": 0.62,
+      "max": 1.12,
+      "kind": "number"
+    },
+    "damping": {
+      "label": "姿态补偿",
+      "min": 0.12,
+      "max": 0.52,
+      "kind": "number"
+    },
+    "scan": {
+      "label": "探头摇摆",
+      "min": 0.22,
+      "max": 1.14,
+      "kind": "number"
+    },
+    "balance": {
+      "label": "滚动加速",
+      "min": 0.03,
+      "max": 0.23,
+      "kind": "number"
+    },
+    "palette": {
+      "label": "材料体系",
+      "min": 0,
+      "max": 3,
+      "kind": "integer"
+    }
+  },
+  "defaults": [
+    "layout",
+    "radius",
+    "gauge",
+    "spokes",
+    "mass",
+    "scan",
+    "palette"
+  ],
+  "behaviorTraits": [
+    "damping",
+    "scan",
+    "balance"
+  ]
+}

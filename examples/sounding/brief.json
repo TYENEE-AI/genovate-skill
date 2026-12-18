@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "id": "sounding",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 501,
+  "prompt": "造一台在无光石灰洞里试探薄壳地面的机器。它先用一只脚轻敲，再伏低身体，用两片像音叉的耳朵寻找回声。",
+  "preserve": [
+    "屈腿支撑",
+    "分叉听觉阵列",
+    "试探后收脚"
+  ],
+  "avoid": [],
+  "design": {},
+  "behavior": {
+    "verb": "敲探",
+    "trigger": "tap",
+    "durationSec": 6,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "叉耳与舌片、支座寻优、四节颈、分趾、异形曲面与行走循环"
+}

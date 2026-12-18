@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "helios@1",
+  "wing": 1,
+  "beat": 1,
+  "tail": 1
+}

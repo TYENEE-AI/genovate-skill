@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "id": "field-recorder",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 802,
+  "prompt": "想把一小段退潮的声音封进机械随身听。两个绕带轮、一枚珊瑚红大拨盘，掀盖以后有一排会跟着浪头跳的音柱。",
+  "preserve": [
+    "双卷盘",
+    "珊瑚红旋钮"
+  ],
+  "avoid": [],
+  "design": {
+    "keep": [
+      "双卷盘",
+      "珊瑚红旋钮"
+    ],
+    "silhouette": "暖白圆角机盒与掀盖",
+    "connections": "转轴在后缘，波峰错开",
+    "close": [
+      "走带轮镂空",
+      "拨盘滚花",
+      "铜轴"
+    ]
+  },
+  "behavior": {
+    "verb": "采样",
+    "trigger": "wake",
+    "durationSec": 8,
+    "sampleHz": 24,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

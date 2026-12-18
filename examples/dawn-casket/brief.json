@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "dawn-casket",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 83,
+  "prompt": "一枚能把清晨收起来的朱漆小匣。拧动匣盖，云海和朝阳从两层金边之间升起来。",
+  "preserve": [
+    "金色波纹",
+    "匣盖先拧再升",
+    "袖珍山水"
+  ],
+  "avoid": [],
+  "design": {},
+  "behavior": {
+    "verb": "放出日出",
+    "trigger": "dawn",
+    "durationSec": 8,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

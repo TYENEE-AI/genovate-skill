@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0",
+  "id": "bread",
+  "revision": 2,
+  "parentRevision": 1,
+  "seed": 287513,
+  "prompt": "做一个奶油色卷帘面包箱，木条帘子沿着两边的弧形槽往上卷，露出里面一条有三道切口的烤面包，再关上。想放在厨房里，样子简单些。",
+  "preserve": [
+    "卷帘顺弧轨收回",
+    "三刀面包"
+  ],
+  "avoid": [],
+  "design": {
+    "assumptions": [
+      "单一指定构型，标准材质，无贴图"
+    ],
+    "silhouette": "双弧侧墙夹木条，帘后留足面包空间",
+    "drive": "各条沿同一轨迹等距后退",
+    "focus": [
+      "弧轨",
+      "把手",
+      "切口"
+    ]
+  },
+  "behavior": {
+    "verb": "开合",
+    "trigger": "lift",
+    "durationSec": 6,
+    "sampleHz": 24,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  },
+  "change": "减轻面包切口锯齿，补足烤色与表面起伏，让手机两侧留白。"
+}

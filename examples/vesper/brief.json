@@ -1,0 +1,34 @@
+{
+  "schemaVersion": "1.0",
+  "id": "vesper",
+  "revision": 2,
+  "parentRevision": 1,
+  "seed": 511,
+  "prompt": "海沟中有一枚没有眼睛和嘴的夜航梭。热泉涌来时，两扇壳错时开启，内侧发光滤梳逐排竖起，流速减弱才闭合。",
+  "preserve": [
+    "deep indigo nacre",
+    "ribbed hinged valves",
+    "amber comb"
+  ],
+  "avoid": [],
+  "design": {
+    "board": {
+      "subject": "A deep trench organism like a long streamlined double-valved seed pod, horizontal spindle about 3 times as long as tall, arched upper valve and shallower lower valve meet along a thin luminous golden slit. Tapered rounded tips. Oval cross section. Fluted dark midnight turquoise shell, fine copper growth ridges. No eyes, limbs, fins or tentacles. A glimpse of delicate honey-orange filtering lamellae at the lip.",
+      "detail": "one single orange filter lamella shaped like a curved lanceolate leaf with a narrow stem at the bottom and vein struts, upright, no shell or context",
+      "part": "comb8",
+      "length": 3,
+      "detailWidth": 0.14
+    }
+  },
+  "behavior": {
+    "verb": "滤流",
+    "trigger": "filter",
+    "durationSec": 7,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "综合顶视和正视宽度，收窄双壳，增加两排滤梳的着生脊"
+}

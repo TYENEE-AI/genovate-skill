@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "id": "still-air",
+  "revision": 2,
+  "parentRevision": 1,
+  "seed": 321,
+  "prompt": "做一件不靠风也能呼吸的桌面动雕，像一整块拉丝钛片在慢慢卷起，带一点暖铜。希望它放在美术馆也成立，避免卡通，帮我自己看效果并优化，下载后也能动。",
+  "preserve": [
+    "一片钛材",
+    "随曲面连续的拉丝",
+    "铜色只作点缀",
+    "根部固定",
+    "一次缓慢收卷与放松"
+  ],
+  "avoid": [
+    "卡通",
+    "外力或扇叶"
+  ],
+  "design": {
+    "anchor": "固定在深色石座的一片钛带卷绕自身负空间。铜夹脚和单条铜丝勾勒材质厚度。"
+  },
+  "behavior": {
+    "verb": "卷起，屏息，松开",
+    "durationSec": 9,
+    "sampleHz": 30,
+    "trigger": "breathe"
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "保持整片形态、动作曲率和拉丝。将方铜块换成窄的两级弧面压脚，收住自由端断面。"
+}

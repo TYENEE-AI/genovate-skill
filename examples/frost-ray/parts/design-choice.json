@@ -1,0 +1,18 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "delta",
+  "by": "agent",
+  "reason": "俯视下整片弧翼轮廓连续，阵列有足够安装面，开窗翼空隙过大，叠翼双尖过于抢眼。",
+  "images": [
+    "delta-hero.png",
+    "delta-turn.png",
+    "delta-peak.png",
+    "delta-top.png",
+    "delta-rear.png"
+  ],
+  "source": "9d5c4015e7caf6ef0eaf6a42ca1451e80c2971d70e8fb69dddb8c781c7754b1e",
+  "alternatives": [
+    "harp",
+    "fan"
+  ]
+}

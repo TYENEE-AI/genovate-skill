@@ -1,0 +1,47 @@
+{
+  "adapter": "helios@1",
+  "clip": "Hover",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 8,
+  "stage": [
+    0,
+    0.48,
+    1.08,
+    1.76,
+    2.6,
+    3.32
+  ],
+  "track": "tipL",
+  "traits": {
+    "wing": {
+      "kind": "number",
+      "label": "前翼展长",
+      "min": 0.72,
+      "max": 1.35
+    },
+    "beat": {
+      "kind": "number",
+      "label": "摆幅",
+      "min": 0.72,
+      "max": 1.23
+    },
+    "tail": {
+      "kind": "number",
+      "label": "尾节长度",
+      "min": 0.71,
+      "max": 1.31
+    }
+  },
+  "defaults": [
+    "wing",
+    "beat",
+    "tail"
+  ],
+  "behaviorTraits": [
+    "beat"
+  ]
+}

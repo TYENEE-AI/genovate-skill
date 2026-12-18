@@ -1,0 +1,10 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "ferry@1",
+  "layout": 0,
+  "reach": 1.14,
+  "orbit": 0.93,
+  "tool": 0,
+  "arc": 0.71,
+  "palette": 0
+}

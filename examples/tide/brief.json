@@ -1,0 +1,26 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tide",
+  "revision": 3,
+  "parentRevision": 2,
+  "seed": 321,
+  "prompt": "一条收集潮汐的白瓷鱼，听到水声会弓身蓄潮，再用月牙尾释放。",
+  "preserve": [
+    "白瓷",
+    "月牙尾",
+    "弓身蓄潮"
+  ],
+  "avoid": [],
+  "design": {},
+  "behavior": {
+    "verb": "游动",
+    "trigger": "swim",
+    "durationSec": 5,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "保留鳃片净空，分开光带和铜线，巡游改用四个不同相位复审。"
+}

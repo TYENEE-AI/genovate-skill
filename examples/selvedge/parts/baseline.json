@@ -1,0 +1,23 @@
+{
+  "revision": 2,
+  "design": {
+    "silk": {
+      "geometry": "263ef2ad0b9ae08224d4fe5d9d7d02dff9567b37090dcd0448c953af67ba2b62",
+      "material": "695ee93323c5e705dc961d3ef0fc54766f1548c49f5cbb9ffeddb18d6cc5e0e4",
+      "binding": "cea3d5ad21ec071f1b34166d4c28a26b5003e6e072557a8a8c6bb356b2520ffd",
+      "motion": "c15708900027cf07a6c883c65dd850045666a80123416e3781ef3f15ce02b394",
+      "meshes": 1,
+      "tracks": 1
+    }
+  },
+  "export": {
+    "silk": {
+      "geometry": "263ef2ad0b9ae08224d4fe5d9d7d02dff9567b37090dcd0448c953af67ba2b62",
+      "material": "81303af2bea462215aef6ab1ce75c4a7afbaea5f995033b05e81c891e5845e17",
+      "binding": "cea3d5ad21ec071f1b34166d4c28a26b5003e6e072557a8a8c6bb356b2520ffd",
+      "motion": "c15708900027cf07a6c883c65dd850045666a80123416e3781ef3f15ce02b394",
+      "meshes": 1,
+      "tracks": 1
+    }
+  }
+}

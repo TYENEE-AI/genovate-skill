@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0",
+  "id": "shade130",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "桌上有一盏会移动的灯。挡住直射在底片上的灯光，尽量不关掉整排小窗。",
+  "preserve": [
+    "阅读席",
+    "通透廊架"
+  ],
+  "avoid": [
+    "整面拉帘"
+  ],
+  "seed": 741,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    },
+    "plausibility": "mechanism"
+  },
+  "behavior": {
+    "verb": "Shade",
+    "trigger": "follow",
+    "durationSec": 6,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

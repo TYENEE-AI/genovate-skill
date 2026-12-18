@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "id": "siesta",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 802,
+  "prompt": "一个装满梦就会打盹的徒步包。保持两根肩带的挂点，包腹鼓起来时翻盖卷成睡眼，肩带跟着收紧。",
+  "preserve": [
+    "肩带挂点",
+    "两侧口袋"
+  ],
+  "avoid": [],
+  "design": {
+    "keep": [
+      "肩带挂点",
+      "两侧口袋"
+    ]
+  },
+  "behavior": {
+    "verb": "打盹",
+    "trigger": "wake",
+    "durationSec": 8,
+    "sampleHz": 24,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "adapter": "orrery@1",
+  "traits": {
+    "reach": {
+      "label": "信翼长度",
+      "min": 0.72,
+      "max": 1.32,
+      "kind": "number"
+    },
+    "arch": {
+      "label": "纸翼弧度",
+      "min": 0.08,
+      "max": 0.42,
+      "kind": "number"
+    },
+    "lag": {
+      "label": "展开时差",
+      "min": 0.08,
+      "max": 1.46,
+      "kind": "number"
+    },
+    "stroke": {
+      "label": "翻转幅度",
+      "min": 0.56,
+      "max": 1.33,
+      "kind": "number"
+    }
+  },
+  "defaults": [
+    "reach",
+    "arch",
+    "stroke"
+  ],
+  "behaviorTraits": [
+    "lag",
+    "stroke"
+  ],
+  "clip": "Unseal",
+  "core": "seal",
+  "stage": [
+    0,
+    2.25,
+    4.1
+  ],
+  "span": 5.9,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "concepts": [
+    [
+      "长尾",
+      "展开后像一颗流星",
+      "需要更大空间",
+      {
+        "reach": 1.32,
+        "arch": 0.12
+      }
+    ],
+    [
+      "厚信封",
+      "弯曲的壳像包住秘密",
+      "更遮挡内圈",
+      {
+        "arch": 0.42,
+        "reach": 0.83
+      }
+    ],
+    [
+      "半开",
+      "只打开一条光缝",
+      "动作更克制",
+      {
+        "stroke": 0.58,
+        "reach": 1
+      }
+    ]
+  ]
+}

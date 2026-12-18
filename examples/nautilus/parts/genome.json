@@ -1,0 +1,9 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "nautilus@1",
+  "folds": 0.15,
+  "span": 1,
+  "delay": 0.17,
+  "lobes": 9,
+  "drift": 0.62
+}

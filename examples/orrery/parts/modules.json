@@ -1,0 +1,182 @@
+{
+  "schema": "genovate.modules/1",
+  "allowed": [
+    "duplicate",
+    "remove",
+    "replace"
+  ],
+  "ports": {
+    "rim.p0": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 0,
+      "min": 0.5,
+      "max": 1.5,
+      "required": true,
+      "angle": 0.16
+    },
+    "rim.p1": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 1,
+      "min": 0.5,
+      "max": 1.5,
+      "required": false,
+      "angle": 0.8581317007977318
+    },
+    "rim.p2": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 2,
+      "min": 0.5,
+      "max": 1.5,
+      "required": false,
+      "angle": 1.5562634015954635
+    },
+    "rim.p3": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 3,
+      "min": 0.5,
+      "max": 1.5,
+      "required": false,
+      "angle": 2.2543951023931954
+    },
+    "rim.p4": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 4,
+      "min": 0.5,
+      "max": 1.5,
+      "required": false,
+      "angle": 2.9525268031909273
+    },
+    "rim.p5": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 5,
+      "min": 0.5,
+      "max": 1.5,
+      "required": false,
+      "angle": 3.650658503988659
+    },
+    "rim.p6": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 6,
+      "min": 0.5,
+      "max": 1.5,
+      "required": false,
+      "angle": 4.348790204786391
+    },
+    "rim.p7": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 7,
+      "min": 0.5,
+      "max": 1.5,
+      "required": false,
+      "angle": 5.046921905584123
+    },
+    "rim.p8": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "order": 8,
+      "min": 0.5,
+      "max": 1.5,
+      "required": false,
+      "angle": 5.7450536063818545
+    }
+  },
+  "types": {
+    "letter": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "size": 1,
+      "range": [
+        0,
+        1.35
+      ],
+      "driver": "quaternion"
+    },
+    "quill": {
+      "family": "wing",
+      "role": "leaf",
+      "connector": "trunnion",
+      "dof": 1,
+      "size": 1.2,
+      "range": [
+        0,
+        1.48
+      ],
+      "driver": "quaternion"
+    }
+  },
+  "initial": [
+    {
+      "id": "leaf0",
+      "slot": "rim.p0",
+      "type": "letter",
+      "optional": false
+    },
+    {
+      "id": "leaf1",
+      "slot": "rim.p1",
+      "type": "letter",
+      "optional": true
+    },
+    {
+      "id": "leaf2",
+      "slot": "rim.p2",
+      "type": "letter",
+      "optional": true
+    },
+    {
+      "id": "leaf4",
+      "slot": "rim.p4",
+      "type": "quill",
+      "optional": true
+    },
+    {
+      "id": "leaf5",
+      "slot": "rim.p5",
+      "type": "quill",
+      "optional": true
+    },
+    {
+      "id": "leaf6",
+      "slot": "rim.p6",
+      "type": "letter",
+      "optional": true
+    },
+    {
+      "id": "leaf7",
+      "slot": "rim.p7",
+      "type": "letter",
+      "optional": true
+    }
+  ],
+  "references": [
+    "leaf0"
+  ]
+}

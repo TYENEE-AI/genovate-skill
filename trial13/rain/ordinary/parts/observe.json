@@ -1,0 +1,30 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "foldrain@1",
+  "traits": {
+    "span": {
+      "clip": "Gather",
+      "view": "hero",
+      "seconds": [
+        0,
+        1,
+        1.7,
+        2.4,
+        3.6
+      ],
+      "track": "pendant"
+    },
+    "depth": {
+      "clip": "Gather",
+      "view": "hero",
+      "seconds": [
+        0,
+        1,
+        1.7,
+        2.4,
+        3.6
+      ],
+      "track": "pendant"
+    }
+  }
+}

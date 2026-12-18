@@ -1,0 +1,28 @@
+{
+  "schemaVersion": "1.0",
+  "id": "minute-thief",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 5901,
+  "prompt": "偷走一分钟的钟，时间倒流，指针愣一下再追上去。",
+  "preserve": [
+    "逆行",
+    "迟疑后追赶"
+  ],
+  "avoid": [
+    "普通挂钟"
+  ],
+  "design": {
+    "silhouette": "错心天文环与月蚀盘"
+  },
+  "behavior": {
+    "verb": "偷走一分钟",
+    "trigger": "steal",
+    "durationSec": 5,
+    "sampleHz": 30
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

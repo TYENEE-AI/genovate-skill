@@ -1,0 +1,127 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "下拉琥珀坠，井口的蓝绿折膜收成深漏斗，雨珠向心聚拢。",
+  "directions": [
+    {
+      "id": "basin",
+      "principle": "环形褶盆",
+      "mass": "径向薄膜",
+      "motion": "整圈缩口，中心下沉",
+      "risk": "平视会遮掉水路"
+    },
+    {
+      "id": "sling",
+      "principle": "两岸悬索",
+      "mass": "藏在两端高脊之间的长槽",
+      "motion": "两端对拉，腰部拉深",
+      "risk": "窄边难辨"
+    },
+    {
+      "id": "scroll",
+      "principle": "螺旋开卷",
+      "mass": "错层开缝的卷面",
+      "motion": "单侧卷起，低侧下垂",
+      "risk": "侧缝漏水"
+    }
+  ],
+  "features": [
+    {
+      "id": "sink",
+      "part": "pendant",
+      "test": "motion",
+      "clip": "Gather"
+    },
+    {
+      "id": "fold",
+      "part": "veil",
+      "test": "motion",
+      "clip": "Gather"
+    }
+  ],
+  "mustKeep": [
+    "sink",
+    "fold"
+  ],
+  "focus": [
+    "pendant"
+  ],
+  "exceptions": [
+    {
+      "part": "veil",
+      "kind": "open",
+      "reason": "无厚度的柔性折膜"
+    },
+    {
+      "part": "salt",
+      "kind": "floating",
+      "reason": "悬空盐层为倒井的地貌"
+    },
+    {
+      "part": "seam",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter0",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter1",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter2",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter3",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter4",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter5",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter6",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter7",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter8",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter9",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter10",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    },
+    {
+      "part": "gutter11",
+      "kind": "open",
+      "reason": "附着在折膜上的单面色带，和折膜一并变形"
+    }
+  ],
+  "selected": "basin",
+  "reason": "环盆初态留出了完整的接雨面，收拢时能看到一圈褶尖和下方的水坠。悬索端面过窄，螺卷侧缝很大，两个方案的水路都难以辨认。"
+}

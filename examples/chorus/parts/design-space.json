@@ -1,0 +1,54 @@
+{
+  "schema": "genovate.design-space/1",
+  "axes": [
+    {
+      "id": "layout",
+      "domain": "layout",
+      "values": [
+        "整环",
+        "分叉拱",
+        "群体折屏"
+      ]
+    },
+    {
+      "id": "eye",
+      "domain": "geometry"
+    },
+    {
+      "id": "aperture",
+      "domain": "geometry"
+    },
+    {
+      "id": "rays",
+      "domain": "geometry"
+    },
+    {
+      "id": "crest",
+      "domain": "geometry"
+    },
+    {
+      "id": "sweep",
+      "domain": "behavior"
+    },
+    {
+      "id": "delay",
+      "domain": "behavior"
+    },
+    {
+      "id": "span",
+      "domain": "geometry"
+    },
+    {
+      "id": "chord",
+      "domain": "geometry"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    },
+    {
+      "id": "reverse",
+      "domain": "behavior"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "adapter": "stitches@1",
+  "clip": "Sew",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "span": 8.2,
+  "stage": [
+    0,
+    0.8,
+    1.6,
+    2.4,
+    3.2,
+    4.3,
+    5.1
+  ],
+  "view": "top",
+  "track": "larkA2",
+  "traits": {
+    "size": {
+      "kind": "number",
+      "label": "纸燕大小",
+      "min": 0.75,
+      "max": 1.09
+    },
+    "delay": {
+      "kind": "number",
+      "label": "逐对间隔",
+      "min": 0.17,
+      "max": 0.37
+    }
+  },
+  "defaults": [
+    "size",
+    "delay"
+  ],
+  "behaviorTraits": [
+    "delay"
+  ]
+}

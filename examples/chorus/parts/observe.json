@@ -1,0 +1,152 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "chorus@1",
+  "traits": {
+    "layout": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "eye": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "aperture": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "rays": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "crest": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "sweep": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "delay": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "span": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "chord": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ],
+      "evidence": [
+        "material"
+      ]
+    },
+    "reverse": {
+      "clip": "Cycle",
+      "track": "petal0",
+      "view": "hero",
+      "seconds": [
+        0,
+        0.98,
+        1.88,
+        2.43,
+        3.15,
+        4.16
+      ]
+    }
+  }
+}

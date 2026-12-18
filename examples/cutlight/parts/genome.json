@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "cutlight@1",
+  "width": 2.7,
+  "chord": 1.16,
+  "sweep": 1.48
+}

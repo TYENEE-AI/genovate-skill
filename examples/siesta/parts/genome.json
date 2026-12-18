@@ -1,0 +1,10 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "siesta@1",
+  "width": 0.94,
+  "chin": 0.21,
+  "crown": 0.22,
+  "wait": 0.83,
+  "tilt": 0.64,
+  "detail": 1
+}

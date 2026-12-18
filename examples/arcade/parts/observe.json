@@ -1,0 +1,152 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "arcade@1",
+  "traits": {
+    "layout": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "bays": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "width": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "length": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "rise": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "bow": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "tilt": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "lag": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "skirt": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "pitch": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "view": "front",
+      "track": "edge0L",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "evidence": [
+        "material"
+      ]
+    }
+  }
+}

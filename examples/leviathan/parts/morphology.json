@@ -1,0 +1,47 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 34,
+  "modules": [
+    {
+      "id": "spine",
+      "rootPart": "keel",
+      "builder": "axialWave",
+      "role": "support",
+      "editable": [
+        "segments",
+        "reach",
+        "bend",
+        "lag",
+        "crest",
+        "palette",
+        "layout"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "wing",
+      "operation": "merge",
+      "set": {
+        "layout": 0
+      },
+      "label": "翼冠集中"
+    },
+    {
+      "id": "split",
+      "operation": "split",
+      "set": {
+        "layout": 1
+      },
+      "label": "前后两列分担"
+    },
+    {
+      "id": "sweep",
+      "operation": "attachment",
+      "set": {
+        "layout": 2
+      },
+      "label": "重心后移，尾侧推进"
+    }
+  ]
+}

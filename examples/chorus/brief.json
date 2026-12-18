@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "id": "chorus",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 10071,
+  "prompt": "无光熔洞里游移的远古人造生命。让它用环状感知幕织出回声，能改成分叉拱或漂浮阵列。",
+  "preserve": [
+    "贯穿的空洞",
+    "膜缘的传播"
+  ],
+  "avoid": [
+    "脱节",
+    "运动时穿透主体"
+  ],
+  "design": {
+    "concept": "无光熔洞里游移的远古人造生命。让它用环状感知幕织出回声，能改成分叉拱或漂浮阵列。",
+    "keep": [
+      "贯穿的空洞",
+      "膜缘的传播"
+    ],
+    "views": [
+      "迎向声源",
+      "边缘弯曲",
+      "分层透视"
+    ]
+  },
+  "behavior": {
+    "verb": "Cycle",
+    "trigger": "run",
+    "durationSec": 6,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

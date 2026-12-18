@@ -1,0 +1,422 @@
+{
+  "schema": "genovate.artifact/1",
+  "parts": [
+    {
+      "id": "frame",
+      "node": "frame",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "灯座",
+        "explode": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "dial",
+      "node": "dial",
+      "role": "drive",
+      "layer": "drive",
+      "inspect": {
+        "label": "黄铜滚轮",
+        "explode": [
+          0.14,
+          -0.12,
+          0.46
+        ]
+      },
+      "parent": "frame",
+      "anchors": {
+        "rim": [
+          0,
+          0.104,
+          0.088
+        ]
+      },
+      "joint": {
+        "type": "revolute",
+        "pivot": [
+          0,
+          0,
+          0
+        ],
+        "axis": [
+          0,
+          0,
+          1
+        ],
+        "limits": [
+          -2.0943951023931953,
+          0
+        ]
+      }
+    },
+    {
+      "id": "pivot",
+      "node": "pivot",
+      "role": "joint",
+      "layer": "joint",
+      "inspect": {
+        "label": "扇轴",
+        "explode": [
+          0,
+          0,
+          0.13
+        ]
+      },
+      "parent": "frame"
+    },
+    {
+      "id": "drive",
+      "node": "drive",
+      "role": "drive",
+      "layer": "drive",
+      "inspect": {
+        "label": "传动轮",
+        "explode": [
+          0,
+          0,
+          0.65
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "folds",
+      "node": "folds",
+      "role": "skin",
+      "layer": "skin",
+      "inspect": {
+        "label": "十八折灯面",
+        "explode": [
+          0,
+          0.19,
+          -0.52
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib0",
+      "node": "rib0",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 1",
+        "explode": [
+          -0.216,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib1",
+      "node": "rib1",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 2",
+        "explode": [
+          -0.192,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib2",
+      "node": "rib2",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 3",
+        "explode": [
+          -0.168,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib3",
+      "node": "rib3",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 4",
+        "explode": [
+          -0.14400000000000002,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib4",
+      "node": "rib4",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 5",
+        "explode": [
+          -0.12,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib5",
+      "node": "rib5",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 6",
+        "explode": [
+          -0.096,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib6",
+      "node": "rib6",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 7",
+        "explode": [
+          -0.07200000000000001,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib7",
+      "node": "rib7",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 8",
+        "explode": [
+          -0.048,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib8",
+      "node": "rib8",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 9",
+        "explode": [
+          -0.024,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib9",
+      "node": "rib9",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 10",
+        "explode": [
+          0,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib10",
+      "node": "rib10",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 11",
+        "explode": [
+          0.024,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib11",
+      "node": "rib11",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 12",
+        "explode": [
+          0.048,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib12",
+      "node": "rib12",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 13",
+        "explode": [
+          0.07200000000000001,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib13",
+      "node": "rib13",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 14",
+        "explode": [
+          0.096,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib14",
+      "node": "rib14",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 15",
+        "explode": [
+          0.12,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib15",
+      "node": "rib15",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 16",
+        "explode": [
+          0.14400000000000002,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib16",
+      "node": "rib16",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 17",
+        "explode": [
+          0.168,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib17",
+      "node": "rib17",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 18",
+        "explode": [
+          0.192,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    },
+    {
+      "id": "rib18",
+      "node": "rib18",
+      "role": "structure",
+      "layer": "structure",
+      "inspect": {
+        "label": "扇骨 19",
+        "explode": [
+          0.216,
+          0.12,
+          0.27
+        ]
+      },
+      "parent": "pivot"
+    }
+  ],
+  "controls": [
+    {
+      "id": "turn",
+      "clip": "Read"
+    }
+  ],
+  "handles": [
+    {
+      "part": "dial",
+      "mode": "rotate",
+      "control": "turn",
+      "anchor": "rim",
+      "sweep": -2.0943951023931953,
+      "radius": 0.16,
+      "label": "调光滚轮"
+    }
+  ],
+  "edges": [
+    {
+      "type": "drive",
+      "from": {
+        "part": "dial",
+        "anchor": "rim"
+      },
+      "to": {
+        "part": "drive",
+        "anchor": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

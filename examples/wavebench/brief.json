@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tidebox",
+  "revision": 3,
+  "parentRevision": 2,
+  "seed": 828,
+  "prompt": "做一座可以手摇的小海。转一下黄铜曲柄，十一片搪瓷浪片组成移动的波峰，中间一艘红帆小船浮起来。能从侧面看懂它怎么动。",
+  "preserve": [
+    "十一道浪脊",
+    "偏心轴和滑槽",
+    "红帆"
+  ],
+  "avoid": [
+    "整机代转"
+  ],
+  "design": {
+    "intent": "以手柄、曲轴和滑槽构成连续传动链。远看海浪与三角帆，中看露出曲轴，近看卷边、刻度和黄铜轴套。",
+    "negative": "两侧轴座之间保留开放窗口。",
+    "concepts": [
+      "封闭八音盒",
+      "单列开放轴座",
+      "竖直浪盘"
+    ],
+    "decision": "选择单列开放轴座，可以沿轴线读出相位。"
+  },
+  "behavior": {
+    "verb": "转出海浪",
+    "trigger": "turn",
+    "durationSec": 6,
+    "sampleHz": 36,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "针对帆高和浪片进深给出正交机位，保留短波选择，明确旋转相位。"
+}

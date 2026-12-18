@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0",
+  "id": "orrery",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 591,
+  "prompt": "一座漂流在木星云层里的日蚀邮局。让信件像捕光的瓷翅，听见收件人的名字就次第翻开，空出中间的天窗。",
+  "preserve": [
+    "中间的天窗",
+    "偏心小邮戳"
+  ],
+  "avoid": [
+    "固定地面",
+    "同心齿轮堆叠"
+  ],
+  "design": {
+    "concept": "一侧密、一侧疏的偏心瓷质星盘，纸翼在轨道上依次翻开",
+    "keep": [
+      "贯穿的圆窗"
+    ],
+    "views": [
+      "hero",
+      "side",
+      "top"
+    ],
+    "mutable": [
+      "翼梢长短",
+      "开信顺序",
+      "翻转幅度"
+    ]
+  },
+  "behavior": {
+    "verb": "绕孔展信",
+    "trigger": "read",
+    "durationSec": 8,
+    "sampleHz": 20
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

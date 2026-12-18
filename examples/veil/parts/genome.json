@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "silkreef@1",
+  "folds": 6,
+  "sail": 2.31,
+  "lag": 0.147
+}

@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "nocturne@1",
+  "rise": 1,
+  "spacing": 1,
+  "delay": 0.13
+}

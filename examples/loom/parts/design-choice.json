@@ -1,0 +1,19 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "vault",
+  "by": "agent",
+  "reason": "四对足有独立扇区，腹甲随尾囊收小。宽盘挤压足根，长轴拉散悬吊重心。",
+  "images": [
+    "vault-hero.png",
+    "vault-turn.png",
+    "vault-peak.png",
+    "vault-top.png",
+    "vault-rear.png"
+  ],
+  "prior": "vault",
+  "source": "9c939b0bbe85b5edbe564db77d8ebe533ae6af7a3546c8d78d4e3feff4a7d2f7",
+  "alternatives": [
+    "disc",
+    "needle"
+  ]
+}

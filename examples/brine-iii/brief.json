@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0",
+  "id": "brine",
+  "revision": 2,
+  "parentRevision": 1,
+  "seed": 529,
+  "prompt": "潮汐锁定行星的晨昏线上，生活着没有头尾的盐帆群体。让一阵热锋从缺口的一端走到另一端，沿路把储盐囊从冷面翻到热面。",
+  "preserve": [
+    "缺口",
+    "接力反转",
+    "保留两块未展开的次生芽"
+  ],
+  "avoid": [],
+  "design": {
+    "habitat": {
+      "setting": "永昼与永夜交界的悬浮盐层。无地面，没有稳定的上方。",
+      "stimulus": "冷热锋横扫一个开口的环状群体，每个盐囊只接收相邻成员的信号。",
+      "cost": "温差越强，裸露面积越小，远端的交接越慢。",
+      "counterfactual": "把锋面强度从 0.88 降至 0.12，帆囊变长，末端随首端更快翻面。",
+      "inputs": {
+        "front": 0.88
+      },
+      "links": [
+        {
+          "driver": "front",
+          "key": "span",
+          "range": [
+            1.04,
+            0.54
+          ],
+          "domain": "shape",
+          "part": "cup0",
+          "rule": "sailLength"
+        },
+        {
+          "driver": "front",
+          "key": "lag",
+          "range": [
+            0.047,
+            0.165
+          ],
+          "domain": "motion",
+          "part": "cup5",
+          "rule": "relay"
+        }
+      ]
+    }
+  },
+  "behavior": {
+    "verb": "传递热锋",
+    "trigger": "gust",
+    "durationSec": 9,
+    "sampleHz": 30,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "发育梯度、弧面鳞囊和鳃脉，保持接力"
+}

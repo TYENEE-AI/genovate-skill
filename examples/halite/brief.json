@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "id": "halite",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "盐湖水退，偏载搬运生命拾起易碎镜片，用偏心反光阵列平衡身体，爬上倾斜盐壳。",
+  "preserve": [
+    "偏心镜鞍",
+    "镂空脊柱",
+    "稳住再抬升"
+  ],
+  "avoid": [],
+  "seed": 67289,
+  "design": {
+    "language": {
+      "primary": "industrial"
+    },
+    "identity": "偏心镜鞍和负载腹腔",
+    "negativeSpace": "步足支点间的拱窗",
+    "readAt": [
+      "全景轮廓",
+      "操作中景",
+      "接口特写"
+    ],
+    "worldRule": "负载改变支点分配与回稳",
+    "hero": [
+      "deck",
+      "hood0",
+      "elbowR"
+    ],
+    "quiet": [
+      "leg3"
+    ],
+    "materials": "磨砂外壳、钛轴、哑光夹爪",
+    "methods": [
+      "偏心构图",
+      "重复站位",
+      "局部开窗"
+    ]
+  },
+  "behavior": {
+    "verb": "Cycle",
+    "trigger": "run",
+    "durationSec": 8,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

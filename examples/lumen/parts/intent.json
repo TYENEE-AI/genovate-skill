@@ -1,0 +1,25 @@
+{
+  "schema": "genovate.intent/1",
+  "signature": "分瓣护罩、双轨光学匣、反光校准窗",
+  "focus": [
+    "iris"
+  ],
+  "directions": [
+    {
+      "id": "bridge",
+      "principle": "门桥跨越整个光学单元",
+      "mass": "上承式龙门",
+      "motion": "上悬双轨",
+      "risk": "镜头遮蔽"
+    },
+    {
+      "id": "fork",
+      "principle": "叉座从两侧支撑光学匣",
+      "mass": "空心低鞍座",
+      "motion": "下承托举",
+      "risk": "侧倾净空"
+    }
+  ],
+  "selected": "fork",
+  "reason": "开翼时低鞍座让圆形物镜露出天际，龙门会切断主轮廓且顶部留空"
+}

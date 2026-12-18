@@ -1,0 +1,84 @@
+{
+  "clip": "Pass",
+  "span": 6,
+  "track": "basin",
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    1,
+    2,
+    3.5,
+    5,
+    6
+  ],
+  "traits": {
+    "mode": {
+      "kind": "integer",
+      "min": 0,
+      "max": 2,
+      "label": "连接路径"
+    },
+    "scale": {
+      "kind": "number",
+      "min": 0.86,
+      "max": 1.12,
+      "label": "截面"
+    },
+    "lag": {
+      "kind": "number",
+      "min": 0.06,
+      "max": 0.42,
+      "label": "迟滞"
+    }
+  },
+  "sceneDesign": {
+    "family": "nymph",
+    "topology": [
+      "mode"
+    ],
+    "near": [
+      "scale"
+    ],
+    "motion": [
+      "lag"
+    ],
+    "actions": [],
+    "transferFamily": "radial-fan",
+    "ports": [
+      [
+        "hull",
+        "root",
+        "cup",
+        [],
+        "核心"
+      ],
+      [
+        "output",
+        "leaf",
+        "sepal0",
+        [
+          "mode",
+          "scale"
+        ],
+        "开合叶片",
+        [
+          "*"
+        ]
+      ],
+      [
+        "control",
+        "delay",
+        "basin",
+        [
+          "lag"
+        ],
+        "跟随时间"
+      ]
+    ]
+  },
+  "adapter": "nymph@1"
+}

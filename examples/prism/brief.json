@@ -1,0 +1,30 @@
+{
+  "schemaVersion": "1.0",
+  "id": "prism",
+  "revision": 1,
+  "parentRevision": null,
+  "seed": 57420,
+  "prompt": "磁暴高原晶林里的百叶列车。拖动光斑改变晶匣的载荷，双臂要稳住再前进。",
+  "preserve": [
+    "可转动的中空陶片",
+    "十足承重底盘"
+  ],
+  "avoid": [
+    "拟人面部"
+  ],
+  "design": {
+    "language": {
+      "primary": "industrial"
+    }
+  },
+  "behavior": {
+    "verb": "Cycle",
+    "trigger": "run",
+    "durationSec": 8,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "drift",
+  "by": "agent",
+  "reason": "两簇自然分流，交汇处有高差，能跟随波前辨认先后。环列和方阵过于规整。",
+  "images": [
+    "drift-hero.png",
+    "drift-turn.png",
+    "drift-peak.png",
+    "drift-top.png",
+    "drift-rear.png"
+  ],
+  "source": "7ed859c2f32968ba08d224d8d8d147072039f4adb07b0d5eba2c271fc81cf084",
+  "alternatives": [
+    "orbit",
+    "shoal"
+  ]
+}

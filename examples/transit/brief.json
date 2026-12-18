@@ -1,0 +1,25 @@
+{
+  "schemaVersion": "1.0",
+  "id": "transit",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "微重力下，让一对沿双轨移动的夹头接力移交一只光学工具。先抱紧新导轨，后接工具，最后释放旧支点。",
+  "preserve": [
+    "双轨",
+    "无中心接力"
+  ],
+  "avoid": [
+    "地面"
+  ],
+  "seed": 11622,
+  "behavior": {
+    "verb": "Relay",
+    "durationSec": 8,
+    "sampleHz": 30,
+    "trigger": "transfer"
+  },
+  "delivery": {
+    "profile": "standard",
+    "locale": "zh-CN"
+  }
+}

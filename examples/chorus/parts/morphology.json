@@ -1,0 +1,142 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 0.01,
+  "modules": [
+    {
+      "id": "wingL",
+      "rootPart": "wingL",
+      "role": "flight",
+      "builder": "flightSurface",
+      "editable": [
+        "span",
+        "chord"
+      ],
+      "dependsOn": [
+        "rim"
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "slot": "wingL",
+          "part": "wingL",
+          "anchor": "axis",
+          "type": "axle",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.09,
+            0.13
+          ],
+          "capacity": 1,
+          "dof": [
+            "rotateZ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "wingR",
+      "rootPart": "wingR",
+      "role": "flight",
+      "builder": "flightSurface",
+      "editable": [
+        "span",
+        "chord"
+      ],
+      "dependsOn": [
+        "rim"
+      ],
+      "ports": [
+        {
+          "id": "root",
+          "slot": "wingR",
+          "part": "wingR",
+          "anchor": "axis",
+          "type": "axle",
+          "normal": [
+            0,
+            0,
+            1
+          ],
+          "up": [
+            0,
+            1,
+            0
+          ],
+          "size": [
+            0.09,
+            0.13
+          ],
+          "capacity": 1,
+          "dof": [
+            "rotateZ"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rim",
+      "role": "sensor",
+      "rootPart": "rim",
+      "builder": "resonator",
+      "editable": [
+        "layout",
+        "eye",
+        "aperture",
+        "rays",
+        "crest",
+        "delay",
+        "sweep",
+        "palette",
+        "reverse"
+      ]
+    }
+  ],
+  "rules": [
+    {
+      "id": "split",
+      "operation": "split",
+      "set": {
+        "layout": 1
+      },
+      "label": "错开承力拱",
+      "world": "两条感知拱轮流承担收声任务"
+    },
+    {
+      "id": "flock",
+      "operation": "attachment",
+      "set": {
+        "layout": 2
+      },
+      "label": "拆成漂浮接收阵列",
+      "world": "声波节点允许无接触悬浮，膜片逐组接力"
+    },
+    {
+      "id": "ring",
+      "operation": "merge",
+      "set": {
+        "layout": 0
+      },
+      "label": "合为连续的接收环"
+    },
+    {
+      "id": "islets",
+      "operation": "split",
+      "set": {
+        "layout": 2,
+        "rays": 11,
+        "crest": 1.72
+      },
+      "label": "十一座疏离长帆",
+      "world": "长帆少而分散，独立收声"
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schema": "genovate.morphology/1",
+  "metersPerUnit": 1,
+  "modules": [
+    {
+      "id": "hull",
+      "builder": "rail",
+      "rootPart": "plinth",
+      "editable": [
+        "depth",
+        "style"
+      ],
+      "role": "hull"
+    },
+    {
+      "id": "output",
+      "builder": "blade",
+      "rootPart": "screen0",
+      "editable": [
+        "count",
+        "bays",
+        "chord"
+      ],
+      "role": "output"
+    },
+    {
+      "id": "control",
+      "builder": "occlusion",
+      "rootPart": "leaf1x2",
+      "editable": [
+        "delay",
+        "tilt",
+        "policy"
+      ],
+      "role": "control"
+    }
+  ]
+}

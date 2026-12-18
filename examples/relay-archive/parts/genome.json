@@ -1,0 +1,10 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "relay@1",
+  "mount": 0,
+  "payload": 1.32,
+  "brakeGain": 1.65,
+  "balance": 0,
+  "policy": 0,
+  "jets": 3
+}

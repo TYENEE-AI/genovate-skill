@@ -1,0 +1,6 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "saltarc19@1",
+  "scale": 1,
+  "lag": 0.17
+}

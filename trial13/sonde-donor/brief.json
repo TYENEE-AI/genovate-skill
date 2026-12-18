@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "id": "sonde-b",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "凭借双盘避开石壁的逆序划水潜行器",
+  "preserve": [
+    "回声先于鳃阵",
+    "泵的行程",
+    "无脸"
+  ],
+  "avoid": [
+    "仿人装甲"
+  ],
+  "seed": 316420,
+  "design": {
+    "language": {
+      "primary": "industrial",
+      "regions": {
+        "diaphragm": "organic"
+      }
+    },
+    "plausibility": "mechanism"
+  },
+  "behavior": {
+    "verb": "Sound",
+    "trigger": "respond",
+    "durationSec": 7.2,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

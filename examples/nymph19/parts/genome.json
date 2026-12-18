@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "nymph@1",
+  "mode": 2,
+  "scale": 1.055,
+  "lag": 0.293
+}

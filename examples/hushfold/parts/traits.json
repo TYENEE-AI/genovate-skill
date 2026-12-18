@@ -1,0 +1,52 @@
+{
+  "adapter": "hushfold@1",
+  "stage": [
+    0,
+    1.1,
+    2.4,
+    3.1,
+    4.7,
+    6.2
+  ],
+  "clip": "Sounding",
+  "span": 5.6,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "traits": {
+    "depth": {
+      "label": "翻褶深度",
+      "min": 0.12,
+      "max": 0.29,
+      "kind": "number"
+    },
+    "flutes": {
+      "label": "矿层细褶数",
+      "min": 8,
+      "max": 19,
+      "kind": "integer"
+    },
+    "arch": {
+      "label": "弓背弧高",
+      "min": 0.09,
+      "max": 0.2,
+      "kind": "number"
+    },
+    "delay": {
+      "label": "逐圈迟滞",
+      "min": 0.08,
+      "max": 0.19,
+      "kind": "number"
+    }
+  },
+  "defaults": [
+    "depth",
+    "flutes",
+    "arch"
+  ],
+  "behaviorTraits": [
+    "delay"
+  ]
+}

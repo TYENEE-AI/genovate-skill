@@ -1,0 +1,27 @@
+{
+  "schemaVersion": "1.0",
+  "id": "umbra",
+  "revision": 2,
+  "parentRevision": 1,
+  "seed": 536,
+  "prompt": "把一场日食装进探测器。在恒星耀光逼近时，金色光帆折起遮住中心观测器，三根弧形探针转向阴影里的微光。",
+  "preserve": [
+    "偏心轨道",
+    "遮光扇先行",
+    "核心反向稳像"
+  ],
+  "avoid": [],
+  "design": {},
+  "behavior": {
+    "verb": "造蚀",
+    "trigger": "shade",
+    "durationSec": 8,
+    "sampleHz": 30,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "复看后细化收拢和支承关系"
+}

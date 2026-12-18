@@ -1,0 +1,90 @@
+{
+  "id": "E06",
+  "by": "agent",
+  "reason": "模拟创客终选。近半圆纸面，滚轮启动后扇骨立即跟上。",
+  "node": "901c73e9-6eaa-4ba8-b641-933bb8e23993/E06",
+  "mode": "interactive",
+  "parents": [
+    "E04"
+  ],
+  "operations": [
+    {
+      "key": "hold",
+      "from": 0.32,
+      "to": 0.03,
+      "label": "启亮前停顿"
+    },
+    {
+      "key": "ease",
+      "from": 1.23,
+      "to": 0.61,
+      "label": "张开节奏"
+    }
+  ],
+  "repairs": [],
+  "history": [
+    "901c73e9-6eaa-4ba8-b641-933bb8e23993/E04"
+  ],
+  "chain": [
+    {
+      "id": "E04",
+      "parents": [
+        "parent"
+      ],
+      "edits": [
+        {
+          "key": "scallop",
+          "from": 0.112,
+          "to": 0,
+          "label": "纸缘起伏"
+        },
+        {
+          "key": "spread",
+          "from": 1.27,
+          "to": 1.50934,
+          "label": "展开幅度"
+        }
+      ],
+      "repairs": [],
+      "round": "R1"
+    },
+    {
+      "id": "E06",
+      "parents": [
+        "E04"
+      ],
+      "edits": [
+        {
+          "key": "hold",
+          "from": 0.32,
+          "to": 0.03,
+          "label": "启亮前停顿"
+        },
+        {
+          "key": "ease",
+          "from": 1.23,
+          "to": 0.61,
+          "label": "张开节奏"
+        }
+      ],
+      "repairs": [],
+      "round": "R2"
+    }
+  ],
+  "locks": [],
+  "preserve": [],
+  "constraints": [],
+  "observation": {
+    "clip": "Read",
+    "view": "hero",
+    "track": "edgeTip",
+    "keys": [
+      "hold",
+      "ease"
+    ],
+    "skipFit": true,
+    "extra": [],
+    "diversity": true,
+    "behaviorOnly": true
+  }
+}

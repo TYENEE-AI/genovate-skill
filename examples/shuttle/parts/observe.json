@@ -1,0 +1,87 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "shuttle@1",
+  "traits": {
+    "layout": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "wingR",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "span": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "wingR",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "chord": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "wingR",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "stroke": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "wingR",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "trim": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "wingR",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ]
+    },
+    "palette": {
+      "clip": "Cycle",
+      "view": "hero",
+      "track": "wingR",
+      "seconds": [
+        0,
+        0.55,
+        1.6,
+        2.45,
+        3.7,
+        5.24
+      ],
+      "evidence": [
+        "material"
+      ]
+    }
+  }
+}

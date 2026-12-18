@@ -1,0 +1,45 @@
+{
+  "schema": "genovate.observe/1",
+  "adapter": "loom@1",
+  "traits": {
+    "reach": {
+      "clip": "Move",
+      "view": "top",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "foot0"
+    },
+    "stride": {
+      "clip": "Move",
+      "view": "top",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "foot0"
+    },
+    "abdomen": {
+      "clip": "Move",
+      "view": "top",
+      "seconds": [
+        0,
+        0.72,
+        1.62,
+        2.64,
+        3.9000000000000004,
+        4.9799999999999995
+      ],
+      "track": "foot0"
+    }
+  }
+}

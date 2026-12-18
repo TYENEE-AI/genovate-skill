@@ -1,0 +1,51 @@
+{
+  "schema": "genovate.design-space/1",
+  "anchors": [],
+  "preserve": [],
+  "axes": [
+    {
+      "id": "count",
+      "domain": "geometry"
+    },
+    {
+      "id": "radius",
+      "domain": "geometry"
+    },
+    {
+      "id": "spacing",
+      "domain": "geometry"
+    },
+    {
+      "id": "span",
+      "domain": "geometry"
+    },
+    {
+      "id": "relay",
+      "domain": "behavior"
+    },
+    {
+      "id": "float",
+      "domain": "behavior"
+    },
+    {
+      "id": "petals",
+      "domain": "geometry"
+    },
+    {
+      "id": "lift",
+      "domain": "behavior"
+    },
+    {
+      "id": "liftAngle",
+      "domain": "behavior"
+    },
+    {
+      "id": "depth",
+      "domain": "geometry"
+    },
+    {
+      "id": "palette",
+      "domain": "surface"
+    }
+  ]
+}

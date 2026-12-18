@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "loom@1",
+  "reach": 1,
+  "stride": 0.83,
+  "abdomen": 1
+}

@@ -1,0 +1,243 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Genovate Studio · 本地工作空间</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#202f31;background:#f6f5ef;font:14px/1.6 system-ui,sans-serif}header,.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+header{height:66px;padding:0 22px;border-bottom:1px solid #d9ddd9}header b{letter-spacing:2px}header small{margin-right:auto}small,#status{color:#536565;font-size:12px}
+button,a,select,label,textarea{font:inherit;color:inherit}button,a,select,label{cursor:pointer;min-height:44px;border:0;background:none;padding:9px 10px;border-radius:7px;text-decoration:none}
+button:hover,a:hover,label:hover,select{background:#e7ebe5}button:disabled{opacity:.4;pointer-events:none}
+main{display:grid;grid-template-columns:minmax(0,1fr) minmax(310px,27%);height:calc(100dvh - 66px)}section{position:relative;min-height:0;background:#122830}#stage{position:absolute;inset:0}
+aside{display:flex;flex-direction:column;padding:20px;min-height:0;gap:14px}h1{font-size:20px;margin:0}#chat{flex:1;overflow:auto}
+p{white-space:pre-line;margin:0 0 15px}p.user{background:#ddefe7;margin-left:16%;padding:12px 14px;border-radius:12px 12px 3px 12px}
+form{background:white;border:1px solid #ccd6d2;border-radius:12px;padding:8px}textarea{resize:none;border:0;width:100%;min-height:74px;padding:9px;outline:none}form:focus-within{border-color:#31766b}
+.primary{background:#145a50;color:white;padding:10px 18px;margin-left:auto}.primary:hover{background:#174641}#tag{background:#dcebe5;max-width:100%;overflow-wrap:anywhere}#parts{max-width:100%;width:100%}#choices{position:absolute;inset:0;overflow:auto;background:#102328;color:#fff;padding:3%}
+#list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(190px,100%),1fr));gap:12px}
+#list button{text-align:left;background:#19343a;display:flex;gap:10px;flex-direction:column}#list img{width:100%;object-fit:contain}#choices button:hover{color:#152f31;background:#caf3de}#phase{width:100%;margin:18px 0}#downloads{position:absolute;right:20px;top:56px;z-index:5;padding:8px;background:white;border:1px solid #ccc;border-radius:9px}a{display:block}
+[hidden]{display:none!important}#attach{display:block;padding:4px;color:#486354}#chat img{width:100%}
+@media(max-width:760px){header{height:54px;gap:3px;padding:0 10px}header b{font-size:12px}header small,#status{display:none}header select{max-width:36vw}main{height:calc(100dvh - 54px);display:flex;flex-direction:column}section{flex:1}aside{display:none}body.talk aside{display:flex;position:absolute;bottom:0;left:0;right:0;max-height:75dvh;background:#f6f5ef;overflow:auto;gap:6px;padding:12px}#chat{min-height:64px}h1{font-size:16px}#talk{margin-left:auto}}
+@media(min-width:761px){#talk{display:none}}@media(prefers-reduced-motion:no-preference){p{animation:appear .2s ease-out}@keyframes appear{from{transform:translateY(4px);opacity:.1}}}
+</style>
+<header><b>GENOVATE</b><small>STUDIO　 /　 本地工作空间</small><select id="work" aria-label="打开作品"><option value="ice">听潮栉</option><option value="light">逐光廊</option></select>
+<span id="status" role="status">正在载入</span><button id="talk">对话</button><button id="export">导出 ↓</button><div id="downloads" hidden></div></header>
+<main><section><div id="stage"></div><div id="choices" hidden><div class="row"><h1>同一现场，哪一种更合适？</h1><button id="return">保留原稿</button><button id="reroll">换一组</button></div><div class="row"><button id="movie">播放对照</button><output id="when"></output></div><input type="range" id="phase" min="0" max="100" aria-label="同步查看动作"><div id="list"></div></div></section>
+<aside><h1>一起造物</h1><small>本地接入示范 · 规则指令，未连接在线 Agent</small>
+<div class="row"><button id="back">↶ 上一版</button><button id="refresh">重新同步</button><select id="branch" aria-label="切换分支"></select></div>
+<div id="chat" aria-live="polite"></div>
+<div class="row" id="coach" hidden><button id="suggest" style="white-space:normal;text-align:left;flex:1"></button><button id="quiet" aria-label="本项目少些提示" style="min-width:44px;min-height:44px">×</button></div>
+<select id="parts" aria-label="引用作品部件"></select>
+<div class="row"><button id="evolve">试试别的办法</button><button id="shot">附上这个角度</button><button id="keep" hidden>保存已采用动作</button></div>
+<form><button id="tag" type="button" hidden></button><span id="attach" hidden></span>
+<textarea placeholder="选一片鳃桨，说「只把这里缩短 15%」" aria-label="给造物助手的消息"></textarea>
+<div class="row"><label>＋ 参考<input id="ref" type="file" accept="image/png,image/jpeg,image/webp,text/plain,.md,.pdf,.docx,.pptx,.glb" hidden multiple></label><button id="clear" type="button" hidden>移除附件</button><button class="primary" id="submit">发送 ↑</button></div></form>
+</aside></main>
+<script src="/sdk.js"></script><script>
+const $=s=>document.querySelector(s),by=k=>document.getElementById(k)
+let current,viewer,version=0,busy=false,attachment={},key='ice',retry
+const chat=by('chat'),statusLine=by('status')
+const say=(msg,own=false,shot)=>{const p=document.createElement('p');p.textContent=msg;p.className=own?'user':'';if(shot){const im=new Image();im.src=shot;im.alt='本次消息的现场截图';p.append(im)}chat.append(p);chat.scrollTop=chat.scrollHeight}
+const url=(p,k=key)=>'/'+p+'?work='+encodeURIComponent(k)
+async function get(p,options){const r=await fetch(p,options);if(!r.ok)throw Error((await r.json()).error);return r}
+const shown=new Set(),silent=new Set()
+function recommend(text,topic){
+ if(!current||current.readOnly||busy||silent.has(key)||!text||$('textarea').value.trim()||!by('keep').hidden)return
+ const id=key+'/'+current.ref.head+'/'+topic
+ if(shown.has(id))return
+ shown.add(id);by('coach').hidden=false;by('suggest').textContent=text
+}
+by('quiet').onclick=()=>{silent.add(key);by('coach').hidden=true}
+by('suggest').onclick=()=>{const box=$('textarea');if(!box.value.trim())box.value=by('suggest').textContent;box.focus();by('coach').hidden=true}
+function tag(selection){
+ const b=by('tag');b.hidden=!selection;b.textContent=selection?selection.role+'　×':'';by('parts').value=selection?.instance??''
+}
+function controls(){
+ const disabled=busy||!current||current.readOnly
+ for(const id of ['back','submit','evolve','keep','branch'])by(id).disabled=disabled
+ by('back').disabled=disabled||!current?.canBack
+ by('evolve').hidden=!viewer?.getCapabilities().adapts
+ by('branch').hidden=by('branch').length<2
+ by('export').disabled=!current
+}
+function fail(e){statusLine.textContent='原稿保留';say(e.message+'。可以重新同步，或继续操作当前作品。')}
+async function load(k=key,notice){
+ by('coach').hidden=true;const token=++version;statusLine.textContent='载入现场…'
+ try{
+  const a=await (await get(url('current',k))).json()
+  a.model=await (await get(url('model',k)+'&head='+encodeURIComponent(a.ref.head))).arrayBuffer()
+  if(token!==version)return
+  if(!viewer){
+   viewer=await GenovateViewer.mount(by('stage'),{artifact:a,readOnly:a.readOnly})
+   viewer.on('partSelected',e=>tag(e.selection))
+   viewer.on('interaction',e=>{if(e.artifact?.head!==current?.ref.head||e.artifact?.id!==current?.ref.id||e.action?.op!=='outcome')return
+    if(e.action.kind==='result')recommend('刚才发生了什么？','action')
+   })
+   viewer.on('takeAdopted',()=>{by('coach').hidden=true;by('keep').hidden=false;statusLine.textContent='动作草稿 · 本页可回看'})
+  }else await viewer.load(a)
+  if(token!==version)return
+  const changed=k!==key||!current
+  by('keep').hidden=true
+  key=k;current=a;by('work').value=k;by('choices').hidden=by('downloads').hidden=true
+  by('parts').replaceChildren(new Option('点选模型，或从这里选部件',''),...viewer.getCapabilities().parts.map(p=>new Option(p.role||p.id,p.id)))
+  by('branch').replaceChildren(...Object.keys(a.branches).map(x=>new Option(x==='main'?'主线':'分支 '+x.slice(-5),x)))
+  by('branch').value=a.expected.branch
+  tag(viewer.getContext().selection)
+  if(changed){
+   chat.replaceChildren();clear();$('textarea').value='';retry=null
+   say(a.readOnly?'可以在左侧试玩、观察和导出。这是只读副本。':a.canBack?'已回到保存的版本。可以接着改，也可以回看上一版。':'想改某个地方，先在作品上选中它。原稿会保留。')
+   if(viewer.getCapabilities().adapts)recommend('还能试哪些变化？','first')
+  }
+  if(notice)say(notice)
+  statusLine.textContent=(a.readOnly?'只读':'已存档')+' · 修订 '+a.ref.revision
+  const links=by('downloads');links.replaceChildren()
+  for(const [format,title] of [['glb','模型 GLB'],['html','独立交互网页 HTML'],['zip','完整工程 ZIP · 含私有配方和历史']]){
+   const link=document.createElement('a');link.href=url('export')+'&epoch='+a.ref.epoch+'&format='+format;link.textContent=title;link.onclick=()=>links.hidden=true;links.append(link)
+  }
+ }catch(e){if(token===version){by('work').value=key;fail(e)}}
+ finally{if(token===version){busy=false;controls()}}
+}
+async function commit(data,note){
+ if(busy||current?.readOnly)return
+ const token=version,k=key
+ const msg={expected:current.expected,...data}
+ const signature=JSON.stringify(msg)
+ const id=retry?.signature===signature?retry.id:'d'+crypto.randomUUID()
+ retry={signature,id};busy=true;controls();statusLine.textContent=data.action==='prepare'?'同场试演中…':'正在写入新版本…'
+ try{
+  const r=await (await get(url('commit',k),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...msg,decisionId:id})})).json()
+  if(token!==version)return
+  retry=null
+  if(data.action==='prepare'){compare(r);statusLine.textContent='候选尚未采用'}
+  else{clear();await load(key,note)}
+ }catch(e){if(version===token)fail(e)}
+ finally{if(version===token){busy=false;controls()}}
+}
+function compare(round){
+ const list=by('list'),bar=by('phase')
+ list.replaceChildren();by('choices').hidden=false;document.body.classList.remove('talk')
+ const frames=[]
+ for(const c of round.choices){
+  const b=document.createElement('button'),im=new Image()
+  im.alt=c.title;b.append(im,document.createTextNode(c.title+' · '+c.description));list.append(b);frames.push([im,c.pictures])
+  b.onclick=()=>{if(c.id==='parent'){by('choices').hidden=true;return}
+   commit({action:'choose',pick:c.id,expected:round.expected,batch:round.batch,shown:round.shown},'已采用所选方案。原稿仍在历史里。')}
+ }
+ clearInterval(compare.timer)
+ const end=Math.max(...frames.map(([,s])=>s.at(-1).t??1)),movie=by('movie')
+ function stop(){clearInterval(compare.timer);compare.timer=null;movie.textContent='播放对照'}
+ function show(){
+  const at=bar.value*end/100
+  by('when').textContent=at.toFixed(1)+' / '+end.toFixed(1)+' 秒 · 简化试演'
+  for(const [im,shots] of frames){
+   const shot=shots.reduce((a,b)=>Math.abs(b.t-at)<Math.abs(a.t-at)?b:a)
+   im.src='data:image/png;base64,'+(shot.png??shot)
+  }
+ }
+ movie.onclick=()=>{
+  if(compare.timer){stop();return}
+  if(+bar.value>=100)bar.value=0
+  movie.textContent='暂停对照'
+  compare.timer=setInterval(()=>{if(by('choices').hidden||+bar.value>=100)return stop();bar.value=+bar.value+2;show()},110)
+ }
+ bar.oninput=()=>{stop();show()};bar.value=0;stop();show()
+ if(!matchMedia('(prefers-reduced-motion: reduce)').matches)movie.click()
+}
+function clear(){by('attach').replaceChildren();attachment={};by('ref').value='';by('attach').hidden=by('clear').hidden=true}
+function attached(){by('attach').hidden=by('clear').hidden=false;by('attach').textContent=[attachment.image&&'已取样 '+attachment.image,attachment.scope||attachment.text&&'已读文字参考',attachment.shot&&'当前角度'].filter(Boolean).join(' · ')
+ for(const url of [attachment.thumb,attachment.shot])if(url){
+  const img=new Image();img.src=url;img.alt=url===attachment.thumb?'参考图缩略图':'当前视角缩略图'
+  img.style.cssText='width:56px;height:42px;object-fit:contain;vertical-align:middle;margin-left:6px;border-radius:4px'
+  by('attach').append(img)
+ }
+ if(attachment.image)by('attach').append(' · 仅取配色')
+ if(attachment.pages)by('attach').append(' · 发送时可写“参考第 2 页长度”')
+}
+by('ref').onchange=async e=>{
+ try{
+  if(e.target.files.length>8)throw Error('一次最多 8 件参考')
+  const owner=attachment={shot:attachment.shot,view:attachment.view}
+  by('attach').hidden=by('clear').hidden=true
+  for(const file of e.target.files){
+   if(file.size>20*1024*1024)throw Error('单件参考上限 20 MiB')
+   const ext=file.name.toLowerCase().split('.').at(-1)
+   if(['pdf','docx','pptx','glb'].includes(ext)){
+    const data=await (await get(url('reference')+'&type='+ext,{method:'POST',headers:{'Content-Type':'application/octet-stream'},body:file})).json()
+    if(owner!==attachment)return
+    attachment.pages=data.items.filter(x=>x.excerpt)
+    attachment.scope=ext.toUpperCase()+' · '+[...new Set(data.items.map(x=>x.at))].slice(0,4).join(' / ')+(data.notes.length?' · 部分读取':'')
+    attachment.text=attachment.pages.map(x=>x.excerpt).join('\n')
+   }else if(['image/png','image/jpeg','image/webp'].includes(file.type)){
+    const im=await createImageBitmap(file)
+    if(im.width*im.height>24000000){im.close();throw Error('图片像素过多，请提供裁剪图')}
+    const c=document.createElement('canvas'),ctx=c.getContext('2d')
+    c.width=120;c.height=Math.max(1,Math.min(240,Math.round(120*im.height/im.width)))
+    ctx.drawImage(im,0,0,c.width,c.height);owner.thumb=c.toDataURL()
+    c.width=c.height=1;ctx.drawImage(im,0,0,1,1);im.close()
+    if(owner!==attachment)return
+    attachment.image='#'+Array.from(ctx.getImageData(0,0,1,1).data.slice(0,3),n=>n.toString(16).padStart(2,'0')).join('')
+   }else if(['txt','md'].includes(ext))owner.text=(await file.slice(0,16000).text()).slice(0,10000)
+   else throw Error('请改用图片、纯文字、PDF、DOCX、PPTX 或 GLB')
+  }
+  if(owner===attachment)attached()
+ }catch(e){clear();fail(e)}
+}
+by('clear').onclick=clear
+by('shot').onclick=()=>{attachment.shot=viewer.capture();attachment.view=viewer.getContext().view;attached()}
+by('parts').onchange=e=>viewer.selectPart(e.target.value||null)
+by('tag').onclick=()=>viewer.selectPart(null)
+by('work').onchange=e=>load(e.target.value)
+by('refresh').onclick=()=>load()
+by('back').onclick=()=>commit({action:'back'},'已回到上一版。')
+by('branch').onchange=e=>commit({action:'checkout',branch:e.target.value},'已切换分支。')
+by('evolve').onclick=by('reroll').onclick=()=>{const {objects,locks,field,flow,world,sun,interference,stimulus,status}=viewer.getContext().scene;commit({action:'prepare',scene:{objects,locks,field,flow,world,sun,interference,...stimulus,wasBlocked:status==='blocked'}})}
+by('return').onclick=()=>by('choices').hidden=true
+by('export').onclick=()=>by('downloads').hidden=!by('downloads').hidden
+by('talk').onclick=()=>document.body.classList.toggle('talk')
+by('keep').onclick=()=>commit({action:'record',take:viewer.getTake()},'动作已写入工程，重开后仍可回看。')
+
+$('form').onsubmit=e=>{
+ e.preventDefault();if(!viewer||busy)return
+ const text=$('textarea').value.trim(),c=viewer.getContext(),target=c.selection
+ if(!text)return
+ say(text,true,attachment.shot);$('textarea').value=''
+ const {objects,locks,status,result}=c.scene??{result:{}}
+ by('coach').hidden=true
+ if(/恢复提示/.test(text)){silent.delete(key);say('提示已恢复。');return}
+ if(/别再提示|少些提示|只需要文件|先不精修|不要精修/.test(text)){silent.add(key);say('好，先保留这一版。');return}
+ if(/还能|怎么继续|下一步|怎么操作/.test(text)){
+  const caps=viewer.getCapabilities()
+  const actions=[caps.explode?'点拆解观察内部，再一键复原。':'可以旋转观察。']
+  if(!current.readOnly&&caps.parts.length)actions.push('点选一个部件，说“只把这里换成哑光”。')
+  if(caps.adapts&&!current.readOnly)actions.push('想比较不同方向，点“试试别的办法”。')
+  if(current.canBack&&!current.readOnly)actions.push('随时回到上一版。')
+  say(actions.join('')+'需要继续创作，导出完整工程。');return
+ }
+ if(/刚才|发生|为什么/.test(text)){
+  const recent=c.recent.at(-1)
+  say((recent?'你刚操作了 '+(viewer.getCapabilities().targets.find(o=>o.id===recent.object)?.label??recent.channel??'运行模式')+'。':'这次还没记录到操作。')+(result.impassable?'通道仅 '+result.impassable.width.toFixed(2)+'，机身至少需要 '+result.impassable.required.toFixed(2)+'。试试移开障碍。':status==='blocked'?(result.reason??'触壁部位 '+(result.contactPart??'还未定位')+'。请移开障碍重试。'):result.illumination!=null?'当前受光 '+result.illumination.toFixed(2)+'，遮住 '+result.shadowed+' 个采样点。':result.error!=null?'当前偏差 '+result.error.toFixed(2)+'。':result.sun!=null?'现在有 '+result.sun+' 个采样点直晒。':'当前展开宽度 '+(result.width?.toFixed(2)??'尚未测得')+'。'));return
+ }
+ if(/角度|视角/.test(text)){const v=attachment.view??c.view;say('视角已定位。相机位置 '+v.position.map(x=>x.toFixed(2)).join(' / ')+'，视窗 '+v.viewport.join(' × ')+'。');return}
+ if(/别的办法|进化/.test(text)){by('evolve').click();return}
+ if(!target){say('请先在作品上点选要修改的部件。');return}
+ const edit={instance:target.instance,role:target.role}
+ const scale=text.match(/(缩短|加长)\s*(\d{1,2})\s*%?/)
+ if(scale)edit.length=1+(scale[1]==='缩短'?-1:1)*Number(scale[2])/100
+ if(/参考.*长度/.test(text)){
+  const page=text.match(/第\s*(\d+)\s*页/)
+  const source=page?attachment.pages?.find(x=>x.at==='page '+page[1])?.excerpt:attachment.text
+  if(page&&!source){say('这一页没有可用文字，请粘贴比例或指定可读页面。');return}
+  const length=source?.match(/长度比例\s*[=：:]\s*(\d+(?:\.\d+)?)/)
+  if(length)edit.length=Number(length[1])
+ }
+ if(/参考.*色/.test(text))edit.tint=attachment.image
+ else if(/蓝色/.test(text))edit.tint='#297fae'
+ else if(/橙色/.test(text))edit.tint='#da5c29'
+ if(/金属/.test(text))edit.finish='metal'
+ else if(/哑光/.test(text))edit.finish='matte'
+ if(edit.length==null&&!edit.tint&&!edit.finish){say('示范可调整鳃桨长度、局部颜色，或用图片取色。其他要求需要接入 Agent。');return}
+ commit({action:'edit',edit,scene:{objects,locks}},'已单独修改「'+target.role+'」，可回到上一版。')
+}
+controls()
+fetch('/works').then(r=>r.json()).then(rows=>{
+ by('work').replaceChildren(...rows.map(x=>new Option(x.title,x.id)))
+ return load()
+}).catch(fail)
+</script></html>
+

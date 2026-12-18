@@ -1,0 +1,43 @@
+{
+  "intent": "五瓣和灯芯别动。让它像一片听到回声的薄瓷，逐瓣醒来。",
+  "seed": 708,
+  "locks": [
+    {
+      "path": "count",
+      "value": 5
+    }
+  ],
+  "mutable": [
+    "curl",
+    "wave",
+    "lag"
+  ],
+  "constraints": [
+    {
+      "metric": "coreVisibleAtPeak",
+      "min": 0.6
+    }
+  ],
+  "prefer": {
+    "lag": 0.32
+  },
+  "axes": [
+    [
+      "restAspect",
+      0.15,
+      0.58,
+      4
+    ],
+    [
+      "relayFraction",
+      0.07,
+      0.17,
+      4
+    ]
+  ],
+  "budget": {
+    "proposals": 32,
+    "proxies": 12,
+    "motionChecks": 6
+  }
+}

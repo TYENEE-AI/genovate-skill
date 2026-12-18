@@ -1,0 +1,11 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "prism@1",
+  "stations": 5,
+  "stride": 1.11,
+  "pace": 0,
+  "lift": 0.3,
+  "reach": 1.37,
+  "shield": 0,
+  "crest": 1.36
+}

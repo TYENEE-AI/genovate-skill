@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0",
+  "id": "tidal-folio",
+  "revision": 3,
+  "parentRevision": 2,
+  "seed": 7014,
+  "prompt": "我是跨艺术与科学专业的学生。想把一座沉在海下的岛做成一本没装订的书。潮水退去，每一层海岸线悬起来，露出中间那颗小太阳。合上以后，要像一块放在桌上的蓝色矿石标本。",
+  "preserve": [
+    "潮汐轮廓",
+    "中心孔",
+    "八页海岸"
+  ],
+  "avoid": [
+    "机器人外观",
+    "扁平贴片局部动画"
+  ],
+  "design": {
+    "silhouette": "八叠不规则岛屿，暗青深海向上过渡到浅色礁石。",
+    "negative": "太阳可从真实贯通的海眼内升起。",
+    "motion": "岩页垂直分层，受潮流推动扭转。太阳延迟露出。",
+    "details": [
+      "海岸等高线",
+      "铜质潮位刻度",
+      "被金线包围的太阳"
+    ]
+  },
+  "behavior": {
+    "verb": "退潮",
+    "trigger": "ebb",
+    "durationSec": 8,
+    "sampleHz": 30,
+    "requireRelations": true
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  },
+  "change": "我想让它像一块海岸破碎的标本。群岛平铺得最开，收拢后更接近石头。"
+}

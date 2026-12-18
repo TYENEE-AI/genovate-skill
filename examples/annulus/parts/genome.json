@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "annulus@1",
+  "radius": 1,
+  "lift": 1,
+  "crest": 1
+}

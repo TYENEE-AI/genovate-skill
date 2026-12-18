@@ -1,0 +1,7 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "skyport@1",
+  "depth": 1,
+  "stroke": 1.21,
+  "swell": 1
+}

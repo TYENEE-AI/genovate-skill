@@ -1,0 +1,66 @@
+{
+  "adapter": "mellow@1",
+  "traits": {
+    "reach": {
+      "label": "绒垫长度",
+      "kind": "number",
+      "min": 0.77,
+      "max": 1.05
+    },
+    "loft": {
+      "label": "软垫鼓度",
+      "kind": "number",
+      "min": 0.085,
+      "max": 0.16
+    },
+    "delay": {
+      "label": "相邻垫延迟",
+      "kind": "number",
+      "min": 0.11,
+      "max": 0.22
+    },
+    "open": {
+      "label": "舒展角",
+      "kind": "number",
+      "min": 0.83,
+      "max": 1.2
+    }
+  },
+  "defaults": [
+    "reach",
+    "loft",
+    "delay",
+    "open"
+  ],
+  "behaviorTraits": [
+    "delay",
+    "open"
+  ],
+  "core": "frame",
+  "clip": "Unfurl",
+  "center": [
+    0,
+    0,
+    0.2
+  ],
+  "span": 4.6,
+  "stage": [
+    0,
+    1.45,
+    3.3,
+    5.9,
+    8.5
+  ],
+  "signal": {
+    "count": 8,
+    "tracks": [
+      "pad{i}.quaternion"
+    ],
+    "component": 1,
+    "receive": [
+      0.19,
+      1.22
+    ],
+    "delaySeconds": true
+  }
+}

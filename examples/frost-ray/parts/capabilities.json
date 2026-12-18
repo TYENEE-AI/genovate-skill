@@ -1,0 +1,61 @@
+{
+  "schema": "genovate.capabilities/1",
+  "status": "previewed",
+  "results": [
+    {
+      "key": "reach",
+      "probes": [
+        {
+          "value": 1.35,
+          "change": 0.1874213836477987,
+          "travel": 0.09129411780540303,
+          "visible": true
+        },
+        {
+          "value": 2.95,
+          "change": 0.17170626349892004,
+          "travel": 0.09129411780540315,
+          "visible": true
+        }
+      ],
+      "usable": true
+    },
+    {
+      "key": "rake",
+      "probes": [
+        {
+          "value": 0.18,
+          "change": 0.09685230024213076,
+          "travel": 0.06530952952504016,
+          "visible": true
+        },
+        {
+          "value": 1.4,
+          "change": 0.11003627569528418,
+          "travel": 0.06973729423860231,
+          "visible": true
+        }
+      ],
+      "usable": true
+    },
+    {
+      "key": "delay",
+      "probes": [
+        {
+          "value": 1.1,
+          "change": 0.07186358099878198,
+          "travel": 0.13737873857589672,
+          "visible": true
+        },
+        {
+          "value": 3.1,
+          "change": 0.05757196495619521,
+          "travel": 0.06649654271426551,
+          "visible": true
+        }
+      ],
+      "usable": true
+    }
+  ],
+  "revision": 3
+}

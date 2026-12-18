@@ -1,0 +1,15 @@
+{
+  "schema": "genovate.design-choice/1",
+  "selected": "fork",
+  "by": "agent",
+  "reason": "开翼时低鞍座让圆形物镜露出天际，龙门会切断主轮廓且顶部留空",
+  "images": [
+    "fork-hero.png",
+    "fork-rear.png",
+    "fork-peak.png"
+  ],
+  "source": "3abba2ec7342cbc0a591d5dba5738d2c5b86b3c367eb12978f138001b1a421f2",
+  "alternatives": [
+    "bridge"
+  ]
+}

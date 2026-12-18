@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0",
+  "id": "ice130",
+  "revision": 1,
+  "parentRevision": null,
+  "prompt": "木卫二的冰下海洋里有一种靠回声辨认浮冰裂隙的机生物。没有头脸，长长的中空脊梁像会游动的测量仪。前端听盘先捕捉回声，两列长短不一的鳃桨依次卸载，背部气囊和分叉尾舵负责配平。侧壁开一扇检修窗，能看见呼吸泵怎样把一次旋转变成活塞往复。",
+  "preserve": [
+    "回声先于鳃阵",
+    "泵的行程",
+    "无脸"
+  ],
+  "avoid": [
+    "仿人装甲"
+  ],
+  "seed": 316420,
+  "design": {
+    "language": {
+      "primary": "industrial",
+      "regions": {
+        "diaphragm": "organic"
+      }
+    },
+    "plausibility": "mechanism"
+  },
+  "behavior": {
+    "verb": "Sound",
+    "trigger": "respond",
+    "durationSec": 7.2,
+    "sampleHz": 60
+  },
+  "delivery": {
+    "profile": "textured",
+    "locale": "zh-CN"
+  }
+}

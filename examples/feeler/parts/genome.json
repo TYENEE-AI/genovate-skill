@@ -1,0 +1,9 @@
+{
+  "schema": "genovate.genome/1",
+  "adapter": "feeler@1",
+  "transmission": "gears",
+  "upper": 0.91,
+  "lower": 1.14,
+  "sweep": 1.32,
+  "trigger": 0.23
+}

@@ -1,0 +1,32 @@
+{
+  "schema": "genovate.body/1",
+  "root": "spine",
+  "mode": "swim",
+  "chain": [
+    "b0",
+    "b1",
+    "b2",
+    "b3",
+    "b4",
+    "b5",
+    "b6",
+    "b7",
+    "b8",
+    "b9",
+    "b10"
+  ],
+  "clips": [
+    {
+      "name": "Dive",
+      "duration": 6,
+      "loop": true,
+      "sync": "current"
+    },
+    {
+      "name": "Float",
+      "duration": 6,
+      "loop": true,
+      "sync": "current"
+    }
+  ]
+}

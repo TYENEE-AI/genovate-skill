@@ -1,0 +1,37 @@
+{
+  "adapter": "foldrain@1",
+  "clip": "Gather",
+  "center": [
+    0,
+    -0.4,
+    0
+  ],
+  "span": 6.7,
+  "stage": [
+    0,
+    1,
+    1.7,
+    2.4,
+    3.6
+  ],
+  "track": "pendant",
+  "traits": {
+    "span": {
+      "kind": "number",
+      "label": "接雨半径",
+      "min": 1.78,
+      "max": 2.75
+    },
+    "depth": {
+      "kind": "number",
+      "label": "集水坠拉程",
+      "min": 1.05,
+      "max": 1.95
+    }
+  },
+  "defaults": [
+    "span",
+    "depth"
+  ],
+  "behaviorTraits": []
+}

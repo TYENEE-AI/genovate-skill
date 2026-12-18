@@ -1,0 +1,131 @@
+{
+  "adapter": "rift@1",
+  "traits": {
+    "wave":{"label":"脉络起伏","min":-1,"max":1,"kind":"number"},
+    "span": {
+      "label": "壳长",
+      "min": 0.64,
+      "max": 1.19,
+      "kind": "number"
+    },
+    "curl": {
+      "label": "侧向弓高",
+      "min": -0.04,
+      "max": 0.5,
+      "kind": "number"
+    },
+    "width": {
+      "label": "壳缘宽度",
+      "min": 0.72,
+      "max": 1.32,
+      "kind": "number"
+    },
+    "tilt": {
+      "label": "展开偏心",
+      "min": 0,
+      "max": 0.22,
+      "kind": "number"
+    },
+    "count": {
+      "label": "壳瓣数",
+      "min": 4,
+      "max": 7,
+      "kind": "integer"
+    },
+    "lag": {
+      "label": "传递间隔",
+      "min": 0.2,
+      "max": 0.37,
+      "kind": "number"
+    },
+    "scale": {
+      "label": "纹理密度",
+      "min": 0.45,
+      "max": 2,
+      "kind": "number"
+    },
+    "pattern": {
+      "label": "纹样",
+      "min": 0,
+      "max": 2,
+      "kind": "integer"
+    },
+    "detail": {
+      "label": "精雕",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    },
+    "sound": {
+      "label": "声音唤醒",
+      "min": 0,
+      "max": 1,
+      "kind": "integer"
+    }
+  },
+  "concepts": [
+    [
+      "垂冰",
+      "收拢时保留细长水滴，灯芯从中心落下。",
+      "壳尖靠近灯芯",
+      {
+        "span": 1.15,
+        "curl": 0.028,
+        "width": 0.86
+      }
+    ],
+    [
+      "透镜",
+      "加宽冰缘，向四周翻成平缓的冠。",
+      "侧视较薄",
+      {
+        "span": 0.67,
+        "curl": 0.33,
+        "width": 1.25
+      }
+    ],
+    [
+      "偏帆",
+      "长短瓣向一边倾斜，留下偏心的空隙。",
+      "背面轮廓较密",
+      {
+        "span": 0.9,
+        "tilt": 0.22,
+        "curl": 0.19
+      }
+    ]
+  ],
+  "fabric":"outer1",
+  "core": "heart",
+  "span": 7,
+  "center": [
+    0,
+    0,
+    0
+  ],
+  "stage": [
+    0,
+    2.15,
+    4.95
+  ],
+  "relay": {
+    "independentReturn": true,
+    "prefix": "valve",
+    "window": 1.65,
+    "level": 25
+  },
+  "ports": {
+    "fringe": {
+      "type": "fan",
+      "size": 0.19,
+      "capacity": 5
+    }
+  },
+  "defaults": [
+    "span",
+    "curl",
+    "tilt",
+    "lag",
+    "scale"
+  ]
+}
