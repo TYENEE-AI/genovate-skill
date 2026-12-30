@@ -55,11 +55,3 @@ node scripts/genovate.mjs create --project examples/halite --out artifacts/carri
 ```
 
 上面的截图来自仓库示例。可操作的部位、环境反馈和拆解方式由每件作品的工程定义。它们适合概念探索，不能代替工程仿真或实机验证。
-
-## 部署与二次开发
-
-- **本机体验 Studio**　运行 `node scripts/studio.mjs ./workspace 8788`，打开终端给出的网址。这个本地示范用关键词处理操作，完整对话由你接入的 Agent 提供。
-- **服务器生成**　在独立目录执行 `npm ci --omit=dev` 和 `npm run doctor`，再由任务进程调用上面的命令。基础生成无需浏览器。每个用户使用独立的可写工作区，仅执行可信的工程代码。
-- **开始改代码**　先读 [开发与部署指南](docs/DEVELOPMENT.md)，再从 [叠露的设计脚本](examples/nymph19/design.mjs) 入手。改完运行 `npm run smoke`。
-
-[创作指引](references/create19.md) · [构建接口](references/build.md) · [交付与平台集成](references/create14.md) · [第三方来源](THIRD_PARTY_NOTICES.md) · [依赖说明](THIRD-PARTY.txt)
